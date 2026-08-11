@@ -1,0 +1,676 @@
+<h1 align="center"><b>EnhancelyCompare</b></h1>
+
+EnhancelyCompare è uno strumento web leggero e intuitivo progettato per confrontare due immagini affiancate tramite link diretti. Sviluppato con l'aiuto di Google Gemini e Claude Sonnet 4.6 e, più recentemente, Sonnet 5 per l'aggiunta del pannello di regolazione multi-rapporto. Questo strumento consente un'analisi visiva precisa grazie alle sue funzioni di zoom. È dotato di temi personalizzabili (chiaro/scuro) e di una modalità che permette di alternare tra l'inserimento di link e la modalità di caricamento diretto dall'interfaccia.
+
+<img src="https://github.com/user-attachments/assets/78fb880f-1c42-4b59-b46e-47a8ffe96905" alt="image" style="max-width: 100%; height: auto;">
+
+<br>
+
+<img src="https://github.com/user-attachments/assets/73fc8c8c-015f-4e08-8a33-94eb664f3347" alt="image" style="max-width: 100%; height: auto;">
+
+<br>
+
+<img src="https://github.com/user-attachments/assets/059d8ca9-cebb-4712-b03c-d356f3671d9b" alt="image" style="max-width: 100%; height: auto;">
+
+<br>
+
+<img src="https://github.com/user-attachments/assets/3116ba8f-e385-4cca-9b2c-826bfa272c72" alt="image" style="max-width: 100%; height: auto;">
+
+# ✨ **Funzionalità**
+
+### **Confronto multimodale:**
+Visualizza due immagini simultaneamente per rilevare le minime differenze.
+
+### **Zoom interattivo e ripristino:**
+Esplora i dettagli con la funzione di zoom integrata. Un pulsante "Ripristina" appare automaticamente per tornare alla visualizzazione iniziale.
+
+<img src="https://github.com/user-attachments/assets/da5807eb-8e47-4e85-9e52-269be354684d" alt="image" style="max-width: 100%; height: auto;">
+
+### **Multi-rapporto:**
+
+Questa modalità permette di confrontare immagini con rapporti diversi. Utile, ad esempio, per confrontare l'immagine finale che sarà una versione estesa con altro materiale, come con l'IA. O una foto estesa anche per avere una cornice diversa. 
+<br>
+Per farlo, ho creato un pannello con 4 cursori per regolare con precisione l'immagine a sinistra rispetto a destra.
+
+<img src="https://github.com/user-attachments/assets/0155658c-d682-41b8-972f-250345601230" alt="image" style="max-width: 100%; height: auto;">
+
+Puoi impostare i valori da finestre
+
+<img src="https://github.com/user-attachments/assets/8fce31cc-bdfb-4455-a0a7-54ec79b2f915" alt="image" style="max-width: 100%; height: auto;">
+
+O dal vivo schermo
+
+<img src="https://github.com/user-attachments/assets/5ff73fc9-9bff-43cb-8f81-b1de19023140" alt="image" style="max-width: 100%; height: auto;">
+
+A seconda dell'immagine, i valori si aggiorneranno tra schermo intero e finestra a finestra. Logico perché in schermo intero siamo in 16:9 e in finestra è in base al rapporto finale dell'immagine a destra.
+
+Tutti i cursori (saltando l'opacità che va da 0 al 100%) vanno da -100 a 100. Hai anche le frecce, per essere più precisi. 
+Puoi resettare tutti i cursori ai valori predefiniti tramite il grande pulsante "Reset all value" oppure farlo uno per uno tramite le icone accanto a ciascun cursor.
+
+Funziona anche su smartphone e tablet con supporto per la rotazione dello schermo (incluso schermo intero).
+
+### **Cronologia:**
+
+Cerca e modifica i tuoi confronti utilizzando la cronologia nella barra laterale.
+
+<img src="https://github.com/user-attachments/assets/8cb5ea85-5119-4776-ba8a-0460769bb0c4" alt="image" style="max-width: 100%; height: auto;">
+
+<br>
+
+<img src="https://github.com/user-attachments/assets/68bf291b-f9ac-4f77-820c-092aaa860d54" alt="image" style="max-width: 100%; height: auto;">
+
+<br>
+
+È possibile eliminare o aggiungere ai preferiti ogni singolo confronto. In alternativa, è possibile eliminare tutto utilizzando il pulsante rosso "Elimina tutto". L'intero elenco verrà rimosso. È inoltre possibile importare ed esportare l'intera cronologia in formato JSON.
+
+<img src="https://github.com/user-attachments/assets/b567baea-7f78-4385-8a57-91e4f5b36e48" alt="image" style="max-width: 100%; height: auto;">
+
+<br>
+
+Se si importa la cronologia con voci identiche al file JSON, verrà visualizzata una finestra di dialogo che chiede se si desidera "sostituire", "aggiungere una copia" o semplicemente "annullare".
+
+<img src="https://github.com/user-attachments/assets/aa2dc24f-10b3-4db5-b40a-7101689f2e43" alt="image" style="max-width: 100%; height: auto;">
+
+<br>
+
+Se desideri esportare o eliminare parte della cronologia in uno o due clic, puoi tenere premuto (circa 2 secondi) su una delle voci e queste verranno selezionate tutte.
+
+<img src="https://github.com/user-attachments/assets/ee966842-c711-48ff-b202-f66f078ee743" alt="image" style="max-width: 100%; height: auto;">
+
+Potrai quindi selezionare una o più voci che desideri esportare o eliminare. Esempio:
+
+<img src="https://github.com/user-attachments/assets/1ef6ca64-372c-4b98-bc4c-651ad8f35c06" alt="image" style="max-width: 100%; height: auto;">
+
+Naturalmente, è disponibile il pulsante "Seleziona tutto" per selezionare tutte le voci. Questa funzione è ideale se si desidera escludere alcune voci (ad esempio, 2 o 3) da un numero elevato di voci della cronologia.
+
+<img src="https://github.com/user-attachments/assets/63fd57f8-6209-44a3-b4bf-3e3469824e89" alt="image" style="max-width: 100%; height: auto;">
+
+Il terzo pulsante, invece, permette semplicemente di annullare l'operazione uscendo dalla modalità di selezione.
+
+<img src="https://github.com/user-attachments/assets/62bdc8a4-ddbf-4f03-9522-3df9ec5da1ed" alt="image" style="max-width: 100%; height: auto;">
+
+### **Inversione dei link:**
+
+Se hai accidentalmente invertito link o immagini, non preoccuparti! Non c'è bisogno di ricominciare da capo. È disponibile un pulsante "Inverti" per correggere link o immagini invertiti, che aggiorna automaticamente la visualizzazione dopo essere stato cliccato.
+
+<img src="https://github.com/user-attachments/assets/fc1f95f5-8497-495d-8049-8bd0327000d4" alt="immagine" style="max-width: 100%; height: auto;">
+
+<br>
+
+Il confronto delle immagini ora è corretto.
+
+<img src="https://github.com/user-attachments/assets/21007649-43cd-48bd-9b8a-ad8e2578772e" alt="immagine" style="max-width: 100%; height: auto;">
+
+<br>
+
+### **Compatibilità estesa:**
+Funziona con i link di Google Drive e con qualsiasi servizio di hosting di immagini esterno. Funziona perfettamente su dispositivi touch come smartphone e tablet.
+
+### **Interfaccia personalizable:**
+* Passa dalla modalità scura a quella chiara in base alle tue preferenze.
+* Controllo intelligente del tema in base alle impostazioni predefinite del browser.
+
+### **Multilingue:**
+* Supporto integrato per cambiare la lingua in un clic. Cinque lingue disponibili:
+    - Francese
+    - Inglese
+    - Tedesco
+    - Italiano
+    - Spagnolo
+* Controllo intelligente della lingua predefinita in base alla lingua del browser. Se la lingua non è disponibile, il sistema utilizzerà l'inglese.
+
+### **Altri elementi grafici:**
+* Contatore di visite in basso a destra (potrebbe non essere visibile con AdBlock attivo).
+* Link GitHub alla documentazione a sinistra dei crediti.
+
+# 🚀 **Come usarlo?**
+
+### **Recuperare i link (se la modalità "Incolla link URL" è attiva):**
+Copia l'URL delle immagini (Google Drive, Imgur o altro).
+
+### **Configurare la visualizzazione:**
+Incolla i link nei campi corrispondenti e aggiungi un titolo a ogni immagine.
+
+### **Usare i pulsanti "Sfoglia" (se la modalità "Carica via ImgBB" è attiva):**
+Seleziona il file dalla tua cartella locale per importarlo.
+
+### **Generare:**
+Clicca sul pulsante "Genera visualizzazione" per visualizzare il confronto.
+
+### **Analizzare:**
+Usa il mouse per zoomare su aree specifiche, se necessario.
+
+<img src="https://github.com/user-attachments/assets/d6329a6a-9605-4763-b55b-109f052ae6b1" alt="image" style="max-width: 100%; height: auto;">
+
+### **Copia del link:**
+Clicca su "Copia link di condivisione" per generare un link.
+
+
+## 📺 Tutorial: Come usare lo strumento di confronto
+
+Impara a integrare le tue immagini e a generare una visualizzazione comparativa in pochi clic. Questo video ti mostra come recuperare **link diretti** da diversi servizi di hosting di immagini compatibili.
+
+![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)
+
+<p align="center">
+<a href="https://www.youtube.com/watch?v=KWQblJgHV18">
+<img src="https://img.youtube.com/vi/KWQblJgHV18/maxresdefault.jpg" alt="Tutorial Comparatore di immagini" width="100%">
+</a>
+</p>
+
+### 🛠️ Punti chiave affrontati:
+* **Hosting di immagini:** Utilizzo di Zupimages, Freeimage.host, ImgBB, PostImage e Imgur.
+* **Estrazione di link diretti:** Come recuperare l'URL che termina in `.jpg`, `.png` o `.webp` (indispensabile per la visualizzazione).
+* **Personalizzazione:** Modifica dei titoli (FR, EN, IT, ES, DE) e gestione della modalità a schermo intero.
+* **Condivisione:** Generazione di un link unico tramite GitHub per condividere il tuo confronto. Ho aggiunto l'API di TinyURL per abbreviare il link di condivisione. Quindi si aprirà una nuova finestra, ma puoi cliccare sull'area di anteprima per accedere direttamente al confronto delle immagini.
+* **Risoluzione:** Supporto per immagini ad alta risoluzione. Si prega di notare che il caricamento delle immagini potrebbe richiedere un po' più di tempo prima che vengano visualizzate.
+
+## 🚀 Prossimi passi (Roadmap)
+
+- [ ] **Verificare la sicurezza:**
+
+<br>
+<hr size="10">
+<br>
+
+## 📜 Elenco degli aggiornamenti di EnhancelyCompare: 
+
+22/03/2026:
+* Creazione del comparatore di immagini.
+* Rinominato index in index.html.
+* Aggiornamento del titolo e ottimizzazione dei link di confronto delle immagini.
+* Aggiornamento del titolo e ottimizzazione del rendering delle immagini.
+* Aggiornamento del titolo e correzione dei problemi di visualizzazione delle immagini.
+* Ristrutturazione della struttura e dello stile HTML per il comparatore di immagini.
+* Aggiornamento HTML per tema e funzionalità Dark Edition.
+* Passaggio alla versione 17 con supporto per il tema chiaro.
+* Aggiornamento del titolo in index.html.
+* Aggiunto collegamento favicon in index.html.
+* Aggiornamento del link favicon in index.html.
+* Aggiornamento del link favicon con parametro di query versione.
+* Aggiornamento di index.html.
+* Revisione dei crediti e delle traduzioni a piè di pagina.
+* Migliorata la visibilità e il centraggio di maschere e maniglie.
+* Rielaborazione dei CSS per gli elementi before-mask e handle.
+* Migliorata visibilità e centraggio delle maniglie.
+
+23/03/2026:
+* Refactoring della logica di calcolo e aggiornamento delle dimensioni della viewport.
+* Aggiunta di un pulsante di ripristino e miglioramento della funzione di zoom.
+* Aggiunta di controlli flottanti e miglioramento della gestione del layout.
+* Refactoring della struttura HTML e miglioramento dello stile.
+* Correzione della traduzione italiana e ottimizzazione del testo dell'URL.
+* Rimozione del supporto per le lingue italiano e spagnolo.
+* Aggiunte opzioni di lingua italiana e spagnola.
+* Refactoring degli stili per un layout migliore e maggiore reattività.
+* Interazione touch e prestazioni migliorate in index.html.
+* Ottimizzazione della struttura e dello stile HTML del comparatore di immagini.
+* Aggiornamento index.html
+* Aggiornamento index.html
+* Aggiornamento index.html
+* Aggiornamento index.html
+* Aggiornamento index.html
+
+24/03/2026:
+* 27 patch di miglioramento.
+
+25/03/2026:
+* 5 patch di miglioramento.
+
+26/03/2026:
+* 7 patch di miglioramento.
+
+27/03/2026:
+* 4 patch di miglioramento.
+
+28/03/2026:
+* 20 patch di miglioramento.
+
+29/03/2026:
+* 9 patch di miglioramento.
+
+30/03/2026:
+* 7 patch di miglioramento.
+
+31/03/2026:
+* 13 patch di miglioramento.
+
+03/04/2026:
+* 4 patch di miglioramento.
+
+05/04/2026:
+* 8 patch di miglioramento.
+
+08/04/2026:
+* 16 patch di miglioramento.
+
+09/04/2026:
+* 2 patch di miglioramento.
+
+10/04/2026:
+* 1 patch di miglioramento.
+
+12/04/2026:
+* 4 patch di miglioramento.
+
+24/04/2026:
+* Aggiornato il link Freeimage per puntare alla pagina di download.
+
+25/04/2026: 
+* Cambio del servizio di upload: da Freeimage.host a ImgBB.
+* Migliorare struttura e stile HTML.
+
+26/04/2026: 
+* Spostamento del menu a tendina della lingua, precedentemente in basso a sinistra, in alto a destra accanto al pulsante dei temi.
+* Regolazione del menu a tendina per passare dalla modalità di incolla link nei campi di testo alla modalità di caricamento tramite ImgBB. 
+Ora, aprendo l'interfaccia, per impostazione predefinita è attiva la modalità "Carica via ImgBB". I pulsanti di hosting sono nascosti in questa modalità.
+
+28/04/2026:
+* Aggiornamento della viewport per ridurre al minimo lo spostamento tra modalità normale e schermo intero.
+* Miglioramento dello stile e della funzionalità del pulsante di download.
+    - Aggiunta di stili al passaggio del mouse per i pulsanti di download e migliorata funzionalità di download con supporto drag-and-drop.
+    - Aggiunta una barra di avanzamento del download e contenitori di pulsanti.
+    - Aggiornato stile barra di avanzamento e pulsanti durante il caricamento.
+
+29/04/2026:
+* Logica di rendering e trasformazione delle immagini migliorata.
+    - Refactoring della funzione di rendering per una migliore gestione e trasformazione delle immagini.
+* Migliorata logica di ridimensionamento finestre e commenti
+    - Revisione dei commenti e logica di ricalibrazione dello zoom migliorata.
+
+30/04/2026:
+* Stile aggiornato della barra di avanzamento e dei pulsanti durante il caricamento.
+    - Aggiunta di una percentuale di avanzamento.
+* Comportamento aggiornato della barra di avanzamento durante il caricamento.
+    - Aggiornamento minore. Ripristino della barra di pulizia che convalida il caricamento.
+* Aggiornati messaggi di avviso di copia in più lingue.
+* Migliorati gli effetti hover e di attivazione dei pulsanti
+    - Effetti hover e attivazione aggiunti ai pulsanti per migliorare la coerenza dell'interfaccia utente.
+* Rilevamento della lingua aggiunto e traduzione iniziale.
+    - Consente l'impostazione predefinita della lingua corretta in base alla lingua del browser.
+
+01/05/2026:
+* Refactoring del rilevamento della lingua e inizializzazione del tema.
+    - Aggiunta l'automazione del passaggio dal tema scuro a quello chiaro in base al tema predefinito del browser. 
+    - Aggiunto un listener in tempo reale delle modifiche al tema del sistema.
+
+02/05/2026:
+* Aggiunta anteprima automatica e funzionalità di convalida file per caricamenti di immagini, inclusi elementi dell'interfaccia utente per mostrare file selezionati e barre di avanzamento.
+    - Implementare il sistema automatico di anteprima e validazione dei file caricati.
+* Sostituisci il vecchio contatore con hitwebcounter
+    - Il vecchio contatore di freecounterstat.com sembra morto.
+
+03/05/2026:
+* Aggiornamento dei meta tag title e viewport in index.html.
+    - Automazione della generazione della viewport. 
+    - Automazione in tempo reale dell'aggiornamento del titolo durante la compilazione di ciascun campo titolo.
+    - Modifica del titolo del programma "Semplice comparatore di immagini" in "Benvenuto su EnhancelyCompare"
+    - Modifica di "Copia link GitHub" in "Copia link di condivisione <img src="https://img.icons8.com/material-outlined/24/FFFFFF/share.png" width="16" height="16" style="vertical-align: middle; position: relative; top: -1px; margin-left: 2px;">"
+    - Aggiornamento del tag title con il nome "EnhancelyCompare" per l'anteprima nella scheda del browser.
+* Aggiunta un'intestazione e stile del tema
+    - Riprogettazione dello stile di intestazione e dei controlli, aggiornamento dei colori del tema.
+    - Stile del pulsante Home aggiornato e layout dell'intestazione aggiunto.
+* Riposizionamento del pulsante di cancellazione file.
+
+04/05/2026:
+* Intestazione fissa e reso selezionabile il nome.
+    - Corretta l'intestazione fluttuante per renderla fissa
+* Impedita la selezione del testo nell'area di visualizzazione dello slider.
+    - La proprietà user-select è stata modificata per impedire la selezione del testo ed è stato aggiunto webkit-user-select per garantire la compatibilità.
+* Aggiornato il link nel piè di pagina al wiki di GitHub.
+* Rimozione del ritorno automatico della barra di scorrimento della viewport quando viene rilasciata e aggiunto il ricentramento della barra ad ogni aggiornamento della viewport.
+* Aggiunti stili reattivi per schermi piccoli
+* Stili di intestazione migliorati per allineamento e spaziatura.
+    - Stili aggiunti all'intestazione per un migliore allineamento e un riempimento più preciso.
+
+05/05/2026:
+* Sostituito il pulsante Home con un marchio cliccabile.
+* Regolazione stili e media query per il titolo principale.
+    - Regolazione dell'altezza del titolo principale in modalità verticale per smartphone.
+
+06/05/2026:
+* Ho rivisto la logica di cambio lingua e ripulito il CSS.
+    - Ho aggiornato il link wiki in base alla lingua selezionata nella funzione changeLang e ho rimosso le dichiarazioni !important non necessarie.
+* Riadattare gli stili dell'intestazione per schermi di piccole dimensioni.
+* Revisionare i messaggi di hostHelp per maggiore chiarezza.
+    - Aggiornare il testo di aiuto per l'importazione di link alle immagini in diverse lingue.
+
+07/05/2026:
+
+* Aggiunta della funzionalità di compressione WebP e aggiornamenti all'interfaccia utente.
+* Implementazione del cambio lingua con supporto per la rotellina del mouse.
+    - Aggiunta la funzionalità di cambio lingua tramite gli eventi della rotellina del mouse.
+* Aggiornati i segnaposto per i campi di input per il supporto multilingue.
+    - Aggiornati i segnaposto per i campi di input in più lingue.
+
+08/05/2026:
+
+* Aggiungi un listener per gli eventi della rotellina del mouse per la selezione della modalità.
+    - Ora è possibile scorrere utilizzando il pulsante di selezione della modalità.
+* Correggi la rientranza e riordina il paragrafo host-help-text.
+
+10/05/2026:
+
+* Aggiunta una barra laterale con la cronologia dei confronti.
+    - Aggiunta una nuova funzionalità: una barra laterale `LocalStorage` che consente di recuperare e modificare i confronti. Possono essere link o titoli. Le modifiche verranno visualizzate nella cronologia. È inoltre possibile eliminare ogni confronto singolarmente o eliminarli tutti in una volta. Ovviamente, trattandosi di `LocalStorage`, eliminando la cronologia del browser si perderanno tutti i confronti.
+* Implementata la generazione di miniature e aggiornato il metodo saveComparison.
+    - Aggiunta una funzione per generare una miniatura 40x40 da un URL di immagine, con fallback per problemi CORS. Aggiornata la funzione saveComparison per utilizzare la miniatura generata.
+* Implementata la rilevazione della modalità di condivisione in index.html.
+    - Aggiunta la rilevazione sincrona della modalità di condivisione per evitare lo sfarfallio della barra laterale.
+* Aggiunta animazione di riflesso ai pulsanti quando il mouse si posiziona sopra di essi.
+
+11/05/2026:
+
+* Regola la posizione e lo z-index della barra laterale.
+    - Regola l'altezza della barra laterale in modo che si posizioni appena sotto l'intestazione.
+* Implementata la funzione di attivazione/disattivazione della modalità a schermo intero con mantenimento della posizione centrale.
+    - Aggiunta la funzionalità di attivazione/disattivazione della modalità a schermo intero con mantenimento della posizione centrale.
+* Aggiunto un pulsante di scambio per i campi di input.
+    - È stato aggiunto un pulsante di scambio per consentire di passare da un campo di input all'altro e gli stili sono stati aggiornati.
+
+13/05/2026:
+
+* Migliora lo stile della barra laterale con lo pseudo-elemento `before`.
+    - Aggiunto uno pseudo-elemento alla barra laterale per la regolazione visiva.
+
+14/05/2026:
+
+* Migliora gli effetti di transizione SVG nel pulsante di scambio.
+    - Aggiungi effetti di transizione fluidi per SVG nel pulsante di scambio.
+
+15/05/2026:
+
+* Aggiungi un effetto di rotazione al passaggio del mouse sul pulsante di scambio.
+    - L'icona SVG ora ruota di 180° al passaggio del mouse.
+
+16/05/2026:
+
+* Aggiornato il file index.html con diverse modifiche di stile e visualizzazione.
+    - Aggiunto un effetto di riflesso ai pulsanti interni della finestra di visualizzazione. Inoltre, apportate piccole modifiche allo spinner e al suo contenitore.
+* Riorganizzare il layout e gli stili di selezione della modalità.
+    - Ricentrare il pulsante della modalità per un perfetto allineamento verticale tra i campi del titolo e i pulsanti "Sfoglia".
+
+02/06/2026:
+
+* Aggiungi gli eventi di Google Analytics per le interazioni nella barra laterale.
+
+03/06/2026:
+
+* Implementato il monitoraggio di Google Analytics per le azioni nella barra laterale.
+    - Aggiunto il monitoraggio degli eventi di Google Analytics per le modifiche e l'aggiunta di elementi alla barra laterale.
+
+05/06/2026:
+
+* Aggiunte informazioni sul formato e sulla risoluzione delle immagini alle voci della cronologia.
+* Traduzioni aggiornate per le voci storiche e formattazione corretta in index.html.
+
+08/06/2026:
+
+* Rifattorizzare i pulsanti nella barra laterale e importare stili modali
+    - Modifica del pulsante "Elimina tutto" della barra laterale e aggiunta di 2 nuovi pulsanti per importare ed esportare il contenuto delle voci della barra laterale.
+* Aumenta le dimensioni delle miniature nelle voci della cronologia.
+
+09/06/2026:
+
+* Corretto un bug nelle nuove voci della cronologia.
+    - Quando si aggiungeva un nuovo confronto, le informazioni sulla risoluzione e il formato non venivano visualizzate al primo tentativo. Bisognava cliccare sulla voce per far sì che l'aqualificazione fosse completata. Ora è sistemato.
+
+10/06/2026:
+
+* Regola lo stile delle icone delle voci della cronologia della barra laterale.
+    - Le icone nelle voci della barra laterale sono ora perfettamente trasparenti e allineate verticalmente invece che orizzontalmente.
+* Implementa una modalità multi-selezione con barra d'azione.
+    - Aggiunta la possibilità di selezionare una o più voci per poter esportare o cancellare la selezione. Per farlo, basta una pressione di 2 secondi per attivare il sistema. Appariranno 2 nuovi pulsanti. Un cesto🗑 e una croce❌. La prima per cancellare la selezione, la seconda per annullarla.
+
+11/06/2026:
+
+* Aggiungi un pulsante e la funzione di selezione completa.
+* Funzionalità di zoom migliorate e aggiunta una maschera adattiva basata sul tema sotto l'immagine a sinistra.
+    - Aggiunta dello sfondo al container zoom e aggiornata le dimensioni di zoomerB.
+
+12/06/2026:
+
+* Correzione di bug: Impossibile rigenerare la voce di confronto se viene eliminata.
+    - Se creiamo un nuovo confronto e cancelliamo la voce dalla cronologia, ora possiamo rigenerare la voce.
+
+13/06/2026:
+
+* Elimina la chiave API e aggiorna l'endpoint di upload (nuova chiave API generata).
+    - Trasferimento di "enhancelycompare" a CloudFlare e nascondere la chiave API.
+* Aggiorna i link di GitHub al nuovo repository.
+* Aggiornato l'URL base del protocollo file.
+
+14/06/2026:
+
+* Gestione migliorata degli input e aggiornamenti di memoria locale.
+    - Riprogettato il gestore di eventi di input per una gestione più efficiente degli aggiornamenti locali di memoria e una corretta separazione delle nuove voci.
+* Selettori di elementi della storia del rifattoramento in index.html.
+    - 2 piccole correzioni. Cambiato l'ordine in cui le voci venivano registrate in ordine decrescente in un ordine crescente più logico e corretto i titoli che non venivano aggiornati in tempo reale durante la modifica di una voce storica.
+* Aggiornare i messaggi di conferma e importare i testi di errore. 
+    - Aggiunto il messaggio di allarme "❌ File JSON non valido." nelle 5 lingue dell'interfaccia.
+
+15/06/2026:
+
+* Riprogettato la gestione delle date nelle voci storiche.
+* Aggiorna il titolo e aggiungi la meta descrizione in index.html.
+* File index.html migliorato con tag meta Open Graph.
+    - Aggiunta di tag meta Open Graph per una migliore condivisione sui social media.
+
+16/06/2026:
+
+* Gestione dello storage locale migliorata per le voci di swap.
+    - Funzionalità aggiunte per salvare i dettagli degli scambi nella memoria locale e aggiornare lo stato di modifica delle voci.
+
+17/06/2026:
+
+* Aggiunti tag meta Open Graph e Twitter a index.html.
+    - Aggiunta una meta linea per mostrare una miniatura sotto il link una volta pubblicata su altri siti e social network.
+* Aggiungi il meta tag con il nome del sito Open Graph.
+
+18/06/2026:
+
+* Aggiorna la meta descrizione e i tag Open Graph.
+
+19/06/2026:
+
+* Aggiunto uno stile di pulsante di avviso per l'azione Cancella.
+    - Sostituito l'icona del bidone della spazzatura 🗑 con una versione SVG usata sugli altri pulsanti.
+
+20/06/2026:
+
+* Aggiungi una sezione per le donazioni responsiva e le relative traduzioni.
+
+21/06/2026:
+
+* Aggiungi un menu a tendina per la lingua personalizzata con indicatori.
+    - È stata aggiunta una bandierina a sinistra di ciascuna lingua nel menu a tendina delle lingue. Questo riduce lo spazio occupato sullo schermo in modalità verticale, poiché sarà visibile solo la bandierina. Se si fa clic sul pulsante, i nomi delle lingue verranno comunque visualizzati accanto ad essi nel menu a tendina.
+
+23/06/2026:
+
+* Pulsante toggle per aggiungere tema con funzionalità tooltip.
+    - Il pulsante tema è stato migliorato con un'icona di sole e luna solo su mobile e tablet per risparmiare un po' di spazio.
+
+24/06/2026:
+
+* Corretto la visibilità delle icone dei temi e la logica delle etichette dei pulsanti.
+    - Invertire la logica delle icone e dei nomi dei temi di luce e oscurità.
+
+26/06/2026:
+
+* Integra la funzionalità di download Freeimages
+    - Aggiunta la compatibilità del modulo di upload Freeimage tramite API nel file HTML, includendo nuovi pulsanti e funzionalità per gestire i caricamenti tramite Freeimage.
+* Integra il Freeimage SDK per caricare immagini e aggiornare i pulsanti di caricamento.
+    - Integrazione del Freeimage SDK e aggiornamento delle funzionalità dei pulsanti di upload.
+* Rifattorizzare la logica di caricamento delle immagini e pulire l'HTML.
+    - Rimossi i div tag contenteditable non utilizzati e modificato gli attributi dei pulsanti per la funzionalità di caricamento delle immagini. Ho aggiornato la logica del download endpoint e pulito il codice rimuovendo la funzione initPupObserver.
+
+27/06/2026:
+
+* Ridisegnato la logica per il caricamento delle immagini e il salvataggio della risoluzione.
+* Aggiungere la logica di confronto degli URL nella funzione saveAndInit.
+* Correggere la condizione di aggiornamento di localStorage nell'evento di input.
+
+28/06/2026:
+
+* Riorganizzazione della gestione degli ID per il salvataggio delle voci della barra laterale.
+    - Prima, quando creavi un nuovo confronto sopra quello precedente senza aggiornare la pagina, la voce già presente nella barra laterale veniva sovrascritta dalla nuova. Era quindi necessario aggiornare la pagina per aggirare il problema. Ho risolto questo problema: d'ora in poi, non è più necessario ricaricare la pagina per fare un nuovo confronto, e le nuove non sovrascriveranno più quelle precedenti nella barra laterale.
+
+29/06/2026:
+
+* Abilita l'importazione di più file nella funzione importHistory e annulla durante l'importazione.
+    - Ora puoi importare diversi file contemporaneamente più una piccola correzione della direzione di importazione. Prima, i file importati venivano posti sopra quelli precedenti. Ora si metteranno sotto. Il che è più logico.
+
+30/06/2026:
+
+* Gestione migliorata delle dimensioni dei file e del salvataggio della risoluzione.
+    - Aggiunta la funzionalità di visualizzazione delle dimensioni dei file e migliorata la logica di salvataggio della risoluzione.
+
+01/07/2026:
+
+* Ridisegnato la logica della risoluzione dell'immagine in index.html.
+    - Gestione della risoluzione dell'immagine riprogettata per utilizzare targetId e aggiungere controlli di dimensione prima di recuperare le dimensioni dei file. In particolare, questo permette di aggiornare le vecchie voci della barra laterale che non contengono le nuove informazioni sulla dimensione del file aggiunte come risultato dell'aggiornamento del confrontatore di immagini. È sufficiente cliccare su ciascuna voce nella barra laterale per aggiornarla con le nuove informazioni sul peso dell'immagine.
+
+04/07/2026:
+
+* I criteri di validazione delle immagini in index.html sono stati modificati.
+    - I tipi di immagine consentiti sono stati aggiornati e la dimensione massima dei file è stata aumentata.
+
+07/07/2026:
+
+* Aggiungi il meta tag di verifica del sito di Google.
+
+09/07/2026:
+
+* Aggiunto un pannello di regolazione multi-rapporto per l'immagine a sinistra
+
+    - Aggiunta di un pannello di regolazione se il rapporto dell'immagine di sinistra differisce da quello di destra tramite 4 cursori. 
+      - Un cursore per lo zoom
+      - Un cursore per l'opacità
+      - Un cursore per l'orizzontale
+      - Un cursore per la verticale.
+
+10/07/2026
+
+* Aggiunta la logica di analisi delle regolazioni e di gestione degli URL.
+    - Aggiunto il salvataggio dei valori dal pannello di regolazione multi-rapporto all'URL di condivisione.
+
+11/07/2026:
+
+* Aggiornato il meta tag viewport per il design responsivo.
+
+12/07/2026:
+
+* Migliorare la gestione delle transizioni a schermo intero
+    - Rifattorizzare la logica delle transizioni a schermo intero per gestire correttamente le transizioni autentiche...
+
+14/07/2026:
+
+* Migliorata la larghezza e l'allineamento dei campi di input per schermi più grandi.
+    - Aggiunta una media query per campi di input più ampi su schermi più grandi e regolate le proprietà flex per l'allineamento.
+
+15/07/2026:
+
+* Modificata la larghezza del campo di input e la gestione del salvataggio dell'ID di destinazione.
+    - Larghezza del campo di input aggiornata per una migliore visibilità e logica di salvataggio dell'ID di destinazione modificata.
+
+17/07/2026:
+
+* Risolto il problema per cui il nome "EnhancelyCompare" veniva leggermente troncato sul pulsante Home in modalità verticale su dispositivi mobili.
+* Implementato il rilevamento e il salvataggio del tema.
+    - Aggiunto il rilevamento sincrono del tema e il supporto per localStorage per i temi chiari e scuri.
+* Migliorati gli stili del tema chiaro e la funzionalità di cambio tema.
+    - Aggiornati gli stili del tema chiaro e rimossa la classe anti-flash dopo il cambio tema.
+* Corretto il rallentamento dei file chip durante il cambio di modalità di upload.
+    - In modalità upload, dopo aver selezionato un file (chip visibile), passare da "ImgBB" a "Freeimage.host" (o viceversa) faceva smettere i chip di anteprima .file — il pulsante Browse riappariva sopra il chip invece di essere nascosto. Questa questione è ora risolta.
+
+18/07/2026:
+
+* Aggiunto un file di sicurezza "_header".
+* Caricamento migliorato dei loghi di hosting.
+* Caricamento migliorato delle miniature laterali.
+* Caricamento delle bandiere migliorato per lingue diverse.
+* Migliorato il carico del contatore visite.
+* Ha migliorato il file index.html con pre-login e caricamento lento.
+    - Aggiunti collegamenti pre-connessione per ottimizzare le prestazioni e aggiornato le immagini delle opzioni linguistiche per utilizzare il caricamento lento.
+* Riduzione del CORS nei 3 file js (upload.js, upload-freeimage.js e filesize.js).
+* Migliora l'accessibilità con attributi aria-labels in HTML.
+    - I pulsanti e i menu a tendina sono stati aggiornati con attributi aria-labels per una migliore accessibilità.
+
+19/07/2026:
+
+* Aggiungi l'etichetta aria-label al selettore della lingua per l'accessibilità.
+* Aggiunto un file "robots.txt"
+    - Aggiunta una scheda "robots.txt" per una migliore indicizzazione.
+* Aggiunta una llms.txt per l'inferenza.
+    - Fornisce informazioni che permettono agli LLM di utilizzare un sito web al momento dell'inferenza.
+* Aggiunte le intestazioni di sicurezza al file _header.
+    - Aggiunte le intestazioni Strict-Transport-Security e Cross-Origin-Opener-Policy.
+* Aggiornato le intestazioni di sicurezza nel file _headers.
+    - Aggiunta la direttiva "preload" all'intestazione Strict-Transport-Security.
+
+20/07/2026:
+
+* Riorganizza gli stili per il layout mobile e la spaziatura dell'intestazione.
+
+21/07/2026:
+
+* Rimuovere il tracciamento di Google Analytics dal file index.html.
+    - Rimossi gli script e le chiamate di tracciamento eventi di Google Analytics dalla barra laterale a favore della versione integrata di CloudFlare.
+
+24/07/2026 :
+
+* Gestione degli eventi riprogettata per una maggiore sicurezza.
+    - Rimossi i gestori di eventi integrati e aggiunti ascoltatori di eventi per una migliore conformità con la Content Security Policy (CSP).
+* Aggiornate le intestazioni di sicurezza e aggiunta dell'intestazione Content-Security-Policy.
+* Aggiorna le intestazioni di sicurezza nel file _headers.
+* Cambia le intestazioni di sicurezza nel file _headers.
+    - Aggiornamento della politica di sicurezza dei contenuti e aggiunta di una fonte di connessione aggiuntiva.
+
+25/07/2026:
+
+* Rimuovere il collegamento pre-connessione a freeimage.host.
+    - Rimosso l'SDK Freeimage che non era in uso.
+* Ripristina le intestazioni di sicurezza nel file _headers.
+    - Aggiornamento ontent-Security-Policy con la rimozione dello SDK Freeimage.host nel _headers.
+
+26/07/2026:
+
+* Corretto il gestore di eventi che prevede di cliccare sul pulsante commit per evocare una funzione.
+* Ripristina le intestazioni di sicurezza nel file _headers.
+* Rielaborò la logica per regolare la modalità a schermo intero.
+    - Riprogettato la gestione della regolazione della modalità a schermo intero per garantire la conversione simmetrica dei valori in tempo reale durante input e output, sostituendo il precedente metodo di ripristino snapshot.
+* Ripristina le intestazioni di sicurezza nel file _headers.
+
+29/07/2026:
+
+* Ridisegnato la gestione delle cuffie a rotazione a schermo intero e il ridimensionamento.
+    - Unificare ascoltatori separati di ridimensionamento per la gestione della rotazione a schermo intero per garantire un ordine di rendering corretto ed evitare salti di layout.
+* Aggiornato le intestazioni di sicurezza nel file _headers.
+    - Aggiornate le intestazioni di sicurezza nel file _headers per corrispondere alle modifiche nel file index.html.
+
+31/07/2026:
+
+* Implementata la limitazione della velocità degli indirizzi IP nell'API filesize.js.
+    - Aggiunta del limite di velocità degli indirizzi IP alla funzione onRequestGet e rifattorizzazione del codice per chiarezza.
+* Implementato la limitazione di velocità e il controllo della dimensione delle immagini nel file upload-freeimage.js.
+    - Aggiunta della limitazione di velocità e della validazione della dimensione dell'immagine alla funzione upload.js.
+* Implementato la limitazione di velocità e il controllo della dimensione delle immagini nel file upload.js.
+    - Aggiunta della limitazione della velocità degli indirizzi IP e della validazione della dimensione dell'immagine.
+
+02/08/2026 :
+
+* Rimossa l'opzione Freeimage e aggiornato la modalità di selezione.
+    - Freeimage.host è stato rimosso dal menu a tendina. Questo servizio era diventato inattivo a causa di un errore HTTP 400 e del seguente messaggio di errore: "Non sei autorizzato a utilizzare questo sito web." Sembra che questo servizio non accetti più richieste da Cloudflare.
+* Aggiornato gli hash del file _headers.
+
+10/08/2026:
+
+* Aggiungere traduzioni per "createdOn" e migliorare la gestione dei dati EXIF.
+    - Aggiunta della traduzione di "createdOn" per più lingue e aggiornata la gestione dell'estrazione della data EXIF per i file caricati.
+* Aggiornato le intestazioni di sicurezza nel file _headers.
+
+11/08/2026:
+
+* Correggi la traduzione francese e spagnola di "modified" e cambia la posizione di (modified) in basso.
+* Aggiornato le intestazioni di sicurezza nel file _headers.
+* Aggiorna i link wiki in modo che puntino ai file Markdown.
