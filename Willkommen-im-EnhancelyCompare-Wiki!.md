@@ -682,3 +682,4 @@ Jetzt ist beim Öffnen der Benutzeroberfläche standardmäßig der Modus "Upload
 * Verbesserung des responsiven Designs und Aktualisierung des Aufruf-Counter-Images.
     - Eine Medienanfrage für kleinere Bildschirme hinzugefügt und die Bildeigenschaften des Besuchszählers aktualisiert.
 * Aktualisieren Sie die Bildattribute und korrigieren Sie die HTML-Struktur.
+* Passen Sie die Größe des Besuchszählerbildes für die mobile Anzeige an.
