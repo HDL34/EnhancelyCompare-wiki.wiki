@@ -672,3 +672,8 @@ Ahora, al abrir la interfaz, el modo predeterminado es "Subir vía ImgBB". Los b
 * Corregir la traducción al francés y español de "modified" y cambiar la ubicación de (modified) al final.
 * Actualizado las cabeceras de seguridad en el archivo _headers.
 * Actualiza los enlaces de la wiki para que apunten a los archivos Markdown.
+
+12/08/2026:
+
+* Mejorar el diseño responsivo y actualizar la imagen del contador de visitas.
+    - Se añadió una consulta de medios para pantallas más pequeñas y se actualizaron las propiedades de imagen del contador de visitas.
