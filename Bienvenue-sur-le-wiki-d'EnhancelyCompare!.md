@@ -725,3 +725,4 @@ Maintenant, en ouvrant l'interface, on a d'abord le mode "Uploader via ImgBB" pa
 
 * Améliorer la conception réactive et mettre à jour l’image du compteur de visites.
     - Ajout d’une requête média pour les écrans plus petits et mise à jour des propriétés d’image du compteur de visites.
+* Mettre à jour les attributs de l'image et corriger la structure HTML.
