@@ -712,3 +712,8 @@ April 28, 2026:
 * Fix French and Spanish translation for "modified" and change the location of (modified) downwards.
 * Update security headers in _headers file.
 * Update wiki links to point to markdown files.
+
+12/08/2026:
+
+* Enhance responsive design and update visit counter image.
+    - Added a media query for smaller screens and updated the visit counter image properties.
