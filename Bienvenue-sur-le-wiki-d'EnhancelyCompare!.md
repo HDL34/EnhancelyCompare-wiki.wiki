@@ -720,8 +720,3 @@ Maintenant, en ouvrant l'interface, on a d'abord le mode "Uploader via ImgBB" pa
 * Corriger la traduction française et espagnole de "modifié" et modifier l'emplacement de (modifiée) vers le bas.
 * Mise à jour des en-têtes de sécurité dans le fichier _headers.
 * Mettre à jour les liens wiki pour qu'ils pointent vers les fichiers Markdown.
-
-12/08/2026:
-
-* Mise à jour des liens wiki vers la nouvelle URL du dépôt.
-* Mise à jour des en-têtes de sécurité dans le fichier _headers.
