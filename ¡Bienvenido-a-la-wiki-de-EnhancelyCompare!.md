@@ -677,3 +677,4 @@ Ahora, al abrir la interfaz, el modo predeterminado es "Subir vía ImgBB". Los b
 
 * Mejorar el diseño responsivo y actualizar la imagen del contador de visitas.
     - Se añadió una consulta de medios para pantallas más pequeñas y se actualizaron las propiedades de imagen del contador de visitas.
+* Actualiza los atributos de la imagen y corrige la estructura HTML.
