@@ -676,3 +676,8 @@ Jetzt ist beim Öffnen der Benutzeroberfläche standardmäßig der Modus "Upload
 * Korrigiere die französische und spanische Übersetzung von "modified" und ändere den Standort von (modified) nach unten.
 * Sicherheitsheader in der _headers-Datei aktualisiert.
 * Aktualisieren Sie die Wiki-Links, sodass sie auf die Markdown-Dateien verweisen.
+
+12/08/2026:
+
+* Verbesserung des responsiven Designs und Aktualisierung des Aufruf-Counter-Images.
+    - Eine Medienanfrage für kleinere Bildschirme hinzugefügt und die Bildeigenschaften des Besuchszählers aktualisiert.
