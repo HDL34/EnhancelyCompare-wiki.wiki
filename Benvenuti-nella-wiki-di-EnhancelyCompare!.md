@@ -674,3 +674,8 @@ Ora, aprendo l'interfaccia, per impostazione predefinita è attiva la modalità 
 * Correggi la traduzione francese e spagnola di "modified" e cambia la posizione di (modified) in basso.
 * Aggiornato le intestazioni di sicurezza nel file _headers.
 * Aggiorna i link wiki in modo che puntino ai file Markdown.
+
+12/08/2026:
+
+* Migliorare il design reattivo e aggiornare l'immagine del contatore delle visite.
+    - Aggiunta una media query per schermi più piccoli e aggiornata le proprietà immagine del contatore visite.
