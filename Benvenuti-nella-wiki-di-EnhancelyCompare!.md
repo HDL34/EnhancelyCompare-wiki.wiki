@@ -680,3 +680,4 @@ Ora, aprendo l'interfaccia, per impostazione predefinita è attiva la modalità 
 * Migliorare il design reattivo e aggiornare l'immagine del contatore delle visite.
     - Aggiunta una media query per schermi più piccoli e aggiornata le proprietà immagine del contatore visite.
 * Aggiorna gli attributi dell'immagine e correggi la struttura HTML.
+* Regola le dimensioni dell'immagine del contatore delle visite per la visualizzazione su dispositivi mobili.
