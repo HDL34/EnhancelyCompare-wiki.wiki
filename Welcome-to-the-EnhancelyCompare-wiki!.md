@@ -712,3 +712,8 @@ April 28, 2026:
 * Fix French and Spanish translation for "modified" and change the location of (modified) downwards.
 * Update security headers in _headers file.
 * Update wiki links to point to markdown files.
+
+12/08/2026:
+
+* Update wiki links to new repository URL.
+* Update security headers in _headers file.
