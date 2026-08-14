@@ -685,3 +685,5 @@ Ahora, al abrir la interfaz, el modo predeterminado es "Subir vía ImgBB". Los b
 * Mejoró la compresión de imagen y añadió la traducción automática.
     - Mejora de la calidad de compresión de imagen de 0,75 a 0,85. Se añadió funcionalidad de traducción automática multilingüe a través de la API de DeepL.
 * Actualizado las cabeceras de seguridad en el archivo _headers.
+* Rediseñó la API de traducción para usar JSON.
+    - Actualizó la API de traducción para usar JSON para peticiones y respuestas, mejorando la compatibilidad con la API de DeepL.
