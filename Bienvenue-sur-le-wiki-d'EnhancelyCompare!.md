@@ -727,3 +727,9 @@ Maintenant, en ouvrant l'interface, on a d'abord le mode "Uploader via ImgBB" pa
     - Ajout d’une requête média pour les écrans plus petits et mise à jour des propriétés d’image du compteur de visites.
 * Mettre à jour les attributs de l'image et corriger la structure HTML.
 * Ajuster la taille de l'image du compteur de visites pour l'affichage mobile.
+
+14/08/2026:
+
+* Amélioration de la compression d'images et ajout de la traduction automatique.
+    - Amélioration de la qualité de compression d'images de 0,75 à 0,85. Ajout d'une fonctionnalité de traduction automatique multilingue via l'API DeepL.
+* Mise à jour des en-têtes de sécurité dans le fichier _headers.
