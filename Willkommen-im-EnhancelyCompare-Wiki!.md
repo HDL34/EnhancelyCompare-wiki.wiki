@@ -683,3 +683,9 @@ Jetzt ist beim Öffnen der Benutzeroberfläche standardmäßig der Modus "Upload
     - Eine Medienanfrage für kleinere Bildschirme hinzugefügt und die Bildeigenschaften des Besuchszählers aktualisiert.
 * Aktualisieren Sie die Bildattribute und korrigieren Sie die HTML-Struktur.
 * Passen Sie die Größe des Besuchszählerbildes für die mobile Anzeige an.
+
+14/08/2026:
+
+* Verbesserte Bildkompression und automatische Übersetzung.
+    - Verbesserte Bildkompressionsqualität von 0,75 auf 0,85. Mehrsprachige maschinelle Übersetzungsfunktionalität wurde über die DeepL-API hinzugefügt.
+* Sicherheitsheader in der _headers-Datei aktualisiert.
