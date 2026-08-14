@@ -733,3 +733,5 @@ Maintenant, en ouvrant l'interface, on a d'abord le mode "Uploader via ImgBB" pa
 * Amélioration de la compression d'images et ajout de la traduction automatique.
     - Amélioration de la qualité de compression d'images de 0,75 à 0,85. Ajout d'une fonctionnalité de traduction automatique multilingue via l'API DeepL.
 * Mise à jour des en-têtes de sécurité dans le fichier _headers.
+* Refonte de l'API de traduction pour utiliser le format JSON.
+    - Mise à jour de l'API de traduction pour utiliser le format JSON pour les requêtes et les réponses, améliorant ainsi la compatibilité avec l'API DeepL.
