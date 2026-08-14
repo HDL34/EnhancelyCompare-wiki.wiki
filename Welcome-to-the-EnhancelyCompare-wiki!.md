@@ -725,3 +725,5 @@ April 28, 2026:
 * Enhance image compression and add auto-translation.
     - Increased image compression quality from 0.75 to 0.85. Added automatic translation feature using DeepL API for multiple languages.
 * Update security headers in _headers file.
+* Refactor translation API to use JSON format.
+    - Updated the translation API to use JSON format for requests and responses, improving compatibility with the DeepL API.
