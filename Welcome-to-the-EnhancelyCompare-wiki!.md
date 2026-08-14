@@ -719,3 +719,9 @@ April 28, 2026:
     - Added a media query for smaller screens and updated the visit counter image properties.
 * Update image attributes and fix HTML structure.
 * Adjust visit counter image size for mobile view.
+
+14/08/2026:
+
+* Enhance image compression and add auto-translation.
+    - Increased image compression quality from 0.75 to 0.85. Added automatic translation feature using DeepL API for multiple languages.
+* Update security headers in _headers file.
