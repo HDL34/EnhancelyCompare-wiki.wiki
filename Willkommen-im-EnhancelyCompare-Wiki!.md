@@ -689,3 +689,5 @@ Jetzt ist beim Öffnen der Benutzeroberfläche standardmäßig der Modus "Upload
 * Verbesserte Bildkompression und automatische Übersetzung.
     - Verbesserte Bildkompressionsqualität von 0,75 auf 0,85. Mehrsprachige maschinelle Übersetzungsfunktionalität wurde über die DeepL-API hinzugefügt.
 * Sicherheitsheader in der _headers-Datei aktualisiert.
+* Die Übersetzungs-API wurde neu gestaltet, um JSON zu verwenden.
+    - Die Übersetzungs-API wurde aktualisiert, um JSON für Anfragen und Antworten zu verwenden, was die Kompatibilität mit der DeepL-API verbesserte.
