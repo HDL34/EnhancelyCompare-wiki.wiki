@@ -687,3 +687,5 @@ Ora, aprendo l'interfaccia, per impostazione predefinita è attiva la modalità 
 * Miglioramento della compressione delle immagini e supporto della traduzione automatica. 
     - Miglioramento della qualità di compressione delle immagini da 0,75 a 0,85. Aggiunta di una funzionalità di traduzione automatica multilingue tramite l'API DeepL.
 * Mise à jour des en-têtes de sécurité dans le fichier _headers.
+* Riprogettato l'API di traduzione per usare JSON.
+    - Aggiornato l'API di traduzione per utilizzare JSON per richieste e risposte, migliorando la compatibilità con l'API DeepL.
