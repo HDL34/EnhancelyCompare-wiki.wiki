@@ -679,3 +679,9 @@ Ahora, al abrir la interfaz, el modo predeterminado es "Subir vía ImgBB". Los b
     - Se añadió una consulta de medios para pantallas más pequeñas y se actualizaron las propiedades de imagen del contador de visitas.
 * Actualiza los atributos de la imagen y corrige la estructura HTML.
 * Ajusta el tamaño de la imagen del contador de visitas para su visualización en dispositivos móviles.
+
+14/08/2026:
+
+* Mejoró la compresión de imagen y añadió la traducción automática.
+    - Mejora de la calidad de compresión de imagen de 0,75 a 0,85. Se añadió funcionalidad de traducción automática multilingüe a través de la API de DeepL.
+* Actualizado las cabeceras de seguridad en el archivo _headers.
