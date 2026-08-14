@@ -681,3 +681,9 @@ Ora, aprendo l'interfaccia, per impostazione predefinita è attiva la modalità 
     - Aggiunta una media query per schermi più piccoli e aggiornata le proprietà immagine del contatore visite.
 * Aggiorna gli attributi dell'immagine e correggi la struttura HTML.
 * Regola le dimensioni dell'immagine del contatore delle visite per la visualizzazione su dispositivi mobili.
+
+14/08/2026:
+
+* Miglioramento della compressione delle immagini e supporto della traduzione automatica. 
+    - Miglioramento della qualità di compressione delle immagini da 0,75 a 0,85. Aggiunta di una funzionalità di traduzione automatica multilingue tramite l'API DeepL.
+* Mise à jour des en-têtes de sécurité dans le fichier _headers.
