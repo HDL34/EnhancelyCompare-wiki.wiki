@@ -695,3 +695,6 @@ Ora, aprendo l'interfaccia, per impostazione predefinita è attiva la modalità 
 * Implementazione della logica per riempire le traduzioni mancanti dei titoli.
     - Aggiunta una funzione per completare le traduzioni mancanti dei titoli dalle voci esistenti. Aggiornata la logica di traduzione per attivare gli eventi di input dopo che i valori sono stati impostati.
 * Aggiornato le intestazioni di sicurezza nel file _headers.
+* Gestione degli eventi di input riprogettata per la traduzione automatica.
+    - Aggiornato l'ascoltatore di eventi per ignorare i trigger programmatici e gestire correttamente gli input pre-compilati.
+* Aggiornato le intestazioni di sicurezza nel file _headers.
