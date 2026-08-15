@@ -693,3 +693,6 @@ Ahora, al abrir la interfaz, el modo predeterminado es "Subir vía ImgBB". Los b
 * Implementación de la lógica para rellenar traducciones de títulos que faltan.
     - Se añadió una función para rellenar las traducciones de títulos que faltaban de entradas existentes. Actualizé la lógica de traducción para activar eventos de entrada una vez que se establecen los valores.
 * Actualizado las cabeceras de seguridad en el archivo _headers.
+* Gestión de eventos de entrada rediseñada para traducción automática.
+    - Actualizó el oyente de eventos para ignorar los disparadores programáticos y gestionar correctamente las entradas precompletas.
+* Actualizado las cabeceras de seguridad en el archivo _headers.
