@@ -735,3 +735,9 @@ Maintenant, en ouvrant l'interface, on a d'abord le mode "Uploader via ImgBB" pa
 * Mise à jour des en-têtes de sécurité dans le fichier _headers.
 * Refonte de l'API de traduction pour utiliser le format JSON.
     - Mise à jour de l'API de traduction pour utiliser le format JSON pour les requêtes et les réponses, améliorant ainsi la compatibilité avec l'API DeepL.
+
+15/08/2026:
+
+* Implémentation de la logique de remplissage des traductions de titres manquantes.
+    - Ajout d'une fonction pour compléter les traductions de titres manquantes à partir des entrées existantes. Mise à jour de la logique de traduction pour déclencher des événements de saisie après la définition des valeurs.
+* Mise à jour des en-têtes de sécurité dans le fichier _headers.
