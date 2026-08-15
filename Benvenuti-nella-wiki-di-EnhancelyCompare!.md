@@ -689,3 +689,9 @@ Ora, aprendo l'interfaccia, per impostazione predefinita è attiva la modalità 
 * Mise à jour des en-têtes de sécurité dans le fichier _headers.
 * Riprogettato l'API di traduzione per usare JSON.
     - Aggiornato l'API di traduzione per utilizzare JSON per richieste e risposte, migliorando la compatibilità con l'API DeepL.
+
+15/08/2026:
+
+* Implementazione della logica per riempire le traduzioni mancanti dei titoli.
+    - Aggiunta una funzione per completare le traduzioni mancanti dei titoli dalle voci esistenti. Aggiornata la logica di traduzione per attivare gli eventi di input dopo che i valori sono stati impostati.
+* Aggiornato le intestazioni di sicurezza nel file _headers.
