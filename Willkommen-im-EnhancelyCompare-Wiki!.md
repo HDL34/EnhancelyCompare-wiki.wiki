@@ -697,3 +697,6 @@ Jetzt ist beim Öffnen der Benutzeroberfläche standardmäßig der Modus "Upload
 * Implementierung der Logik zum Ausfüllen fehlender Titelübersetzungen.
     - Eine Funktion hinzugefügt, um fehlende Titelübersetzungen aus bestehenden Einträgen auszufüllen. Die Übersetzungslogik wurde aktualisiert, um Eingabeereignisse auszulösen, nachdem die Werte gesetzt wurden.
 * Sicherheitsheader in der _headers-Datei aktualisiert.
+* Die Eingabeereignisbehandlung für maschinelle Übersetzung neu gestaltet.
+    - Der Ereignis-Listener wurde aktualisiert, um programmatische Trigger zu ignorieren und vorab ausgefüllte Eingaben korrekt zu handhaben.
+* Sicherheitsheader in der _headers-Datei aktualisiert.
