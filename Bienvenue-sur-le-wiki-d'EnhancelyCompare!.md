@@ -741,3 +741,6 @@ Maintenant, en ouvrant l'interface, on a d'abord le mode "Uploader via ImgBB" pa
 * Implémentation de la logique de remplissage des traductions de titres manquantes.
     - Ajout d'une fonction pour compléter les traductions de titres manquantes à partir des entrées existantes. Mise à jour de la logique de traduction pour déclencher des événements de saisie après la définition des valeurs.
 * Mise à jour des en-têtes de sécurité dans le fichier _headers.
+* Refonte de la gestion des événements de saisie pour la traduction automatique.
+    - Mise à jour de l'écouteur d'événements pour ignorer les déclenchements programmatiques et gérer correctement les entrées préremplies.
+* Mise à jour des en-têtes de sécurité dans le fichier _headers.
