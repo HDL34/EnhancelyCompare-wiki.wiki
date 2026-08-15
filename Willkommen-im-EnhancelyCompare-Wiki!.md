@@ -691,3 +691,9 @@ Jetzt ist beim Öffnen der Benutzeroberfläche standardmäßig der Modus "Upload
 * Sicherheitsheader in der _headers-Datei aktualisiert.
 * Die Übersetzungs-API wurde neu gestaltet, um JSON zu verwenden.
     - Die Übersetzungs-API wurde aktualisiert, um JSON für Anfragen und Antworten zu verwenden, was die Kompatibilität mit der DeepL-API verbesserte.
+
+15/08/2026:
+
+* Implementierung der Logik zum Ausfüllen fehlender Titelübersetzungen.
+    - Eine Funktion hinzugefügt, um fehlende Titelübersetzungen aus bestehenden Einträgen auszufüllen. Die Übersetzungslogik wurde aktualisiert, um Eingabeereignisse auszulösen, nachdem die Werte gesetzt wurden.
+* Sicherheitsheader in der _headers-Datei aktualisiert.
