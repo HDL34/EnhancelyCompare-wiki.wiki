@@ -744,3 +744,9 @@ Maintenant, en ouvrant l'interface, on a d'abord le mode "Uploader via ImgBB" pa
 * Refonte de la gestion des événements de saisie pour la traduction automatique.
     - Mise à jour de l'écouteur d'événements pour ignorer les déclenchements programmatiques et gérer correctement les entrées préremplies.
 * Mise à jour des en-têtes de sécurité dans le fichier _headers.
+
+16/08/2026:
+
+* Refonte de la gestion des événements de saisie pour la traduction.
+    - Refonte de la gestion des événements de saisie pour les champs de traduction afin d'améliorer la clarté et la fonctionnalité. Intégration de la mise à jour automatique des champs de titre.
+* Mise à jour des en-têtes de sécurité dans le fichier _headers.
