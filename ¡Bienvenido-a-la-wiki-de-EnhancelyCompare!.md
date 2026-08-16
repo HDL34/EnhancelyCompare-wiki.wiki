@@ -696,3 +696,9 @@ Ahora, al abrir la interfaz, el modo predeterminado es "Subir vía ImgBB". Los b
 * Gestión de eventos de entrada rediseñada para traducción automática.
     - Actualizó el oyente de eventos para ignorar los disparadores programáticos y gestionar correctamente las entradas precompletas.
 * Actualizado las cabeceras de seguridad en el archivo _headers.
+
+16/08/2026:
+
+* Rediseñó el manejo de eventos de entrada para traducción.
+    - Rediseño del manejo de eventos de entrada para campos de traducción para mejorar la claridad y funcionalidad. Integración de la actualización automática de los campos de título.
+* Actualizado las cabeceras de seguridad en el archivo _headers.
