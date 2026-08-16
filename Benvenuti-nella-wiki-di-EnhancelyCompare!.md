@@ -698,3 +698,9 @@ Ora, aprendo l'interfaccia, per impostazione predefinita è attiva la modalità 
 * Gestione degli eventi di input riprogettata per la traduzione automatica.
     - Aggiornato l'ascoltatore di eventi per ignorare i trigger programmatici e gestire correttamente gli input pre-compilati.
 * Aggiornato le intestazioni di sicurezza nel file _headers.
+
+16/08/2026:
+
+* Ridisegnato la gestione degli eventi di input per la traduzione.
+    - Gestione degli eventi di input riprogettata per i campi di traduzione per migliorare chiarezza e funzionalità. Integrazione dell'aggiornamento automatico dei campi titolo.
+* Aggiornato le intestazioni di sicurezza nel file _headers.
