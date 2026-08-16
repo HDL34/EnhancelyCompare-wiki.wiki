@@ -700,3 +700,9 @@ Jetzt ist beim Öffnen der Benutzeroberfläche standardmäßig der Modus "Upload
 * Die Eingabeereignisbehandlung für maschinelle Übersetzung neu gestaltet.
     - Der Ereignis-Listener wurde aktualisiert, um programmatische Trigger zu ignorieren und vorab ausgefüllte Eingaben korrekt zu handhaben.
 * Sicherheitsheader in der _headers-Datei aktualisiert.
+
+16/08/2026:
+
+* Die Handhabung von Eingabeereignissen für die Übersetzung neu gestaltet.
+    - Neugestaltung der Eingabeereignisbehandlung für Übersetzungsfelder zur Verbesserung von Klarheit und Funktionalität. Integration der automatischen Aktualisierung der Titelfelder.
+* Sicherheitsheader in der _headers-Datei aktualisiert.
