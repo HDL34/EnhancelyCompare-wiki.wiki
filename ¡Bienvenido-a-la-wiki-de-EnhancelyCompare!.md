@@ -702,3 +702,15 @@ Ahora, al abrir la interfaz, el modo predeterminado es "Subir vía ImgBB". Los b
 * Rediseñó el manejo de eventos de entrada para traducción.
     - Rediseño del manejo de eventos de entrada para campos de traducción para mejorar la claridad y funcionalidad. Integración de la actualización automática de los campos de título.
 * Actualizado las cabeceras de seguridad en el archivo _headers.
+
+17/08/2026:
+
+* Aumentó el límite de solicitudes a 150 por dirección IP en el archivo exifdate.js.
+    - Incrementó el número de consultas para cubrir 20 comparaciones cercanas con un margen de seguridad: umbral fijado a 150 durante un periodo de 10 minutos.
+* Aumentó el límite de solicitudes IP en el archivo filesize.js.
+    - Actualizado el límite de solicitudes de 20 a 150 por dirección IP por periodo de tiempo.
+    - Incrementó el número de consultas para cubrir 20 comparaciones cercanas con un margen de seguridad: umbral fijado a 150 durante un periodo de 10 minutos.
+* Aumentó el límite de solicitudes para la API de traducción en el archivo translate.js.
+    - Actualizado el límite de solicitudes para permitir 150 solicitudes por dirección IP por periodo de tiempo para cubrir 20 comparaciones cercanas con un margen de seguridad durante un periodo de 10 minutos.
+* Se ha aumentado el límite de solicitudes para subir imágenes al archivo upload.js.
+    - Se actualizó el límite de velocidad para permitir 150 solicitudes por dirección IP por ventana y cubrir 20 comparaciones cercanas con un margen de seguridad durante un periodo de 10 minutos.
