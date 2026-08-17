@@ -670,29 +670,24 @@ Maintenant, en ouvrant l'interface, on a d'abord le mode "Uploader via ImgBB" pa
     - Suppression des gestionnaires d'événements intégrés et ajout d'écouteurs d'événements pour une meilleure conformité à la politique de sécurité du contenu (CSP).
 * Mise à jour des en-têtes de sécurité et ajout de l'en-tête Content-Security-Policy.
 * Mettez à jour les en-têtes de sécurité dans le fichier _headers.
-* Modifiez les en-têtes de sécurité dans le fichier _headers.
     - Politique de sécurité du contenu mise à jour et ajout d'une source de connexion supplémentaire.
 
 25/07/2026:
 
 * Supprimer le lien de préconnexion à freeimage.host.
     - Retrait du SDK Freeimage qui n'était pas utilisé.
-* Restauration des en-têtes de sécurité dans le fichier _headers.
     - Mise à jour de ontent-Security-Policy avec le retrait du SDK Freeimage.host dans le _headers.
 
 26/07/2026:
 
 * Correction du gestionnaire d'événements du clic sur le bouton de validation pour appeler une fonction.
-* Restauration des en-têtes de sécurité dans le fichier _headers.
 * Refonte de la logique d'ajustement du mode plein écran.
     - Refonte de la gestion de l'ajustement du mode plein écran afin d'assurer une conversion symétrique des valeurs en temps réel lors de l'entrée et de la sortie, remplaçant ainsi la méthode de restauration par instantané précédente.
-* Restauration des en-têtes de sécurité dans le fichier _headers.
 
 29/07/2026:
 
 * Refonte de la gestion de la rotation plein écran et des écouteurs de redimensionnement.
     - Fusion des écouteurs de redimensionnement distincts pour la gestion de la rotation plein écran afin de garantir un ordre de rendu correct et d'éviter les sauts de mise en page.
-* Mise à jour des en-têtes de sécurité dans le fichier _headers.
 
 31/07/2026:
 
@@ -707,18 +702,15 @@ Maintenant, en ouvrant l'interface, on a d'abord le mode "Uploader via ImgBB" pa
 
 * Suppression de l'option Freeimage et mise à jour du mode de sélection.
     - Freeimage.host a été retiré du menu déroulant. Ce service était devenu inopérant suite à une erreur HTTP 400 et au message d'erreur suivant : "Vous n'êtes pas autorisé à utiliser ce site web.". Il semble que ce service n'accepte plus les requêtes de Cloudflare.
-* Mise à jour des hachages du fichier _headers.
 
 10/08/2026:
 
 * Ajouter des traductions pour "createdOn" et améliorer la gestion des données EXIF.
     - Ajout de la traduction de "createdOn" pour plusieurs langues et mise à jour de la gestion de l'extraction des dates EXIF ​​pour les fichiers téléchargés.
-* Mise à jour des en-têtes de sécurité dans le fichier _headers.
 
 11/08/2026:
 
 * Corriger la traduction française et espagnole de "modifié" et modifier l'emplacement de (modifiée) vers le bas.
-* Mise à jour des en-têtes de sécurité dans le fichier _headers.
 * Mettre à jour les liens wiki pour qu'ils pointent vers les fichiers Markdown.
 
 12/08/2026:
@@ -732,7 +724,6 @@ Maintenant, en ouvrant l'interface, on a d'abord le mode "Uploader via ImgBB" pa
 
 * Amélioration de la compression d'images et ajout de la traduction automatique.
     - Amélioration de la qualité de compression d'images de 0,75 à 0,85. Ajout d'une fonctionnalité de traduction automatique multilingue via l'API DeepL.
-* Mise à jour des en-têtes de sécurité dans le fichier _headers.
 * Refonte de l'API de traduction pour utiliser le format JSON.
     - Mise à jour de l'API de traduction pour utiliser le format JSON pour les requêtes et les réponses, améliorant ainsi la compatibilité avec l'API DeepL.
 
@@ -740,16 +731,13 @@ Maintenant, en ouvrant l'interface, on a d'abord le mode "Uploader via ImgBB" pa
 
 * Implémentation de la logique de remplissage des traductions de titres manquantes.
     - Ajout d'une fonction pour compléter les traductions de titres manquantes à partir des entrées existantes. Mise à jour de la logique de traduction pour déclencher des événements de saisie après la définition des valeurs.
-* Mise à jour des en-têtes de sécurité dans le fichier _headers.
 * Refonte de la gestion des événements de saisie pour la traduction automatique.
     - Mise à jour de l'écouteur d'événements pour ignorer les déclenchements programmatiques et gérer correctement les entrées préremplies.
-* Mise à jour des en-têtes de sécurité dans le fichier _headers.
 
 16/08/2026:
 
 * Refonte de la gestion des événements de saisie pour la traduction.
     - Refonte de la gestion des événements de saisie pour les champs de traduction afin d'améliorer la clarté et la fonctionnalité. Intégration de la mise à jour automatique des champs de titre.
-* Mise à jour des en-têtes de sécurité dans le fichier _headers.
 
 17/08/2026:
 
