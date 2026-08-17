@@ -658,6 +658,13 @@ Ora, aprendo l'interfaccia, per impostazione predefinita è attiva la modalità 
 * Aggiungere traduzioni per "createdOn" e migliorare la gestione dei dati EXIF.
     - Aggiunta della traduzione di "createdOn" per più lingue e aggiornata la gestione dell'estrazione della data EXIF per i file caricati.
 
+Esempio:
+
+<img src="https://github.com/user-attachments/assets/9fed48f5-ff40-4b69-9d0f-dbf6169a0f6e" alt="image" style="max-width: 100%; height: auto;">
+
+<br>
+<br>
+
 11/08/2026:
 
 * Correggi la traduzione francese e spagnola di "modified" e cambia la posizione di (modified) in basso.
