@@ -708,6 +708,7 @@ Exemple:
 <img src="https://github.com/user-attachments/assets/bb7c5cde-adba-4426-937f-ffabf6c1768c" alt="image" style="max-width: 100%; height: auto;">
 
 <br>
+<br>
 
 11/08/2026:
 
