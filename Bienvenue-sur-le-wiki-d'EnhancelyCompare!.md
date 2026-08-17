@@ -750,3 +750,15 @@ Maintenant, en ouvrant l'interface, on a d'abord le mode "Uploader via ImgBB" pa
 * Refonte de la gestion des événements de saisie pour la traduction.
     - Refonte de la gestion des événements de saisie pour les champs de traduction afin d'améliorer la clarté et la fonctionnalité. Intégration de la mise à jour automatique des champs de titre.
 * Mise à jour des en-têtes de sécurité dans le fichier _headers.
+
+17/08/2026:
+
+* Augmentation de la limite de requêtes à 150 par adresse IP dans le fichier exifdate.js.
+    - Augmentation du nombre de requêtes pour couvrir 20 comparaisons rapprochées avec une marge de sécurité : seuil fixé à 150 sur une période de 10 minutes.
+* Augmentation de la limite de requêtes IP dans le fichier filesize.js.
+    - Mise à jour de la limite de requêtes de 20 à 150 par adresse IP et par période.
+    - Augmentation du nombre de requêtes pour couvrir 20 comparaisons rapprochées avec une marge de sécurité : seuil fixé à 150 sur une période de 10 minutes.
+* Augmentation de la limite de requêtes pour l'API de traduction dans le fichier translate.js.
+    - Mise à jour de la limite de requêtes pour autoriser 150 requêtes par adresse IP et par période afin de couvrir 20 comparaisons rapprochées avec une marge de sécurité sur une période de 10 minutes.
+* Augmentation de la limite de requêtes pour le chargement d'images dans le fichier upload.js.
+    - Mise à jour de la limite de débit pour autoriser 150 requêtes par adresse IP et par fenêtre afin de couvrir 20 comparaisons rapprochées avec une marge de sécurité sur une période de 10 minutes.
