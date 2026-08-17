@@ -583,7 +583,6 @@ Ahora, al abrir la interfaz, el modo predeterminado es "Subir vía ImgBB". Los b
 
 18/07/2026:
 
-* Añadido un archivo de seguridad "_header".
 * Mejora en la carga de los logotipos de anfitriones.
 * Mejora en la carga de miniaturas en la barra lateral.
 * Mejora en la carga de banderas para diferentes idiomas.
@@ -601,10 +600,6 @@ Ahora, al abrir la interfaz, el modo predeterminado es "Subir vía ImgBB". Los b
     - Se añadió un archivo "robots.txt" para mejorar la indexación.
 * Añadido un llms.txt para inferencia.
     - Proporciona información que permite a los LLM utilizar un sitio web en el momento de la inferencia.
-* Se agregaron encabezados de seguridad al archivo _header.
-    - Se agregaron los encabezados Strict-Transport-Security y Cross-Origin-Opener-Policy.
-* Actualizado las cabeceras de seguridad en el archivo _headers.
-    - Se añadió la directiva "preload" al encabezado Strict-Transport-Security.
 
 20/07/2026:
 
@@ -620,16 +615,11 @@ Ahora, al abrir la interfaz, el modo predeterminado es "Subir vía ImgBB". Los b
 * Gestión de eventos rediseñada para mejorar la seguridad.
     - Eliminaron los gestores de eventos integrados y se añadieron oyentes de eventos para mejorar el cumplimiento de la Política de Seguridad de Contenidos (CSP).
 * Actualizados encabezados de seguridad y añadido el encabezado Contenido-Política-Seguridad.
-* Actualizar las cabeceras de seguridad en el archivo _headers.
-* Cambia los encabezados de seguridad en el archivo _headers.
-    - Actualización de la política de seguridad de contenidos y añadida de una fuente de conexión adicional.
 
 25/07/2026:
 
 * Eliminar el enlace previo a la conexión a freeimage.host.
     - Eliminado el SDK Freeimage que no estaba en uso.
-* Restaurar los encabezados de seguridad en el archivo _headers.
-    - Política de seguridad ontent actualizada con la eliminación del SDK Freeimage.host en el _headers.
 
 26/07/2026:
 
@@ -637,14 +627,11 @@ Ahora, al abrir la interfaz, el modo predeterminado es "Subir vía ImgBB". Los b
 * Restaurar los encabezados de seguridad en el archivo _headers.
 * Reejerció la lógica para ajustar el modo pantalla completa.
     - Rediseñó el manejo del ajuste del modo a pantalla completa para asegurar la conversión simétrica de valores en tiempo real durante la entrada y salida, reemplazando el método anterior de restauración de instantáneas.
-* Restaurar los encabezados de seguridad en el archivo _headers.
 
 29/07/2026:
 
 * Rediseñó el manejo de la rotación de pantalla completa y el ajuste de tamaño de los auriculares.
     - Fusionaron oyentes separados de redimensionamiento para la gestión de rotación de pantalla completa para asegurar el orden correcto de renderizado y evitar saltos de diseño.
-* Actualizado las cabeceras de seguridad en el archivo _headers.
-    - Actualizaron los encabezados de seguridad en el archivo _headers para que coincidieran con los cambios en el archivo index.html.
 
 31/07/2026:
 
@@ -659,18 +646,15 @@ Ahora, al abrir la interfaz, el modo predeterminado es "Subir vía ImgBB". Los b
 
 * Se eliminó la opción de Freeimage y se actualizó el modo de selección.
     - Freeimage.host ha sido eliminado del menú desplegable. Este servicio había dejado de funcionar debido a un error HTTP 400 y al siguiente mensaje de error: "No está autorizado a utilizar este sitio web." Parece que este servicio ya no acepta solicitudes de Cloudflare.
-* Actualizado los hashes del archivo _headers.
 
 10/08/2026:
 
 * Añadir traducciones para "createdOn" y mejorar la gestión de datos EXIF.
     - Se añadió la traducción de "createdOn" para varios idiomas y se actualizó la gestión de la extracción de fechas EXIF para archivos subidos.
-* Actualizado las cabeceras de seguridad en el archivo _headers.
 
 11/08/2026:
 
 * Corregir la traducción al francés y español de "modified" y cambiar la ubicación de (modified) al final.
-* Actualizado las cabeceras de seguridad en el archivo _headers.
 * Actualiza los enlaces de la wiki para que apunten a los archivos Markdown.
 
 12/08/2026:
@@ -684,7 +668,6 @@ Ahora, al abrir la interfaz, el modo predeterminado es "Subir vía ImgBB". Los b
 
 * Mejoró la compresión de imagen y añadió la traducción automática.
     - Mejora de la calidad de compresión de imagen de 0,75 a 0,85. Se añadió funcionalidad de traducción automática multilingüe a través de la API de DeepL.
-* Actualizado las cabeceras de seguridad en el archivo _headers.
 * Rediseñó la API de traducción para usar JSON.
     - Actualizó la API de traducción para usar JSON para peticiones y respuestas, mejorando la compatibilidad con la API de DeepL.
 
@@ -692,16 +675,13 @@ Ahora, al abrir la interfaz, el modo predeterminado es "Subir vía ImgBB". Los b
 
 * Implementación de la lógica para rellenar traducciones de títulos que faltan.
     - Se añadió una función para rellenar las traducciones de títulos que faltaban de entradas existentes. Actualizé la lógica de traducción para activar eventos de entrada una vez que se establecen los valores.
-* Actualizado las cabeceras de seguridad en el archivo _headers.
 * Gestión de eventos de entrada rediseñada para traducción automática.
     - Actualizó el oyente de eventos para ignorar los disparadores programáticos y gestionar correctamente las entradas precompletas.
-* Actualizado las cabeceras de seguridad en el archivo _headers.
 
 16/08/2026:
 
 * Rediseñó el manejo de eventos de entrada para traducción.
     - Rediseño del manejo de eventos de entrada para campos de traducción para mejorar la claridad y funcionalidad. Integración de la actualización automática de los campos de título.
-* Actualizado las cabeceras de seguridad en el archivo _headers.
 
 17/08/2026:
 
