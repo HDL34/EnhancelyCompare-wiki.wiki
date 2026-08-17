@@ -661,6 +661,13 @@ Jetzt ist beim Öffnen der Benutzeroberfläche standardmäßig der Modus "Upload
 * Fügen Sie Übersetzungen für "createdOn" hinzu und verbessern Sie das EXIF-Datenmanagement.
     - Übersetzung von "createdOn" für mehrere Sprachen hinzugefügt und die Handhabung der EXIF-Datumsextraktion für hochgeladene Dateien aktualisiert.
 
+Beispiel:
+
+<img src="https://github.com/user-attachments/assets/4ff9a89d-27f1-46ef-b235-54de6a1b1abb" alt="image" style="max-width: 100%; height: auto;">
+
+<br>
+<br>
+
 11/08/2026:
 
 * Korrigiere die französische und spanische Übersetzung von "modified" und ändere den Standort von (modified) nach unten.
