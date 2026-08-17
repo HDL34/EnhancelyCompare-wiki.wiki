@@ -602,8 +602,6 @@ Ora, aprendo l'interfaccia, per impostazione predefinita è attiva la modalità 
     - Aggiunta una scheda "robots.txt" per una migliore indicizzazione.
 * Aggiunta una llms.txt per l'inferenza.
     - Fornisce informazioni che permettono agli LLM di utilizzare un sito web al momento dell'inferenza.
-    - Aggiunte le intestazioni Strict-Transport-Security e Cross-Origin-Opener-Policy.
-    - Aggiunta la direttiva "preload" all'intestazione Strict-Transport-Security.
 
 20/07/2026:
 
