@@ -167,7 +167,6 @@ Impara a integrare le tue immagini e a generare una visualizzazione comparativa 
 
 ## 🚀 Prossimi passi (Roadmap)
 
-- [ ] **Verificare la sicurezza:**
 
 <br>
 <hr size="10">
