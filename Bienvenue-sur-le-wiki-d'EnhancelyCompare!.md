@@ -706,6 +706,7 @@ Maintenant, en ouvrant l'interface, on a d'abord le mode "Uploader via ImgBB" pa
 <br>
 
 exemple:
+
 <img src="https://github.com/user-attachments/assets/bb7c5cde-adba-4426-937f-ffabf6c1768c" alt="image" style="max-width: 100%; height: auto;">
 
 11/08/2026:
