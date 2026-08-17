@@ -632,7 +632,6 @@ Maintenant, en ouvrant l'interface, on a d'abord le mode "Uploader via ImgBB" pa
 
 18/07/2026:
 
-* Ajout d'un fichier "_header" de sécurité.
 * Amélioration du chargement des logos des hébergeurs.
 * amélioration du chargement des miniatures de la sidebar.
 * amélioration du chargement des drapeaux pour les différentes langues.
@@ -650,10 +649,6 @@ Maintenant, en ouvrant l'interface, on a d'abord le mode "Uploader via ImgBB" pa
     - Ajout d'un fichier "robots.txt" pour une meilleure indexation.
 * Ajout d'un llms.txt pour l'inférence.
     - Permet de fournir des informations permettant aux LLM d’utiliser un site web au moment de l’inférence.
-* Ajout des en-têtes de sécurité au fichier _header.
-    - Ajout des en-têtes Strict-Transport-Security et Cross-Origin-Opener-Policy.
-* Mise à jour des en-têtes de sécurité dans le fichier _headers.
-    - Ajout de la directive « preload » à l’en-tête Strict-Transport-Security.
 
 20/07/2026:
 
