@@ -167,7 +167,6 @@ Aprenda a integrar sus imágenes y a generar una visualización comparativa en u
 
 ## 🚀 Próximos pasos (Roadmap)
 
-- [ ] **Comprobar la seguridad:**
 
 <br>
 <hr size="10">
