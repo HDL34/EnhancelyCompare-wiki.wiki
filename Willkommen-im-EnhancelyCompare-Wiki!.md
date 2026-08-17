@@ -587,7 +587,6 @@ Jetzt ist beim Öffnen der Benutzeroberfläche standardmäßig der Modus "Upload
 
 18/07/2026:
 
-* Eine Sicherheits-"_header"-Datei hinzugefügt.
 * Verbessertes Laden von Hosting-Logos.
 * Verbessertes Laden der Seitenleisten-Thumbnails.
 * Verbesserte Flag-Ladezeiten für verschiedene Sprachen.
@@ -625,15 +624,11 @@ Jetzt ist beim Öffnen der Benutzeroberfläche standardmäßig der Modus "Upload
     - Entfernte integrierte Ereignishandler und fügte Ereignishörer hinzu, um die Einhaltung der Content Security Policy (CSP) besser zu gewährleisten.
 * Sicherheitsheader aktualisiert und Content-Security-Policy hinzugefügt.
 * Aktualisieren Sie die Sicherheitsheader in der _headers-Datei.
-* Ändere die Sicherheitsheader in der _headers-Datei.
-    - Aktualisierung der Inhaltssicherheitsrichtlinie und Hinzufügen einer zusätzlichen Verbindungsquelle.
 
 25/07/2026:
 
 * Entfernen Sie den Link vor der Verbindung zu freeimage.host.
     - Entfernte das nicht verwendete Freeimage SDK.
-* Stelle die Sicherheitsheader in der _headers-Datei wieder her.
-    - Aktualisierung der Ontent-Security-Policy mit der Entfernung des Freeimage.host SDK im _headers.
 
 26/07/2026:
 
@@ -641,14 +636,11 @@ Jetzt ist beim Öffnen der Benutzeroberfläche standardmäßig der Modus "Upload
 * Stelle die Sicherheitsheader in der _headers-Datei wieder her.
 * Die Logik zur Einstellung des Vollbildmodus überarbeitet.
     - Die Handhabung der Vollbildmodus-Einstellung wurde überarbeitet, um eine symmetrische Umwandlung von Echtzeitwerten während Ein- und Ausgang sicherzustellen, und ersetzte damit die bisherige Snapshot-Wiederherstellungsmethode.
-* Stelle die Sicherheitsheader in der _headers-Datei wieder her.
 
 29/07/2026:
 
 * Überarbeitete die Handhabung von Vollbildrotation und Größenanpassung von Ohrhörern.
     - Zusammengeführte, separate Größenanpassung der Zuhörer für die Vollbildrotation, um die korrekte Rendering-Reihenfolge sicherzustellen und Layout-Überspringen zu vermeiden.
-* Sicherheitsheader in der _headers-Datei aktualisiert.
-    - Die Sicherheitsheader in der _headers-Datei wurden aktualisiert, um mit den Änderungen in der index.html-Datei übereinzustimmen.
 
 31/07/2026:
 
@@ -663,18 +655,15 @@ Jetzt ist beim Öffnen der Benutzeroberfläche standardmäßig der Modus "Upload
 
 * Die Freeimage-Option wurde entfernt und der Auswahlmodus aktualisiert.
     - Freeimage.host wurde aus dem Dropdown-Menü entfernt. Dieser Dienst war aufgrund eines HTTP-400-Fehlers und der folgenden Fehlermeldung außer Betrieb gesetzt: "Sie sind nicht autorisiert, diese Website zu nutzen." Es scheint, dass dieser Dienst keine Anfragen von Cloudflare mehr annimmt.
-* Die Hashes der _headers-Datei aktualisiert.
 
 10/08/2026:
 
 * Fügen Sie Übersetzungen für "createdOn" hinzu und verbessern Sie das EXIF-Datenmanagement.
     - Übersetzung von "createdOn" für mehrere Sprachen hinzugefügt und die Handhabung der EXIF-Datumsextraktion für hochgeladene Dateien aktualisiert.
-* Sicherheitsheader in der _headers-Datei aktualisiert.
 
 11/08/2026:
 
 * Korrigiere die französische und spanische Übersetzung von "modified" und ändere den Standort von (modified) nach unten.
-* Sicherheitsheader in der _headers-Datei aktualisiert.
 * Aktualisieren Sie die Wiki-Links, sodass sie auf die Markdown-Dateien verweisen.
 
 12/08/2026:
@@ -688,7 +677,6 @@ Jetzt ist beim Öffnen der Benutzeroberfläche standardmäßig der Modus "Upload
 
 * Verbesserte Bildkompression und automatische Übersetzung.
     - Verbesserte Bildkompressionsqualität von 0,75 auf 0,85. Mehrsprachige maschinelle Übersetzungsfunktionalität wurde über die DeepL-API hinzugefügt.
-* Sicherheitsheader in der _headers-Datei aktualisiert.
 * Die Übersetzungs-API wurde neu gestaltet, um JSON zu verwenden.
     - Die Übersetzungs-API wurde aktualisiert, um JSON für Anfragen und Antworten zu verwenden, was die Kompatibilität mit der DeepL-API verbesserte.
 
@@ -696,16 +684,13 @@ Jetzt ist beim Öffnen der Benutzeroberfläche standardmäßig der Modus "Upload
 
 * Implementierung der Logik zum Ausfüllen fehlender Titelübersetzungen.
     - Eine Funktion hinzugefügt, um fehlende Titelübersetzungen aus bestehenden Einträgen auszufüllen. Die Übersetzungslogik wurde aktualisiert, um Eingabeereignisse auszulösen, nachdem die Werte gesetzt wurden.
-* Sicherheitsheader in der _headers-Datei aktualisiert.
 * Die Eingabeereignisbehandlung für maschinelle Übersetzung neu gestaltet.
     - Der Ereignis-Listener wurde aktualisiert, um programmatische Trigger zu ignorieren und vorab ausgefüllte Eingaben korrekt zu handhaben.
-* Sicherheitsheader in der _headers-Datei aktualisiert.
 
 16/08/2026:
 
 * Die Handhabung von Eingabeereignissen für die Übersetzung neu gestaltet.
     - Neugestaltung der Eingabeereignisbehandlung für Übersetzungsfelder zur Verbesserung von Klarheit und Funktionalität. Integration der automatischen Aktualisierung der Titelfelder.
-* Sicherheitsheader in der _headers-Datei aktualisiert.
 
 17/08/2026:
 
