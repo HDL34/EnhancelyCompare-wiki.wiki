@@ -702,13 +702,11 @@ Maintenant, en ouvrant l'interface, on a d'abord le mode "Uploader via ImgBB" pa
 
 * Ajouter des traductions pour "createdOn" et améliorer la gestion des données EXIF.
     - Ajout de la traduction de "createdOn" pour plusieurs langues et mise à jour de la gestion de l'extraction des dates EXIF ​​pour les fichiers téléchargés.
-
 <br>
-
 exemple:
 
 <img src="https://github.com/user-attachments/assets/bb7c5cde-adba-4426-937f-ffabf6c1768c" alt="image" style="max-width: 100%; height: auto;">
-
+<br>
 11/08/2026:
 
 * Corriger la traduction française et espagnole de "modifié" et modifier l'emplacement de (modifiée) vers le bas.
