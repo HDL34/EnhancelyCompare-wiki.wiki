@@ -185,7 +185,6 @@ Apprenez à intégrer vos images et à générer un affichage comparatif en quel
 
 ## 🚀 Prochaines étapes (Roadmap)
 
-- [ ] **** 
 
 <br>
 <hr size="10">
