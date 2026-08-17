@@ -691,6 +691,13 @@ April 28, 2026:
     - Added "createdOn" translation for multiple languages and updated the handling of EXIF date extraction for uploaded files.
 * Update security headers in _headers file.
 
+Example:
+
+<img src="https://github.com/user-attachments/assets/389ae298-3b43-4673-a312-c75009434d24" alt="image" style="max-width: 100%; height: auto;">
+
+<br>
+<br>
+
 11/08/2026:
 
 * Fix French and Spanish translation for "modified" and change the location of (modified) downwards.
