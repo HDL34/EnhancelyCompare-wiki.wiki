@@ -176,7 +176,6 @@ Learn how to integrate your images and generate a comparison view in just a few 
 
 ## 🚀 Next Steps (Roadmap)
 
-- [ ] **check the security:**
 
 <br>
 <hr size="10">
