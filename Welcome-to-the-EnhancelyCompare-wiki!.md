@@ -623,7 +623,6 @@ April 28, 2026:
 
 18/07/2026:
 
-* Added a security "_header" file.
 * Improved loading of hosting logos.
 * Improved loading of sidebar thumbnails.
 * Improved flag loading for different languages.
@@ -641,10 +640,6 @@ April 28, 2026:
     - Added a "robots.txt" file for better indexing.
 * Added a llms.txt for inference.
     - Provides information that allows LLMs to use a website at the time of inference.
-* Add security headers to _header file.
-    - Added Strict-Transport-Security and Cross-Origin-Opener-Policy headers.
-* Update security headers in _headers file.
-    - Added 'preload' directive to Strict-Transport-Security header.
 
 20/07/2026:
 
@@ -659,32 +654,22 @@ April 28, 2026:
 
 * Refactor event handling for improved security.
     - Removed inline event handlers and added event listeners for better CSP compliance.
-* Update security headers and add Content-Security-Policy.
-* Update security headers in _headers file.
-* Modify security headers in _headers file.
-    - Updated Content Security Policy and added additional connect-src.
 
 25/07/2026:
 
 * Remove preconnect link to freeimage.host.
     - Removal of the Freeimage SDK which was not being used.
-* Restore security headers in _headers file.
-    - Updated content-Security-Policy with the removal of the Freeimage.host SDK from the _headers.
 
 26/07/2026:
 
 * Fix validate button click handler to call function.
-* Restore security headers in _headers file.
 * Refactor fullscreen adjustment logic.
     - Refactor fullscreen adjustment handling to ensure live values are converted symmetrically during entry and exit, replacing the previous snapshot restoration method.
-* Restore security headers in _headers file.
 
 29/07/2026:
 
 * Refactor fullscreen rotation handling and resize listeners.
     - Merged separate resize listeners for fullscreen rotation handling to ensure correct rendering order and prevent layout jumps.
-* Update security headers in _headers file.
-    - Updated security headers in the _headers file to match changes in the index.html file.
 
 31/07/2026:
 
@@ -699,7 +684,6 @@ April 28, 2026:
 
 * Remove Freeimage option and update mode selection.
     - Freeimage.host has been removed from the dropdown menu. It was no longer working due to an HTTP 400 block and a console message stating "You have been forbidden to use this website." Apparently, it no longer accepts requests from Cloudflare.
-* Updated _headers file hashes.
 
 10/08/2026:
 
@@ -710,7 +694,6 @@ April 28, 2026:
 11/08/2026:
 
 * Fix French and Spanish translation for "modified" and change the location of (modified) downwards.
-* Update security headers in _headers file.
 * Update wiki links to point to markdown files.
 
 12/08/2026:
@@ -724,7 +707,6 @@ April 28, 2026:
 
 * Enhance image compression and add auto-translation.
     - Increased image compression quality from 0.75 to 0.85. Added automatic translation feature using DeepL API for multiple languages.
-* Update security headers in _headers file.
 * Refactor translation API to use JSON format.
     - Updated the translation API to use JSON format for requests and responses, improving compatibility with the DeepL API.
 
@@ -735,13 +717,11 @@ April 28, 2026:
 * Update security headers in _headers file.
 * Refactor input event handling for auto-translation.
     - Updated event listener to ignore programmatic dispatches and handle auto-filled inputs correctly.
-* Update security headers in _headers file.
 
 16/08/2026:
 
 * Refactor translation input event handling.
     - Refactor input event handling for translation fields to improve clarity and functionality. Integration of auto-update for title fields.
-* Update security headers in _headers file.
 
 17/08/2026:
 
