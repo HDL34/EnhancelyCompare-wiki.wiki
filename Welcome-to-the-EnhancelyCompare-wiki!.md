@@ -742,3 +742,15 @@ April 28, 2026:
 * Refactor translation input event handling.
     - Refactor input event handling for translation fields to improve clarity and functionality. Integration of auto-update for title fields.
 * Update security headers in _headers file.
+
+17/08/2026:
+
+* Increase rate limit to 150 requests per IP on exifdate.js file.
+    - Increase the number of queries to cover 20 close comparisons with a safety margin: threshold at 150 over the 10-minute window.
+* Increase rate limit for IP requests on filesize.js file.
+    - Updated rate limit from 20 to 150 requests per IP per window. 
+    - Increase the number of queries to cover 20 close comparisons with a safety margin: threshold at 150 over the 10-minute window.
+* Increase rate limit for translation API on translate.js file.
+    - Updated rate limit to allow 150 requests per IP per window to cover 20 close comparisons with a safety margin over a period of 10 minutes.
+* Increase rate limit for image upload on upload.js file.
+    - Updated rate limit to allow 150 requests per IP per window to cover 20 close comparisons with a safety margin over a period of 10 minutes.
