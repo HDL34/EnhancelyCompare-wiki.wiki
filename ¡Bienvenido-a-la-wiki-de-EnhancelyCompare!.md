@@ -652,6 +652,13 @@ Ahora, al abrir la interfaz, el modo predeterminado es "Subir vía ImgBB". Los b
 * Añadir traducciones para "createdOn" y mejorar la gestión de datos EXIF.
     - Se añadió la traducción de "createdOn" para varios idiomas y se actualizó la gestión de la extracción de fechas EXIF para archivos subidos.
 
+Ejemplo:
+
+<img src="https://github.com/user-attachments/assets/de7353b6-e2fe-40f7-b391-bd2b1919983d" alt="image" style="max-width: 100%; height: auto;">
+
+<br>
+<br>
+
 11/08/2026:
 
 * Corregir la traducción al francés y español de "modified" y cambiar la ubicación de (modified) al final.
