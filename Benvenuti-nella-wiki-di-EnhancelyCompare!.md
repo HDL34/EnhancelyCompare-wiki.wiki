@@ -585,7 +585,6 @@ Ora, aprendo l'interfaccia, per impostazione predefinita è attiva la modalità 
 
 18/07/2026:
 
-* Aggiunto un file di sicurezza "_header".
 * Caricamento migliorato dei loghi di hosting.
 * Caricamento migliorato delle miniature laterali.
 * Caricamento delle bandiere migliorato per lingue diverse.
@@ -603,9 +602,7 @@ Ora, aprendo l'interfaccia, per impostazione predefinita è attiva la modalità 
     - Aggiunta una scheda "robots.txt" per una migliore indicizzazione.
 * Aggiunta una llms.txt per l'inferenza.
     - Fornisce informazioni che permettono agli LLM di utilizzare un sito web al momento dell'inferenza.
-* Aggiunte le intestazioni di sicurezza al file _header.
     - Aggiunte le intestazioni Strict-Transport-Security e Cross-Origin-Opener-Policy.
-* Aggiornato le intestazioni di sicurezza nel file _headers.
     - Aggiunta la direttiva "preload" all'intestazione Strict-Transport-Security.
 
 20/07/2026:
@@ -622,15 +619,12 @@ Ora, aprendo l'interfaccia, per impostazione predefinita è attiva la modalità 
 * Gestione degli eventi riprogettata per una maggiore sicurezza.
     - Rimossi i gestori di eventi integrati e aggiunti ascoltatori di eventi per una migliore conformità con la Content Security Policy (CSP).
 * Aggiornate le intestazioni di sicurezza e aggiunta dell'intestazione Content-Security-Policy.
-* Aggiorna le intestazioni di sicurezza nel file _headers.
-* Cambia le intestazioni di sicurezza nel file _headers.
     - Aggiornamento della politica di sicurezza dei contenuti e aggiunta di una fonte di connessione aggiuntiva.
 
 25/07/2026:
 
 * Rimuovere il collegamento pre-connessione a freeimage.host.
     - Rimosso l'SDK Freeimage che non era in uso.
-* Ripristina le intestazioni di sicurezza nel file _headers.
     - Aggiornamento ontent-Security-Policy con la rimozione dello SDK Freeimage.host nel _headers.
 
 26/07/2026:
@@ -645,7 +639,6 @@ Ora, aprendo l'interfaccia, per impostazione predefinita è attiva la modalità 
 
 * Ridisegnato la gestione delle cuffie a rotazione a schermo intero e il ridimensionamento.
     - Unificare ascoltatori separati di ridimensionamento per la gestione della rotazione a schermo intero per garantire un ordine di rendering corretto ed evitare salti di layout.
-* Aggiornato le intestazioni di sicurezza nel file _headers.
     - Aggiornate le intestazioni di sicurezza nel file _headers per corrispondere alle modifiche nel file index.html.
 
 31/07/2026:
@@ -661,18 +654,15 @@ Ora, aprendo l'interfaccia, per impostazione predefinita è attiva la modalità 
 
 * Rimossa l'opzione Freeimage e aggiornato la modalità di selezione.
     - Freeimage.host è stato rimosso dal menu a tendina. Questo servizio era diventato inattivo a causa di un errore HTTP 400 e del seguente messaggio di errore: "Non sei autorizzato a utilizzare questo sito web." Sembra che questo servizio non accetti più richieste da Cloudflare.
-* Aggiornato gli hash del file _headers.
 
 10/08/2026:
 
 * Aggiungere traduzioni per "createdOn" e migliorare la gestione dei dati EXIF.
     - Aggiunta della traduzione di "createdOn" per più lingue e aggiornata la gestione dell'estrazione della data EXIF per i file caricati.
-* Aggiornato le intestazioni di sicurezza nel file _headers.
 
 11/08/2026:
 
 * Correggi la traduzione francese e spagnola di "modified" e cambia la posizione di (modified) in basso.
-* Aggiornato le intestazioni di sicurezza nel file _headers.
 * Aggiorna i link wiki in modo che puntino ai file Markdown.
 
 12/08/2026:
@@ -686,7 +676,6 @@ Ora, aprendo l'interfaccia, per impostazione predefinita è attiva la modalità 
 
 * Miglioramento della compressione delle immagini e supporto della traduzione automatica. 
     - Miglioramento della qualità di compressione delle immagini da 0,75 a 0,85. Aggiunta di una funzionalità di traduzione automatica multilingue tramite l'API DeepL.
-* Mise à jour des en-têtes de sécurité dans le fichier _headers.
 * Riprogettato l'API di traduzione per usare JSON.
     - Aggiornato l'API di traduzione per utilizzare JSON per richieste e risposte, migliorando la compatibilità con l'API DeepL.
 
@@ -694,16 +683,13 @@ Ora, aprendo l'interfaccia, per impostazione predefinita è attiva la modalità 
 
 * Implementazione della logica per riempire le traduzioni mancanti dei titoli.
     - Aggiunta una funzione per completare le traduzioni mancanti dei titoli dalle voci esistenti. Aggiornata la logica di traduzione per attivare gli eventi di input dopo che i valori sono stati impostati.
-* Aggiornato le intestazioni di sicurezza nel file _headers.
 * Gestione degli eventi di input riprogettata per la traduzione automatica.
     - Aggiornato l'ascoltatore di eventi per ignorare i trigger programmatici e gestire correttamente gli input pre-compilati.
-* Aggiornato le intestazioni di sicurezza nel file _headers.
 
 16/08/2026:
 
 * Ridisegnato la gestione degli eventi di input per la traduzione.
     - Gestione degli eventi di input riprogettata per i campi di traduzione per migliorare chiarezza e funzionalità. Integrazione dell'aggiornamento automatico dei campi titolo.
-* Aggiornato le intestazioni di sicurezza nel file _headers.
 
 17/08/2026:
 
