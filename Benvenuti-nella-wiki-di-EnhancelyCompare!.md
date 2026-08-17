@@ -704,3 +704,15 @@ Ora, aprendo l'interfaccia, per impostazione predefinita è attiva la modalità 
 * Ridisegnato la gestione degli eventi di input per la traduzione.
     - Gestione degli eventi di input riprogettata per i campi di traduzione per migliorare chiarezza e funzionalità. Integrazione dell'aggiornamento automatico dei campi titolo.
 * Aggiornato le intestazioni di sicurezza nel file _headers.
+
+17/08/2026:
+
+* Aumentato il limite di richieste a 150 per indirizzo IP nel file exifdate.js.
+    - Aumentato il numero di query per coprire 20 confronti ravvicinati con margine di sicurezza: soglia impostata a 150 in un periodo di 10 minuti.
+* Aumentato il limite di richieste IP nel file filesize.js.
+    - Aggiornato il limite di richieste da 20 a 150 per indirizzo IP per periodo di tempo.
+    - Aumentato il numero di query per coprire 20 confronti ravvicinati con margine di sicurezza: soglia impostata a 150 in un periodo di 10 minuti.
+* Aumentato il limite di richieste per l'API di traduzione nel file translate.js.
+    - Aggiornato il limite di richieste per consentire 150 richieste per indirizzo IP per periodo di tempo, coprendo 20 confronti ravvicinati con margine di sicurezza su un periodo di 10 minuti.
+* Aumentato il limite di richieste per il caricamento di immagini nel file upload.js.
+    - Aggiornato il limite di velocità per consentire 150 richieste per indirizzo IP per finestra per coprire 20 confronti ravvicinati con margine di sicurezza su un periodo di 10 minuti.
