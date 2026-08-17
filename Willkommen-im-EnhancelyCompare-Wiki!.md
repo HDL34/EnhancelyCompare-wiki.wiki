@@ -167,7 +167,6 @@ Lernen Sie, wie Sie Ihre Bilder integrieren und mit wenigen Klicks eine Vergleic
 
 ## 🚀 Nächste Schritte (Roadmap)
 
-- [ ] **Sicherheitsprüfung:**
 
 <br>
 <hr size="10">
