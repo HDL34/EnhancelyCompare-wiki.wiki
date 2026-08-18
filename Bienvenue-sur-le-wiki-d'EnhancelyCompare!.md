@@ -742,7 +742,10 @@ Exemple:
     - Refonte de la gestion des événements de saisie pour les champs de traduction afin d'améliorer la clarté et la fonctionnalité. Intégration de la mise à jour automatique des champs de titre.
 
 
-<img width="1280" height="720" alt="Desktop-2026-08-17-20-11-26" src="https://github.com/user-attachments/assets/5c1d01da-ba5e-4983-8b5e-16d645be00f4" />
+<img src="https://github.com/user-attachments/assets/5c1d01da-ba5e-4983-8b5e-16d645be00f4"
+     alt="image"
+     width="100%"
+     height="auto">
 
 
 
