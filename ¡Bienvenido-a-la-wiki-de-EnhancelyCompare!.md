@@ -689,6 +689,13 @@ Ejemplo:
 * Rediseñó el manejo de eventos de entrada para traducción.
     - Rediseño del manejo de eventos de entrada para campos de traducción para mejorar la claridad y funcionalidad. Integración de la actualización automática de los campos de título.
 
+
+<img src="https://github.com/user-attachments/assets/986d0ba9-0dfb-4c3a-847f-9bdd76da7946"
+     alt="image"
+     width="100%"
+     height="auto">
+
+
 17/08/2026:
 
 * Aumentó el límite de solicitudes a 150 por dirección IP en el archivo exifdate.js.
