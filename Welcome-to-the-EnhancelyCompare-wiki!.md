@@ -729,6 +729,13 @@ Example:
 * Refactor translation input event handling.
     - Refactor input event handling for translation fields to improve clarity and functionality. Integration of auto-update for title fields.
 
+
+<img src="https://github.com/user-attachments/assets/986d0ba9-0dfb-4c3a-847f-9bdd76da7946"
+     alt="image"
+     width="100%"
+     height="auto">
+
+
 17/08/2026:
 
 * Increase rate limit to 150 requests per IP on exifdate.js file.
