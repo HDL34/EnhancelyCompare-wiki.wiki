@@ -748,6 +748,6 @@ Exemple:
     - Mise à jour de la limite de requêtes de 20 à 150 par adresse IP et par période.
     - Augmentation du nombre de requêtes pour couvrir 20 comparaisons rapprochées avec une marge de sécurité : seuil fixé à 150 sur une période de 10 minutes.
 * Augmentation de la limite de requêtes pour l'API de traduction dans le fichier translate.js.
-    - Mise à jour de la limite de requêtes pour autoriser 150 requêtes par adresse IP et par période afin de couvrir 20 comparaisons rapprochées avec une marge de sécurité sur une période de 10 minutes.
+    - Mise à jour de la limite de requêtes pour autoriser 80 requêtes par adresse IP et par période afin de couvrir 20 comparaisons rapprochées avec une marge de sécurité sur une période de 10 minutes.
 * Augmentation de la limite de requêtes pour le chargement d'images dans le fichier upload.js.
     - Mise à jour de la limite de débit pour autoriser 150 requêtes par adresse IP et par fenêtre afin de couvrir 20 comparaisons rapprochées avec une marge de sécurité sur une période de 10 minutes.
