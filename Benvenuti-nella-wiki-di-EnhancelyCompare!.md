@@ -695,6 +695,13 @@ Esempio:
 * Ridisegnato la gestione degli eventi di input per la traduzione.
     - Gestione degli eventi di input riprogettata per i campi di traduzione per migliorare chiarezza e funzionalità. Integrazione dell'aggiornamento automatico dei campi titolo.
 
+
+<img src="https://github.com/user-attachments/assets/986d0ba9-0dfb-4c3a-847f-9bdd76da7946"
+     alt="image"
+     width="100%"
+     height="auto">
+
+
 17/08/2026:
 
 * Aumentato il limite di richieste a 150 per indirizzo IP nel file exifdate.js.
