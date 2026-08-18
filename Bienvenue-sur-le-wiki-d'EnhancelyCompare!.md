@@ -724,7 +724,8 @@ Exemple:
 14/08/2026:
 
 * Amélioration de la compression d'images et ajout de la traduction automatique.
-    - Amélioration de la qualité de compression d'images de 0,75 à 0,85. Ajout d'une fonctionnalité de traduction automatique multilingue via l'API DeepL.
+    - Amélioration de la qualité de compression d'images de 0,75 à 0,85. 
+    -Ajout d'une fonctionnalité de traduction automatique multilingue via l'API DeepL.
 * Refonte de l'API de traduction pour utiliser le format JSON.
     - Mise à jour de l'API de traduction pour utiliser le format JSON pour les requêtes et les réponses, améliorant ainsi la compatibilité avec l'API DeepL.
 
@@ -739,6 +740,9 @@ Exemple:
 
 * Refonte de la gestion des événements de saisie pour la traduction.
     - Refonte de la gestion des événements de saisie pour les champs de traduction afin d'améliorer la clarté et la fonctionnalité. Intégration de la mise à jour automatique des champs de titre.
+
+<img src="Desktop-2026-08-17-20-11-26" src="https://github.com/user-attachments/assets/1a75a112-ce65-4341-9f4f-ddc43f1ab53a" alt="image" style="max-width: 100%; height: auto;">
+
 
 17/08/2026:
 
