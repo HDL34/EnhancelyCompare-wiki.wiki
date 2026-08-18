@@ -748,6 +748,9 @@ Exemple:
      height="auto">
 
 
+[Desktop 2026-08-18 12-11-09_1.webm](https://github.com/user-attachments/assets/f628ef09-4d6b-4161-95f5-03d29d2fe231)
+
+
 17/08/2026:
 
 * Augmentation de la limite de requêtes à 150 par adresse IP dans le fichier exifdate.js.
