@@ -737,6 +737,6 @@ Example:
     - Updated rate limit from 20 to 150 requests per IP per window. 
     - Increase the number of queries to cover 20 close comparisons with a safety margin: threshold at 150 over the 10-minute window.
 * Increase rate limit for translation API on translate.js file.
-    - Updated rate limit to allow 150 requests per IP per window to cover 20 close comparisons with a safety margin over a period of 10 minutes.
+    - Updated rate limit to allow 80 requests per IP per window to cover 20 close comparisons with a safety margin over a period of 10 minutes.
 * Increase rate limit for image upload on upload.js file.
     - Updated rate limit to allow 150 requests per IP per window to cover 20 close comparisons with a safety margin over a period of 10 minutes.
