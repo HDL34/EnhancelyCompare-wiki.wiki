@@ -698,6 +698,13 @@ Beispiel:
 * Die Handhabung von Eingabeereignissen für die Übersetzung neu gestaltet.
     - Neugestaltung der Eingabeereignisbehandlung für Übersetzungsfelder zur Verbesserung von Klarheit und Funktionalität. Integration der automatischen Aktualisierung der Titelfelder.
 
+
+<img src="https://github.com/user-attachments/assets/986d0ba9-0dfb-4c3a-847f-9bdd76da7946"
+     alt="image"
+     width="100%"
+     height="auto">
+
+
 17/08/2026:
 
 * Das Anfragelimit wurde auf 150 pro IP-Adresse in der exifdate.js-Datei erhöht.
