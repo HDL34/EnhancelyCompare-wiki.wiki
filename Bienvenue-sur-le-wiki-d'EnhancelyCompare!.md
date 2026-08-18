@@ -764,7 +764,7 @@ Exemple:
 
 <img src="https://github.com/user-attachments/assets/becacf19-103c-4b01-ad3c-74bbc7290bfc" alt="image" style="max-width: 100%; height: auto;">
 
-<img src="https://github.com/user-attachments/assets/9e372809-917c-439e-8cab-82b0f5f772f4 alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/9e372809-917c-439e-8cab-82b0f5f772f4" alt="image" style="max-width: 100%; height: auto;">
 
 * Augmentation de la limite de requêtes pour le chargement d'images dans le fichier upload.js.
     - Mise à jour de la limite de débit pour autoriser 150 requêtes par adresse IP et par fenêtre afin de couvrir 20 comparaisons rapprochées avec une marge de sécurité sur une période de 10 minutes.
