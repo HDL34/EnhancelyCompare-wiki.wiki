@@ -706,6 +706,6 @@ Beispiel:
     - Das Anfragelimit wurde von 20 auf 150 pro IP-Adresse und Zeitraum aktualisiert.
     - Die Anzahl der Abfragen wurde erhöht, um 20 enge Vergleiche mit Sicherheitsmarge abzudecken: Schwellenwert auf 150 über einen Zeitraum von 10 Minuten.
 * Die Anfragebegrenzung für die Übersetzungs-API in der translate.js-Datei erhöht.
-    - Das Anfragelimit wurde aktualisiert, sodass 150 Anfragen pro IP-Adresse und Zeitraum erlaubt sind, um 20 enge Vergleiche mit Sicherheitsmarge innerhalb von 10 Minuten abzudecken.
+    - Das Anfragelimit wurde aktualisiert, sodass 80 Anfragen pro IP-Adresse und Zeitraum erlaubt sind, um 20 enge Vergleiche mit Sicherheitsmarge innerhalb von 10 Minuten abzudecken.
 * Das Limit für Anfragen zum Hochladen von Bildern in die upload.js-Datei erhöht.
     - Das Ratenlimit wurde aktualisiert, um 150 Anfragen pro IP-Adresse und Fenster zu ermöglichen, um 20 enge Vergleiche mit Sicherheitsmarge über einen Zeitraum von 10 Minuten abzudecken.
