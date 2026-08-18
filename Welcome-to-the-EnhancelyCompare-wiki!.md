@@ -736,6 +736,9 @@ Example:
      height="auto">
 
 
+[mise à jour des titres des entrées de la side bar via l'auto update des champs titres.webm](https://github.com/user-attachments/assets/ceb3f342-dbd6-49fb-a988-e0ca4d6a10b9)
+
+
 17/08/2026:
 
 * Increase rate limit to 150 requests per IP on exifdate.js file.
