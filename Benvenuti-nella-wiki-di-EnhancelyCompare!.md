@@ -703,6 +703,6 @@ Esempio:
     - Aggiornato il limite di richieste da 20 a 150 per indirizzo IP per periodo di tempo.
     - Aumentato il numero di query per coprire 20 confronti ravvicinati con margine di sicurezza: soglia impostata a 150 in un periodo di 10 minuti.
 * Aumentato il limite di richieste per l'API di traduzione nel file translate.js.
-    - Aggiornato il limite di richieste per consentire 150 richieste per indirizzo IP per periodo di tempo, coprendo 20 confronti ravvicinati con margine di sicurezza su un periodo di 10 minuti.
+    - Aggiornato il limite di richieste per consentire 80 richieste per indirizzo IP per periodo di tempo, coprendo 20 confronti ravvicinati con margine di sicurezza su un periodo di 10 minuti.
 * Aumentato il limite di richieste per il caricamento di immagini nel file upload.js.
     - Aggiornato il limite di velocità per consentire 150 richieste per indirizzo IP per finestra per coprire 20 confronti ravvicinati con margine di sicurezza su un periodo di 10 minuti.
