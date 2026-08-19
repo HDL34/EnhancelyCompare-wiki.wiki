@@ -717,5 +717,12 @@ Beispiel:
     - Die Anzahl der Abfragen wurde erhöht, um 20 enge Vergleiche mit Sicherheitsmarge abzudecken: Schwellenwert auf 150 über einen Zeitraum von 10 Minuten.
 * Die Anfragebegrenzung für die Übersetzungs-API in der translate.js-Datei erhöht.
     - Das Anfragelimit wurde aktualisiert, sodass 80 Anfragen pro IP-Adresse und Zeitraum erlaubt sind, um 20 enge Vergleiche mit Sicherheitsmarge innerhalb von 10 Minuten abzudecken.
+* Wenn du das Limit überschreitest, funktioniert die automatische Übersetzung der anderen Titelfelder für 10 Minuten mit diesem Konsolenfehler:
+
+<img src="https://github.com/user-attachments/assets/becacf19-103c-4b01-ad3c-74bbc7290bfc" alt="image" style="max-width: 100%; height: auto;">
+
+<img src="https://github.com/user-attachments/assets/9e372809-917c-439e-8cab-82b0f5f772f4" alt="image" style="max-width: 100%; height: auto;">
+
+* Ich benutze ein kostenloses Deepl-Konto für die API. Also habe ich Anspruch auf 500.000 Zeichen pro Monat. Wenn die automatische Übersetzung zu einem bestimmten Zeitpunkt also nicht mehr funktioniert, bedeutet das, dass das Sollon für den Monat aufgebraucht ist.
 * Das Limit für Anfragen zum Hochladen von Bildern in die upload.js-Datei erhöht.
     - Das Ratenlimit wurde aktualisiert, um 150 Anfragen pro IP-Adresse und Fenster zu ermöglichen, um 20 enge Vergleiche mit Sicherheitsmarge über einen Zeitraum von 10 Minuten abzudecken.
