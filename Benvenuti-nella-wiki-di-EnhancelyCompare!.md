@@ -718,7 +718,7 @@ Esempio:
 
 <img src="https://github.com/user-attachments/assets/becacf19-103c-4b01-ad3c-74bbc7290bfc" alt="image" style="max-width: 100%; height: auto;">
 
-<img src="https://github.com/user-attachments/assets/8289bc23-d707-40ee-8e6b-b28d0725f3ec" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/80e58bd3-0bad-478b-bcb6-a8d489b34b79" alt="image" style="max-width: 100%; height: auto;">
 
 * Sto usando un account Deepl gratuito per l'API. Quindi ho diritto a 500.000 caratteri al mese. Quindi, se a un certo punto la traduzione automatica non funziona più in un dato momento, significa che la quota per il mese è esaurita.
 * Aumentato il limite di richieste per il caricamento di immagini nel file upload.js.
