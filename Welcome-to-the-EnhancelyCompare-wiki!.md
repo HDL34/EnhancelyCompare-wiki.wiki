@@ -752,7 +752,7 @@ Example:
 
 <img src="https://github.com/user-attachments/assets/becacf19-103c-4b01-ad3c-74bbc7290bfc" alt="image" style="max-width: 100%; height: auto;">
 
-<img src="https://github.com/user-attachments/assets/9e372809-917c-439e-8cab-82b0f5f772f4" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/bfe1e985-2a9c-4e71-ad8d-582fa329b4f9" alt="image" style="max-width: 100%; height: auto;">
 
 * I am using a free Deepl account for the API. So I'm entitled to 500,000 characters per month. So if at some point the auto translation no longer works at a given time, it means that the quota is exhausted for the month.
 * Increase rate limit for image upload on upload.js file.
