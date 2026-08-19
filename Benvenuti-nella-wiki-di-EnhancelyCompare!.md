@@ -714,5 +714,12 @@ Esempio:
     - Aumentato il numero di query per coprire 20 confronti ravvicinati con margine di sicurezza: soglia impostata a 150 in un periodo di 10 minuti.
 * Aumentato il limite di richieste per l'API di traduzione nel file translate.js.
     - Aggiornato il limite di richieste per consentire 80 richieste per indirizzo IP per periodo di tempo, coprendo 20 confronti ravvicinati con margine di sicurezza su un periodo di 10 minuti.
+* Se superi il limite, la traduzione automatica degli altri campi titolo smetterà di funzionare per 10 minuti con questo errore della console:
+
+<img src="https://github.com/user-attachments/assets/becacf19-103c-4b01-ad3c-74bbc7290bfc" alt="image" style="max-width: 100%; height: auto;">
+
+<img src="https://github.com/user-attachments/assets/9e372809-917c-439e-8cab-82b0f5f772f4" alt="image" style="max-width: 100%; height: auto;">
+
+* Sto usando un account Deepl gratuito per l'API. Quindi ho diritto a 500.000 caratteri al mese. Quindi, se a un certo punto la traduzione automatica non funziona più in un dato momento, significa che la quota per il mese è esaurita.
 * Aumentato il limite di richieste per il caricamento di immagini nel file upload.js.
     - Aggiornato il limite di velocità per consentire 150 richieste per indirizzo IP per finestra per coprire 20 confronti ravvicinati con margine di sicurezza su un periodo di 10 minuti.
