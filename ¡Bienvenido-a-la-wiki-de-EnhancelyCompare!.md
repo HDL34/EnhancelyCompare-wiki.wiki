@@ -708,5 +708,12 @@ Ejemplo:
     - Incrementó el número de consultas para cubrir 20 comparaciones cercanas con un margen de seguridad: umbral fijado a 150 durante un periodo de 10 minutos.
 * Aumentó el límite de solicitudes para la API de traducción en el archivo translate.js.
     - Actualizado el límite de solicitudes para permitir 80 solicitudes por dirección IP por periodo de tiempo para cubrir 20 comparaciones cercanas con un margen de seguridad durante un periodo de 10 minutos.
+* Si superas el límite, la traducción automática de los otros campos de título dejará de funcionar durante 10 minutos con este error de consola:
+
+<img src="https://github.com/user-attachments/assets/becacf19-103c-4b01-ad3c-74bbc7290bfc" alt="image" style="max-width: 100%; height: auto;">
+
+<img src="https://github.com/user-attachments/assets/9e372809-917c-439e-8cab-82b0f5f772f4" alt="image" style="max-width: 100%; height: auto;">
+
+* Estoy usando una cuenta gratuita de Deepl para la API. Así que tengo derecho a 500.000 caracteres al mes. Así que si en algún momento la traducción automática deja de funcionar en un momento dado, significa que la cuota del mes se agota.
 * Se ha aumentado el límite de solicitudes para subir imágenes al archivo upload.js.
     - Se actualizó el límite de velocidad para permitir 150 solicitudes por dirección IP por ventana y cubrir 20 comparaciones cercanas con un margen de seguridad durante un periodo de 10 minutos.
