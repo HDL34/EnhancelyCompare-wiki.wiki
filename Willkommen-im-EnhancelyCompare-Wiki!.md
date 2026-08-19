@@ -721,7 +721,7 @@ Beispiel:
 
 <img src="https://github.com/user-attachments/assets/becacf19-103c-4b01-ad3c-74bbc7290bfc" alt="image" style="max-width: 100%; height: auto;">
 
-<img src="https://github.com/user-attachments/assets/9e372809-917c-439e-8cab-82b0f5f772f4" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/140a1b19-5e35-4f64-961b-b928342b935f" alt="image" style="max-width: 100%; height: auto;">
 
 * Ich benutze ein kostenloses Deepl-Konto für die API. Also habe ich Anspruch auf 500.000 Zeichen pro Monat. Wenn die automatische Übersetzung zu einem bestimmten Zeitpunkt also nicht mehr funktioniert, bedeutet das, dass das Sollon für den Monat aufgebraucht ist.
 * Das Limit für Anfragen zum Hochladen von Bildern in die upload.js-Datei erhöht.
