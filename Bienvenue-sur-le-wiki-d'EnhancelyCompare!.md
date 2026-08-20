@@ -628,7 +628,7 @@ Exemple:
 <br>
 
 **11/08/2026**
-* Corriger la traduction française et espagnole de "modifié" et modifier l'emplacement de (modifiée) vers le bas.
+* Corriger la traduction française et espagnole de (modifié) et modifier l'emplacement de (modifiée) vers le bas.
 * Mettre à jour les liens wiki pour qu'ils pointent vers les fichiers Markdown.
 
 **12/08/2026**
