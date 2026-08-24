@@ -678,7 +678,6 @@ Example:
 * Increase rate limit for image upload on upload.js file.
     - Updated rate limit to allow 150 requests per IP per window to cover 20 close comparisons with a safety margin over a period of 10 minutes.
 
-24/08/2026:
-
+**24/08/2026**
 * Fix HTML structure and update script handling.
     - Fixed an issue where the fullscreen and windowed values ​​would crescendo on images with different aspect ratios when using the physical "Esc" key to exit fullscreen or the native crosshair that appears when hovering the mouse over the top of the screen. The fullscreen values ​​would remain stuck and override the windowed values. This is now fixed.
