@@ -671,3 +671,7 @@ Beispiel:
 * Ich benutze ein kostenloses DeepL-Konto für die API. Also habe ich Anspruch auf 500.000 Zeichen pro Monat. Wenn die automatische Übersetzung zu einem bestimmten Zeitpunkt also nicht mehr funktioniert, bedeutet das, dass das Kontingent für den Monat aufgebraucht ist.
 * Das Limit für Anfragen zum Hochladen von Bildern in die upload.js-Datei erhöht.
     - Das Ratenlimit wurde aktualisiert, um 150 Anfragen pro IP-Adresse und Fenster zu ermöglichen, um 20 enge Vergleiche mit Sicherheitsmarge über einen Zeitraum von 10 Minuten abzudecken.
+
+**24/08/2026**
+* HTML-Strukturkorrektur und Aktualisierung der Skriptverarbeitung.
+    – Ein Anzeigefehler wurde behoben: Bei Bildern mit unterschiedlichen Seitenverhältnissen wurden die Werte für Vollbild- und Fenstermodus exponentiell dargestellt, wenn die „Esc“-Taste zum Verlassen des Vollbildmodus oder der Mauszeiger am oberen Bildschirmrand verwendet wurde. Die Vollbildwerte blieben dabei unverändert und überschrieben die Werte des Fenstermodus. Dieses Problem ist nun behoben.
