@@ -681,7 +681,6 @@ Exemple:
 * J'utilise un compte gratuit DeepL pour l'API. J'ai droit à 500 000 caractères par mois avec ce compte : si la traduction automatique cesse de fonctionner à un moment donné, c'est que le quota mensuel est épuisé.
 * Augmentation de la limite de requêtes pour le chargement d'images dans le fichier upload.js.
 
-24/08/2026:
-
+**24/08/2026**
 * Correction de la structure HTML et mise à jour de la gestion des scripts.
     - Correction d'un problème d'affichage : les valeurs plein écran et fenêtré s'affichaient de manière exponentielle sur les images aux proportions différentes lors de l'utilisation de la touche « Échap » pour quitter le mode plein écran ou du curseur natif apparaissant au survol de la souris en haut de l'écran. Les valeurs plein écran restaient bloquées et remplaçaient celles du mode fenêtré. Ce problème est désormais résolu.
