@@ -667,3 +667,7 @@ Esempio:
 * Sto usando un account DeepL gratuito per l'API. Quindi ho diritto a 500.000 caratteri al mese. Quindi, se a un certo punto la traduzione automatica non funziona più in un dato momento, significa che la quota per il mese è esaurita.
 * Aumentato il limite di richieste per il caricamento di immagini nel file upload.js.
     - Aggiornato il limite di velocità per consentire 150 richieste per indirizzo IP per finestra per coprire 20 confronti ravvicinati con margine di sicurezza su un periodo di 10 minuti.
+
+**24/08/2026**
+* Correzione della struttura HTML e aggiornamento della gestione degli script.
+    - Risolto un problema di visualizzazione: i valori per la modalità a schermo intero e a finestra venivano visualizzati in modo esponenziale su immagini con proporzioni diverse quando si utilizzava il tasto "Esc" per uscire dalla modalità a schermo intero o il cursore nativo che appariva posizionando il mouse sopra lo schermo. I valori a schermo intero rimanevano bloccati e sovrascrivevano i valori della modalità finestra. Questo problema è ora risolto.
