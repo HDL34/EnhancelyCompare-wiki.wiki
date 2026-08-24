@@ -661,3 +661,7 @@ Ejemplo:
 * Estoy usando una cuenta gratuita de DeepL para la API. Así que tengo derecho a 500.000 caracteres al mes. Así que si en algún momento la traducción automática deja de funcionar en un momento dado, significa que la cuota del mes se agota.
 * Se ha aumentado el límite de solicitudes para subir imágenes al archivo upload.js.
     - Se actualizó el límite de velocidad para permitir 150 solicitudes por dirección IP por ventana y cubrir 20 comparaciones cercanas con un margen de seguridad durante un periodo de 10 minutos.
+
+**24/08/2026**
+* Corrección de la estructura HTML y actualización del manejo de scripts.
+    - Se solucionó un problema de visualización: los valores de pantalla completa y modo ventana se mostraban de forma exponencial en imágenes con diferentes relaciones de aspecto al usar la tecla "Esc" para salir del modo de pantalla completa o el cursor nativo que aparecía al pasar el ratón por la parte superior de la pantalla. Los valores de pantalla completa se quedaban fijos y sobrescribían los del modo ventana. Este problema ya está resuelto.
