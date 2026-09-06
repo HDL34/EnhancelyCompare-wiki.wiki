@@ -684,3 +684,7 @@ Exemple:
 **24/08/2026**
 * Correction de la structure HTML et mise à jour de la gestion des scripts.
     - Correction d'un problème d'affichage : les valeurs plein écran et fenêtré s'affichaient de manière exponentielle sur les images aux proportions différentes lors de l'utilisation de la touche « Échap » pour quitter le mode plein écran ou du curseur natif apparaissant au survol de la souris en haut de l'écran. Les valeurs plein écran restaient bloquées et remplaçaient celles du mode fenêtré. Ce problème est désormais résolu.
+
+**06/09/2026**
+* Simplifiez les calculs de getFactorH dans index.html.
+    - Refactoriser les fonctions getFactorH pour simplifier les calculs et supprimer les vérifications d'orientation inutiles.
