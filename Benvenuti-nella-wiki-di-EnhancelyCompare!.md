@@ -671,3 +671,7 @@ Esempio:
 **24/08/2026**
 * Correzione della struttura HTML e aggiornamento della gestione degli script.
     - Risolto un problema di visualizzazione: i valori per la modalità a schermo intero e a finestra venivano visualizzati in modo esponenziale su immagini con proporzioni diverse quando si utilizzava il tasto "Esc" per uscire dalla modalità a schermo intero o il cursore nativo che appariva posizionando il mouse sopra lo schermo. I valori a schermo intero rimanevano bloccati e sovrascrivevano i valori della modalità finestra. Questo problema è ora risolto.
+
+**06/09/2026**
+* Semplificare i calcoli di getFactorH in index.html.
+    - Rifactorizzare getFactorH serve a semplificare i calcoli e rimuovere controlli di orientamento non necessari.
