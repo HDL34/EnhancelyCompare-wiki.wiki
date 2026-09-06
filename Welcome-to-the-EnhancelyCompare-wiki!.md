@@ -681,3 +681,7 @@ Example:
 **24/08/2026**
 * Fix HTML structure and update script handling.
     - Fixed an issue where the fullscreen and windowed values ​​would crescendo on images with different aspect ratios when using the physical "Esc" key to exit fullscreen or the native crosshair that appears when hovering the mouse over the top of the screen. The fullscreen values ​​would remain stuck and override the windowed values. This is now fixed.
+
+**06/09/2026**
+* Simplify getFactorH calculations in index.html.
+    - Refactor getFactorH functions to simplify calculations and remove unnecessary orientation checks.
