@@ -675,3 +675,7 @@ Beispiel:
 **24/08/2026**
 * HTML-Strukturkorrektur und Aktualisierung der Skriptverarbeitung.
     - Ein Anzeigefehler wurde behoben: Bei Bildern mit unterschiedlichen Seitenverhältnissen wurden die Werte für Vollbild- und Fenstermodus exponentiell dargestellt, wenn die „Esc“-Taste zum Verlassen des Vollbildmodus oder der Mauszeiger am oberen Bildschirmrand verwendet wurde. Die Vollbildwerte blieben dabei unverändert und überschrieben die Werte des Fenstermodus. Dieses Problem ist nun behoben.
+
+**06/09/2026**
+* Vereinfache die Berechnungen von getFactorH in index.html.
+    - Refaktorisieren getFactorH-Funktionen, um Berechnungen zu vereinfachen und unnötige Orientierungskontrollen zu entfernen.
