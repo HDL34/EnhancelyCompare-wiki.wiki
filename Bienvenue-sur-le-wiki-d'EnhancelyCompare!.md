@@ -688,3 +688,11 @@ Exemple:
 **06/09/2026**
 * Simplifiez les calculs de getFactorH dans index.html.
     - Refactoriser les fonctions getFactorH pour simplifier les calculs et supprimer les vérifications d'orientation inutiles.
+
+**08/09206**
+* Améliorer l’importation modale avec le bouton fermer et basculer.
+    - Ajout de styles pour la fermeture modale des boutons et la fonction de bascule.
+
+<img width="414" height="306" alt="image" src="https://github.com/user-attachments/assets/840cc9d5-4c91-416e-b07c-3c5f056c8ad3" />
+
+<img width="411" height="303" alt="image" src="https://github.com/user-attachments/assets/5b0e11c7-ef47-40c8-a4b8-254f0a8ad251" />
