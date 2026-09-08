@@ -669,3 +669,10 @@ Ejemplo:
 **06/09/2026**
 * Simplificar los cálculos de getFactorH en index.html.
     - Refactorización getFactorH funciona para simplificar los cálculos y eliminar comprobaciones de orientación innecesarias.
+
+**08/09206**
+* Mejorar la importación modal con los botones de cerrar y alternar.
+    - Añadidos estilos para el cierre modal de botones y función de alternación.
+
+<img width="414" height="305" alt="image" src="https://github.com/user-attachments/assets/971475ce-e9c5-44a5-8af6-5b7388bd9a49" />
+<img width="408" height="304" alt="image" src="https://github.com/user-attachments/assets/87cd0731-ec41-49d2-ba1d-a50928b852b7" />
