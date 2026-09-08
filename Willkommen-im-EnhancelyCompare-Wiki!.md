@@ -679,3 +679,10 @@ Beispiel:
 **06/09/2026**
 * Vereinfache die Berechnungen von getFactorH in index.html.
     - Refaktorisieren getFactorH-Funktionen, um Berechnungen zu vereinfachen und unnötige Orientierungskontrollen zu entfernen.
+
+**08/09206**
+* Verbessert den Modalimport mit dem Schließen- und Umschaltknopf.
+    - Hinzugefügte Stile für Tasten-Modalverschluss und Schaltfunktion.
+
+<img width="414" height="307" alt="image" src="https://github.com/user-attachments/assets/64cb3ef8-5b14-43eb-bbdf-ad60577a7442" />
+<img width="409" height="296" alt="image" src="https://github.com/user-attachments/assets/c4ebfa7f-1dc8-41d5-b7cd-08e2b16c2875" />
