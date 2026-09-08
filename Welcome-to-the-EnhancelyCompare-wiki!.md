@@ -685,3 +685,9 @@ Example:
 **06/09/2026**
 * Simplify getFactorH calculations in index.html.
     - Refactor getFactorH functions to simplify calculations and remove unnecessary orientation checks.
+
+**08/09206**
+* Enhance import modal with close button and toggle.
+    - Added styles for modal close button and toggle functionality.
+<img width="424" height="313" alt="image" src="https://github.com/user-attachments/assets/d3429857-61d1-4cd2-8b0a-814c2809dbfd" />
+<img width="422" height="310" alt="image" src="https://github.com/user-attachments/assets/249b22ac-aca5-44ab-852c-77ef12f47c7d" />
