@@ -676,3 +676,8 @@ Ejemplo:
 
 <img width="414" height="305" alt="image" src="https://github.com/user-attachments/assets/971475ce-e9c5-44a5-8af6-5b7388bd9a49" />
 <img width="408" height="304" alt="image" src="https://github.com/user-attachments/assets/87cd0731-ec41-49d2-ba1d-a50928b852b7" />
+
+<br>
+
+**09/09/2026**
+* Se añade una restricción de ancho mínimo para el diseño adaptativo en modo ventana.
