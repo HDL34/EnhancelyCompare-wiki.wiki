@@ -682,3 +682,8 @@ Esempio:
 
 <img width="407" height="303" alt="image" src="https://github.com/user-attachments/assets/150d06aa-cfec-4fc7-98c9-35d5a0a18d0a" />
 <img width="408" height="304" alt="image" src="https://github.com/user-attachments/assets/d0fb98ce-d4ae-4dc9-9a42-5614dc8a9777" />
+
+<br>
+
+**09/09/2026**
+* Aggiunto un vincolo di larghezza minima per il design responsivo in modalità finestra.
