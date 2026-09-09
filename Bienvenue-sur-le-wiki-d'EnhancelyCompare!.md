@@ -696,3 +696,6 @@ Exemple:
 <img width="414" height="306" alt="image" src="https://github.com/user-attachments/assets/840cc9d5-4c91-416e-b07c-3c5f056c8ad3" />
 
 <img width="411" height="303" alt="image" src="https://github.com/user-attachments/assets/5b0e11c7-ef47-40c8-a4b8-254f0a8ad251" />
+
+**09/09/2026**
+* Ajoutez une contrainte de largeur minimale pour la conception adaptative en mode fenêtre.
