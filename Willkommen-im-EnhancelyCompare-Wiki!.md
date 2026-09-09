@@ -686,3 +686,8 @@ Beispiel:
 
 <img width="414" height="307" alt="image" src="https://github.com/user-attachments/assets/64cb3ef8-5b14-43eb-bbdf-ad60577a7442" />
 <img width="409" height="296" alt="image" src="https://github.com/user-attachments/assets/c4ebfa7f-1dc8-41d5-b7cd-08e2b16c2875" />
+
+<br>
+
+**09/09/2026**
+* Füge eine Mindestbreitenbeschränkung für adaptives Design im Fenstermodus hinzu.
