@@ -697,6 +697,8 @@ Exemple:
 
 <br>
 
+<br>
+
 **09/09/2026**
 * Ajoutez une contrainte de largeur minimale pour la conception adaptative en mode fenêtre.
 
