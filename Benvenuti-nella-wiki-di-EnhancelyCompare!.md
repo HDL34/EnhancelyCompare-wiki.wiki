@@ -687,3 +687,7 @@ Esempio:
 
 **09/09/2026**
 * Aggiunto un vincolo di larghezza minima per il design responsivo in modalità finestra.
+
+**12/09/2026**
+* Impedisce alla barra laterale di ritrarsi quando la finestra modale è attiva.
+    - Aggiunto un controllo per impedire alla barra laterale di ritrarsi quando la finestra modale è aperta.
