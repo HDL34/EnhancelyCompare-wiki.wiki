@@ -689,6 +689,8 @@ Beispiel:
 
 <br>
 
+<br>
+
 **09/09/2026**
 * Füge eine Mindestbreitenbeschränkung für adaptives Design im Fenstermodus hinzu.
 
