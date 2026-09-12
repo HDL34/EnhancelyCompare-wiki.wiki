@@ -694,6 +694,8 @@ Example:
 
 <br>
 
+<br>
+
 *09/09/2026**
 * Add a minimum width constraint for Windowed responsive design.
 
