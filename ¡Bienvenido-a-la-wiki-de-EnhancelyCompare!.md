@@ -681,3 +681,7 @@ Ejemplo:
 
 **09/09/2026**
 * Se añade una restricción de ancho mínimo para el diseño adaptativo en modo ventana.
+
+**12/09/2026**
+* Evitar que la barra lateral se oculte cuando la ventana modal esté activa.
+    - Se agregó una comprobación para evitar que la barra lateral se oculte cuando la ventana modal esté abierta.
