@@ -691,3 +691,7 @@ Beispiel:
 
 **09/09/2026**
 * Füge eine Mindestbreitenbeschränkung für adaptives Design im Fenstermodus hinzu.
+
+**12.09.2026**
+* Verhindert das Einblenden der Seitenleiste bei geöffnetem Modal.
+    - Es wurde eine Prüfung hinzugefügt, die das Einblenden der Seitenleiste bei geöffnetem Modal verhindert.
