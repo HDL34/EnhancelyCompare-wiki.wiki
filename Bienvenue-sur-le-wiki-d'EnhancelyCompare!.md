@@ -699,3 +699,7 @@ Exemple:
 
 **09/09/2026**
 * Ajoutez une contrainte de largeur minimale pour la conception adaptative en mode fenêtre.
+
+**12/09/2026**
+* Empêcher la rétraction de la barre latérale lorsque la modale est active. 
+    - Ajout d'une vérification pour empêcher la rétraction de la barre latérale lorsque la modale est ouverte.
