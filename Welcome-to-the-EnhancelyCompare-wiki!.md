@@ -696,3 +696,7 @@ Example:
 
 *09/09/2026**
 * Add a minimum width constraint for Windowed responsive design.
+
+**12/09/2026**
+* Prevent sidebar retraction when modal is active.
+    - Added a check to prevent sidebar retraction when modal is open.
