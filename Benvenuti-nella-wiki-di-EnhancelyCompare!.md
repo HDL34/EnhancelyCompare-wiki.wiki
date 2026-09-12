@@ -685,6 +685,8 @@ Esempio:
 
 <br>
 
+<br>
+
 **09/09/2026**
 * Aggiunto un vincolo di larghezza minima per il design responsivo in modalità finestra.
 
