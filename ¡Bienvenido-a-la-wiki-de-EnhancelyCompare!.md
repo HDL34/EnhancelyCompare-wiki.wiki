@@ -679,6 +679,8 @@ Ejemplo:
 
 <br>
 
+<br>
+
 **09/09/2026**
 * Se añade una restricción de ancho mínimo para el diseño adaptativo en modo ventana.
 
