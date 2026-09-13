@@ -702,3 +702,7 @@ Example:
 **12/09/2026**
 * Prevent sidebar retraction when modal is active.
     - Added a check to prevent sidebar retraction when modal is open.
+
+**13/09/2026**
+* Implement drag-and-drop for history items.
+    -  Add drag-and-drop functionality for history items with visual indicators.
