@@ -697,3 +697,7 @@ Beispiel:
 **12.09.2026**
 * Verhindert das Einblenden der Seitenleiste bei geöffnetem Modal.
     - Es wurde eine Prüfung hinzugefügt, die das Einblenden der Seitenleiste bei geöffnetem Modal verhindert.
+
+**13. September 2026**
+* Drag-and-Drop-Funktionalität für Verlaufseinträge implementieren.
+    - Drag-and-Drop-Funktionalität für Verlaufseinträge mit visuellen Indikatoren hinzufügen.
