@@ -687,3 +687,7 @@ Ejemplo:
 **12/09/2026**
 * Evitar que la barra lateral se oculte cuando la ventana modal esté activa.
     - Se agregó una comprobación para evitar que la barra lateral se oculte cuando la ventana modal esté abierta.
+
+**13 de septiembre de 2026**
+* Implementar la función de arrastrar y soltar para los elementos del historial.
+    - Agregar la función de arrastrar y soltar para los elementos del historial, con indicadores visuales.
