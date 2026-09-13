@@ -705,3 +705,7 @@ Exemple:
 **12/09/2026**
 * Empêcher la rétraction de la barre latérale lorsque la modale est active. 
     - Ajout d'une vérification pour empêcher la rétraction de la barre latérale lorsque la modale est ouverte.
+
+**13/09/2026**
+* Implémenter le glisser-déposer pour les éléments de l'historique.
+    - Ajouter une fonctionnalité de glisser-déposer pour les éléments de l'historique, avec des indicateurs visuels.
