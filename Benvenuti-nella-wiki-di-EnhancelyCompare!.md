@@ -693,3 +693,7 @@ Esempio:
 **12/09/2026**
 * Impedisce alla barra laterale di ritrarsi quando la finestra modale è attiva.
     - Aggiunto un controllo per impedire alla barra laterale di ritrarsi quando la finestra modale è aperta.
+
+**13 settembre 2026**
+* Implementare la funzionalità di trascinamento (drag-and-drop) per gli elementi della cronologia.
+    - Aggiungere la funzionalità di trascinamento (drag-and-drop) per gli elementi della cronologia, con indicatori visivi.
