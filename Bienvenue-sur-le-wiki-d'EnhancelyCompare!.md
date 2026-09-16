@@ -709,3 +709,4 @@ Exemple:
 **13/09/2026**
 * Implémenter le glisser-déposer pour les éléments de l'historique.
     - Ajouter une fonctionnalité de glisser-déposer pour les éléments de l'historique, avec des indicateurs visuels.
+<img width="352" height="916" alt="sidebar-fr" src="https://github.com/user-attachments/assets/88dcfe66-7958-4d81-aff2-2b7bc7c635b9" />
