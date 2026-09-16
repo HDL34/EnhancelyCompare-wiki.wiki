@@ -697,3 +697,4 @@ Esempio:
 **13 settembre 2026**
 * Implementare la funzionalità di trascinamento (drag-and-drop) per gli elementi della cronologia.
     - Aggiungere la funzionalità di trascinamento (drag-and-drop) per gli elementi della cronologia, con indicatori visivi.
+<img width="352" height="916" alt="sidebar-it" src="https://github.com/user-attachments/assets/d73b8451-4ad9-4393-ac94-c21a92e24994" />
