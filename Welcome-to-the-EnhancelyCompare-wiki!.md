@@ -706,3 +706,4 @@ Example:
 **13/09/2026**
 * Implement drag-and-drop for history items.
     -  Add drag-and-drop functionality for history items with visual indicators.
+<img width="352" height="916" alt="Sidebar-eng" src="https://github.com/user-attachments/assets/b22cc75f-2d7d-4cb1-a3b2-5eb70f1ec1ab" />
