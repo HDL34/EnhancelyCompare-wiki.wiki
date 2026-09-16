@@ -701,3 +701,4 @@ Beispiel:
 **13. September 2026**
 * Drag-and-Drop-Funktionalität für Verlaufseinträge implementieren.
     - Drag-and-Drop-Funktionalität für Verlaufseinträge mit visuellen Indikatoren hinzufügen.
+<img width="352" height="916" alt="sidebar-de" src="https://github.com/user-attachments/assets/d52c2d85-76c9-4c9a-bce9-13452876442c" />
