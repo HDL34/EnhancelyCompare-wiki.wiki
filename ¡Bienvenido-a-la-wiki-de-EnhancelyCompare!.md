@@ -691,3 +691,4 @@ Ejemplo:
 **13 de septiembre de 2026**
 * Implementar la función de arrastrar y soltar para los elementos del historial.
     - Agregar la función de arrastrar y soltar para los elementos del historial, con indicadores visuales.
+<img width="352" height="916" alt="sidebar-es" src="https://github.com/user-attachments/assets/fbb0440c-cc32-4e16-be98-f17ceb135b92" />
