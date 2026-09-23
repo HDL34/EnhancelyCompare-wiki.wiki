@@ -707,3 +707,9 @@ Example:
 * Implement drag-and-drop for history items.
     -  Add drag-and-drop functionality for history items with visual indicators.
 <img width="352" height="916" alt="Sidebar-eng" src="https://github.com/user-attachments/assets/b22cc75f-2d7d-4cb1-a3b2-5eb70f1ec1ab" />
+
+<br>
+
+**23/09/2026**
+* Update the URL shortening API endpoint in index.html. 
+    - Updated the "tinyurl.com" API endpoint with a new function to prevent future silent blocks.
