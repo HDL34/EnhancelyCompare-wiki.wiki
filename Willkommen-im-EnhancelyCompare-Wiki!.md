@@ -702,3 +702,9 @@ Beispiel:
 * Drag-and-Drop-Funktionalität für Verlaufseinträge implementieren.
     - Drag-and-Drop-Funktionalität für Verlaufseinträge mit visuellen Indikatoren hinzufügen.
 <img width="352" height="916" alt="sidebar-de" src="https://github.com/user-attachments/assets/d52c2d85-76c9-4c9a-bce9-13452876442c" />
+
+<br>
+
+**23/09/2026**
+* Aktualisierung des URL-Kürzungs-API-Endpunkts in index.html.
+    - Der API-Endpunkt „tinyurl.com“ wurde um eine neue Funktion erweitert, um zukünftige unbemerkte Blockierungen zu verhindern.
