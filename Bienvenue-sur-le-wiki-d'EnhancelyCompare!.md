@@ -712,6 +712,7 @@ Exemple:
 
 <img width="352" height="916" alt="sidebar-fr" src="https://github.com/user-attachments/assets/136b7571-2972-4450-9c09-9649b6ca188c" />
 
+
 **23/09/2026**
 * Mettre à jour le point de terminaison de l'API de raccourcissement d'URL dans index.html.
     - Mise à jour du point de terminaison de l'API "tinyurl.com" avec une nouvelle fonction pour éviter les prochains blocages silencieux.
