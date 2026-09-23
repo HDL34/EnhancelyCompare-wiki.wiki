@@ -692,3 +692,10 @@ Ejemplo:
 * Implementar la función de arrastrar y soltar para los elementos del historial.
     - Agregar la función de arrastrar y soltar para los elementos del historial, con indicadores visuales.
 <img width="352" height="916" alt="sidebar-es" src="https://github.com/user-attachments/assets/fbb0440c-cc32-4e16-be98-f17ceb135b92" />
+
+<br>
+<br>
+
+**23/09/2026**
+* Se actualizó el punto final de la API para acortar URL en index.html.
+    - Se actualizó el punto final de la API "tinyurl.com" con una nueva función para evitar bloqueos silenciosos futuros.
