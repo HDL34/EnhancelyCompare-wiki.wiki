@@ -698,3 +698,10 @@ Esempio:
 * Implementare la funzionalità di trascinamento (drag-and-drop) per gli elementi della cronologia.
     - Aggiungere la funzionalità di trascinamento (drag-and-drop) per gli elementi della cronologia, con indicatori visivi.
 <img width="352" height="916" alt="sidebar-it" src="https://github.com/user-attachments/assets/d73b8451-4ad9-4393-ac94-c21a92e24994" />
+
+<br>
+<br>
+
+**23/09/2026**
+* Aggiornato l'endpoint API per l'accorciamento degli URL in index.html.
+    - Aggiornato l'endpoint API "tinyurl.com" con una nuova funzione per prevenire futuri blocchi silenziosi.
