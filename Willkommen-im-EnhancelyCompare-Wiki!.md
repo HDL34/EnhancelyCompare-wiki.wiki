@@ -704,6 +704,7 @@ Beispiel:
 <img width="352" height="916" alt="sidebar-de" src="https://github.com/user-attachments/assets/d52c2d85-76c9-4c9a-bce9-13452876442c" />
 
 <br>
+<br>
 
 **23/09/2026**
 * Aktualisierung des URL-Kürzungs-API-Endpunkts in index.html.
