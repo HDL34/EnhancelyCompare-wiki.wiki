@@ -718,3 +718,7 @@ Exemple:
 **23/09/2026**
 * Mettre à jour le point de terminaison de l'API de raccourcissement d'URL dans index.html.
     - Mise à jour du point de terminaison de l'API "tinyurl.com" avec une nouvelle fonction pour éviter les prochains blocages silencieux.
+
+**30/09/2026**
+* Ajouter un style de rendu d’image pour #img-après.
+    - Rendu amélioré du style pour l'élément #img-after afin d’obtenir un aspect plus doux plutôt qu’un bord dur.
