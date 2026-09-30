@@ -714,3 +714,7 @@ Example:
 **23/09/2026**
 * Update the URL shortening API endpoint in index.html. 
     - Updated the "tinyurl.com" API endpoint with a new function to prevent future silent blocks.
+
+**30/09/2026**
+* Add image-rendering style for #img-after.
+    - Improved rendering of the style for #img-after element to achieve a softer look instead of a hard edge.
