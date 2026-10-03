@@ -722,3 +722,7 @@ Exemple:
 **30/09/2026**
 * Ajouter un style de rendu d’image pour #img-après.
     - Rendu amélioré du style pour l'élément #img-after afin d’obtenir un aspect plus doux plutôt qu’un bord dur.
+
+**03/10/2026**
+* Correction du rendu des images et de la logique de préchargement dans index.html.
+    - Amélioration de la vitesse de chargement des comparaisons.
