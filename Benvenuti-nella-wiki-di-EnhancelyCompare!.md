@@ -709,3 +709,7 @@ Esempio:
 **30/09/2026**
 * Aggiungi uno stile di rendering dell'immagine per #img-dopo.
     - Rendering stilistico migliorato per l'elemento #img-after, per ottenere un aspetto più morbido invece che un bordo duro.
+
+**03/10/2026**
+* Correzione del rendering delle immagini e della logica di precaricamento in index.html. 
+    - Miglioramento della velocità di caricamento dei confronti.
