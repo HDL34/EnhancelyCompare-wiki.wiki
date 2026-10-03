@@ -718,3 +718,7 @@ Example:
 **30/09/2026**
 * Add image-rendering style for #img-after.
     - Improved rendering of the style for #img-after element to achieve a softer look instead of a hard edge.
+
+**03/10/2026**
+* Fix image rendering and preload logic in index.html.
+    - Improved loading speed for comparisons.
