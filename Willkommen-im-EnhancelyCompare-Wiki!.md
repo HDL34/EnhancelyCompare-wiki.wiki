@@ -713,3 +713,7 @@ Beispiel:
 **30/09/2026**
 * Fügen Sie einen Bildrenderingsstil für #img nachher hinzu.
     - Verbessertes Styling-Rendering für das #img-Nach-Element, um ein weicheres Aussehen statt einer harten Kante zu erzielen.
+
+**03.10.2026**
+* Korrektur der Bilddarstellung und der Vorladelogik in index.html. 
+    - Verbesserung der Ladegeschwindigkeit bei Vergleichen.
