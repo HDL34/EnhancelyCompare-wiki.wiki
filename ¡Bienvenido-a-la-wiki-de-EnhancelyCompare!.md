@@ -703,3 +703,7 @@ Ejemplo:
 **30/09/2026**
 * Añadir un estilo de renderizado de imagen para #img-después.
     - Mejoró el renderizado de estilo para el elemento #img-after para lograr un aspecto más suave en lugar de un borde duro.
+
+**03/10/2026**
+* Corrección del renderizado de imágenes y de la lógica de precarga en index.html. 
+    - Mejora de la velocidad de carga de las comparaciones.
