@@ -722,6 +722,9 @@ Example:
 **03/10/2026**
 * Fix image rendering and preload logic in index.html.
     - Improved loading speed for comparisons.
+    - Testing a link shared by another person to a comparison.
+
+[vitesse.webm](https://github.com/user-attachments/assets/2297f477-fe7a-44cb-bfc0-d892c4ebbe6c)
 
 **04/010/2026**
 * Enhance image loading with preconnect and preload.
