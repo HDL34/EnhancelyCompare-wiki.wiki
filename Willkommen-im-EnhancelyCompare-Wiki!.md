@@ -717,6 +717,9 @@ Beispiel:
 **03.10.2026**
 * Korrektur der Bilddarstellung und der Vorladelogik in index.html. 
     - Verbesserung der Ladegeschwindigkeit bei Vergleichen.
+    - Test eines Links zum Teilen eines Vergleichs durch eine andere Person.
+
+[vitesse.webm](https://github.com/user-attachments/assets/4896e4e1-fcb6-4f65-bfae-f7dac61a186a)
 
 **04.10.2026**
 * Verbesserung des Bildladens durch Preconnect und Preload. 
