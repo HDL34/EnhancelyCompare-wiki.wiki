@@ -707,6 +707,9 @@ Ejemplo:
 **03/10/2026**
 * Corrección del renderizado de imágenes y de la lógica de precarga en index.html. 
     - Mejora de la velocidad de carga de las comparaciones.
+    - Prueba de un enlace para compartir una comparación realizada por otra persona.
+
+[vitesse.webm](https://github.com/user-attachments/assets/9e3ec17e-aa7b-4997-8461-b85fe0b47c10)
 
 **04/10/2026**
 * Mejora en la carga de imágenes mediante *preconnect* y *preload*. 
