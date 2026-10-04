@@ -717,3 +717,7 @@ Beispiel:
 **03.10.2026**
 * Korrektur der Bilddarstellung und der Vorladelogik in index.html. 
     - Verbesserung der Ladegeschwindigkeit bei Vergleichen.
+
+**04.10.2026**
+* Verbesserung des Bildladens durch Preconnect und Preload. 
+    - Hinzufügen von Preloading und Pre-Connection für Bilder basierend auf URL-Parametern.
