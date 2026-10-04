@@ -713,6 +713,9 @@ Esempio:
 **03/10/2026**
 * Correzione del rendering delle immagini e della logica di precaricamento in index.html. 
     - Miglioramento della velocità di caricamento dei confronti.
+    - Test di un link di condivisione di un confronto da parte di un'altra persona.
+
+[vitesse.webm](https://github.com/user-attachments/assets/64165cef-1e3a-4f7d-9703-cf6b028f2dd5)
 
 **04/10/2026**
 * Miglioramento del caricamento delle immagini grazie a preconnect e preload. 
