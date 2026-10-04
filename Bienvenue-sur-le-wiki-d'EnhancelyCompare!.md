@@ -726,3 +726,7 @@ Exemple:
 **03/10/2026**
 * Correction du rendu des images et de la logique de préchargement dans index.html.
     - Amélioration de la vitesse de chargement des comparaisons.
+
+**04/10/2026**
+* Amélioration du chargement des images grâce à preconnect et preload. 
+    - Ajout du préchargement et de la pré-connexion pour les images en fonction des paramètres d'URL.
