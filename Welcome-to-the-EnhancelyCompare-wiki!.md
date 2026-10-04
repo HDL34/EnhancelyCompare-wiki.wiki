@@ -722,3 +722,7 @@ Example:
 **03/10/2026**
 * Fix image rendering and preload logic in index.html.
     - Improved loading speed for comparisons.
+
+**04/010/2026**
+* Enhance image loading with preconnect and preload.
+    - Added preloading and preconnecting for images based on URL parameters.
