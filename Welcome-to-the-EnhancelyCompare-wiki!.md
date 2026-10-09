@@ -733,3 +733,5 @@ Example:
 **09/10/2026**
 * Add ARD configuration for EnhancelyCompare.
 * Add a link to the ARD JSON file in index.html.
+* Add the link to the AI ​​catalog in index.html. 
+    - Add the link to the AI ​​catalog JSON in index.html.
