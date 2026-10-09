@@ -720,3 +720,7 @@ Esempio:
 **04/10/2026**
 * Miglioramento del caricamento delle immagini grazie a preconnect e preload. 
     - Aggiunta di precaricamento e pre-connessione per le immagini in base ai parametri dell'URL.
+
+**09/10/2026**
+* Aggiunta della configurazione ARD per EnhancelyCompare.
+* Aggiunta di un link al file JSON ARD in index.html.
