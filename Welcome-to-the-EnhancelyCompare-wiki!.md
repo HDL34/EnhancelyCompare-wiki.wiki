@@ -729,3 +729,7 @@ Example:
 **04/010/2026**
 * Enhance image loading with preconnect and preload.
     - Added preloading and preconnecting for images based on URL parameters.
+
+**09/10/2026**
+* Add ARD configuration for EnhancelyCompare.
+* Add a link to the ARD JSON file in index.html.
