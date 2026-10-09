@@ -728,3 +728,5 @@ Beispiel:
 **09.10.2026**
 * ARD-Konfiguration für EnhancelyCompare hinzufügen.
 * Link zur ARD-JSON-Datei in index.html hinzufügen.
+* Den Link zum KI-Katalog in index.html hinzufügen. 
+    - Den Link zur JSON-Datei des KI-Katalogs in index.html hinzufügen.
