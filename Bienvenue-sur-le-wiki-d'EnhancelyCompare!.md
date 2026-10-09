@@ -737,3 +737,5 @@ Exemple:
 **09/10/2026**
 * Ajouter la configuration ARD pour EnhancelyCompare.
 * Ajoutez un lien vers le fichier JSON ARD dans index.html
+* Ajouter le lien vers le catalogue d'IA dans index.html.
+    - Ajouter le lien vers le JSON du catalogue d'IA dans index.html.
