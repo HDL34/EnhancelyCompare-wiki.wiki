@@ -724,3 +724,7 @@ Beispiel:
 **04.10.2026**
 * Verbesserung des Bildladens durch Preconnect und Preload. 
     - Hinzufügen von Preloading und Pre-Connection für Bilder basierend auf URL-Parametern.
+
+**09.10.2026**
+* ARD-Konfiguration für EnhancelyCompare hinzufügen.
+* Link zur ARD-JSON-Datei in index.html hinzufügen.
