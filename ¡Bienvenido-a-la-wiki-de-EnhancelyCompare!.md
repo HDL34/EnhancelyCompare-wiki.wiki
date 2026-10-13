@@ -720,3 +720,8 @@ Ejemplo:
 * Añadir un enlace al archivo JSON ARD en index.html.
 * Añadir el enlace al catálogo de IA en index.html. 
     - Añadir el enlace al JSON del catálogo de IA en index.html.
+
+**13/10/2026:**
+* Implementar el botón de salida del modo edición.
+    - Funcionalidad y estilo añadidos del botón "Salir del modo de edición" en los 5 idiomas.
+<img src="https://github.com/user-attachments/assets/f82c4f57-a993-47cc-8e71-619af57c5e29" alt="image" style="max-width: 100%; height: auto;">
