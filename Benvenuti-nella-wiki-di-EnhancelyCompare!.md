@@ -726,3 +726,8 @@ Esempio:
 * Aggiunta di un link al file JSON ARD in index.html.
 * Aggiungere il link al catalogo di IA in index.html. 
     - Aggiungere il link al JSON del catalogo di IA in index.html.
+
+**13/10/2026**
+* Implementa il pulsante di uscita della modalità di modifica.
+    - Funzionalità e stile aggiunti del pulsante "Esci dalla modalità modifica" in tutte e 5 le lingue.
+<img src="https://github.com/user-attachments/assets/fb2b923b-a314-4568-9027-730e3c509eb8" alt="image" style="max-width: 100%; height: auto;">
