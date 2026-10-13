@@ -735,3 +735,8 @@ Example:
 * Add a link to the ARD JSON file in index.html.
 * Add the link to the AI ​​catalog in index.html. 
     - Add the link to the AI ​​catalog JSON in index.html.
+
+**13/10/2026:**
+* Implement the edit mode exit button.
+- Added functionality and styling of the "Exit Edit Mode" button in all 5 languages.
+<img src="https://github.com/user-attachments/assets/d06b1a8f-4ddb-44f0-85f4-1609729b886f" alt="image" style="max-width: 100%; height: auto;">
