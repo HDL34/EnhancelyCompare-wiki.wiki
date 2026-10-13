@@ -740,3 +740,5 @@ Example:
 * Implement the edit mode exit button.
     - Added functionality and styling of the "Exit dit mode" button in all 5 languages.
 <img src="https://github.com/user-attachments/assets/d06b1a8f-4ddb-44f0-85f4-1609729b886f" alt="image" style="max-width: 100%; height: auto;">
+
+* Refactor drag ghost positioning logic.
