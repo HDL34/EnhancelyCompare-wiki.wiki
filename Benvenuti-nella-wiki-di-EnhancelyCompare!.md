@@ -731,3 +731,5 @@ Esempio:
 * Implementa il pulsante di uscita della modalità di modifica.
     - Funzionalità e stile aggiunti del pulsante "Esci dalla modalità modifica" in tutte e 5 le lingue.
 <img src="https://github.com/user-attachments/assets/fb2b923b-a314-4568-9027-730e3c509eb8" alt="image" style="max-width: 100%; height: auto;">
+
+* Rifattorizzare la logica di posizionamento dell'ombra dell'elemento trascinato.
