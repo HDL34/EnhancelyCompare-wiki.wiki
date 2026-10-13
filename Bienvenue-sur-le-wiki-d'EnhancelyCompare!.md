@@ -744,3 +744,5 @@ Exemple:
 * Implémenter le bouton de sortie du mode d’édition.
     - Ajout de la fonctionnalité et du style du bouton "Quitter le mode d’édition" dans les 5 langues.
 <img src="https://github.com/user-attachments/assets/7b661e07-db8b-436a-bcd8-14add03f065b" alt="image" style="max-width: 100%; height: auto;">
+
+* Refactoriser la logique de positionnement du fantôme de glisser-déposer.
