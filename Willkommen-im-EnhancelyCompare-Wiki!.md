@@ -730,3 +730,8 @@ Beispiel:
 * Link zur ARD-JSON-Datei in index.html hinzufügen.
 * Den Link zum KI-Katalog in index.html hinzufügen. 
     - Den Link zur JSON-Datei des KI-Katalogs in index.html hinzufügen.
+
+**13/10/2026:**
+* Implementiere den Wechselmodus-Exit-Button.
+    - Hinzugefügte Funktionalität und Gestaltung des Buttons "Beenden des Bearbeitungsmoduss" in allen fünf Sprachen.
+<img src="https://github.com/user-attachments/assets/ce9d38e1-92f5-4637-989d-96256cc6385c" alt="image" style="max-width: 100%; height: auto;">
