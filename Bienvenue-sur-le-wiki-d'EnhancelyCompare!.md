@@ -746,3 +746,7 @@ Exemple:
 <img src="https://github.com/user-attachments/assets/7b661e07-db8b-436a-bcd8-14add03f065b" alt="image" style="max-width: 100%; height: auto;">
 
 * Refactoriser la logique de positionnement du fantôme de glisser-déposer.
+
+**14/10/2026**
+* Remplacez le texte de la poignée par des icônes SVG.
+    - Remplacement des icônes de la poignée du slider par des versions SVG pour éviter des variantes suivant les navigateurs et plateforme OS.
