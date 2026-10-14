@@ -746,3 +746,5 @@ Example:
 **14/10/2026**
 * Replace the handle text with SVG icons. 
     - Replaced slider handle icons with SVG versions to avoid variations across browsers and operating systems.
+* Implement WebGL bicubic rendering for after image.
+    - Added WebGL bicubic rendering for the 'after' image with a fallback to CSS rendering. Updated HTML structure to include a canvas element for rendering.
