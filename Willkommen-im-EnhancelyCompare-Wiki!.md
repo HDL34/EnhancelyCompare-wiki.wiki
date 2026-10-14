@@ -741,3 +741,5 @@ Beispiel:
 **14.10.2026**
 * Ersetzen Sie den Text des Schieberegler-Griffs durch SVG-Symbole. 
     - Austausch der Symbole für den Schieberegler-Griff gegen SVG-Versionen, um browser- und betriebssystembedingte Unterschiede zu vermeiden.
+* WebGL-bicubisches Rendering für das Nach-Bild implementieren.
+    - WebGL-bicubisches Rendering für das „Nach“-Bild mit einem Fallback auf CSS-Rendering hinzugefügt. HTML-Struktur aktualisiert, um ein Canvas-Element für das Rendering einzubinden.
