@@ -727,3 +727,7 @@ Ejemplo:
 <img src="https://github.com/user-attachments/assets/f82c4f57-a993-47cc-8e71-619af57c5e29" alt="image" style="max-width: 100%; height: auto;">
 
 * Refactorizar la lógica de posicionamiento del fantasma de arrastrar y soltar.
+
+**14/10/2026**
+* Sustituya el texto del tirador por iconos SVG. 
+    - Sustitución de los iconos del tirador del deslizador por versiones SVG para evitar variaciones según el navegador y el sistema operativo.
