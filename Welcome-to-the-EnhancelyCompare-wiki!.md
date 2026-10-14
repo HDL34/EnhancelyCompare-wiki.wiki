@@ -742,3 +742,7 @@ Example:
 <img src="https://github.com/user-attachments/assets/d06b1a8f-4ddb-44f0-85f4-1609729b886f" alt="image" style="max-width: 100%; height: auto;">
 
 * Refactor drag ghost positioning logic.
+
+**14/10/2026**
+* Replace the handle text with SVG icons. 
+    - Replaced slider handle icons with SVG versions to avoid variations across browsers and operating systems.
