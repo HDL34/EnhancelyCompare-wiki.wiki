@@ -737,3 +737,7 @@ Beispiel:
 <img src="https://github.com/user-attachments/assets/ce9d38e1-92f5-4637-989d-96256cc6385c" alt="image" style="max-width: 100%; height: auto;">
 
 * Die Positionierungslogik des Drag-and-Drop-Ghosts refaktorisieren.
+
+**14.10.2026**
+* Ersetzen Sie den Text des Schieberegler-Griffs durch SVG-Symbole. 
+    - Austausch der Symbole für den Schieberegler-Griff gegen SVG-Versionen, um browser- und betriebssystembedingte Unterschiede zu vermeiden.
