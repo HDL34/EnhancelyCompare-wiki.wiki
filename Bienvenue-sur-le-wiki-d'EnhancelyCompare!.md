@@ -750,3 +750,5 @@ Exemple:
 **14/10/2026**
 * Remplacez le texte de la poignée par des icônes SVG.
     - Remplacement des icônes de la poignée du slider par des versions SVG pour éviter des variantes suivant les navigateurs et plateforme OS.
+* Implémenter le rendu bicubique WebGL pour l'image "après".
+    - Ajout du rendu bicubique WebGL pour l'image "après" avec un secours (fallback) sur le rendu CSS. Mise à jour de la structure HTML pour inclure un élément canvas pour le rendu.
