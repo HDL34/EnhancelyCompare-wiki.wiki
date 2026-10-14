@@ -733,3 +733,7 @@ Esempio:
 <img src="https://github.com/user-attachments/assets/fb2b923b-a314-4568-9027-730e3c509eb8" alt="image" style="max-width: 100%; height: auto;">
 
 * Rifattorizzare la logica di posizionamento dell'ombra dell'elemento trascinato.
+
+**14/10/2026**
+* Sostituisci il testo dell'indicatore (handle) con icone SVG. 
+    - Sostituzione delle icone dell'indicatore dello slider con versioni SVG per evitare variazioni tra i diversi browser e sistemi operativi.
