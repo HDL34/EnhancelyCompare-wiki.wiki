@@ -739,3 +739,7 @@ Esempio:
     - Sostituzione delle icone dell'indicatore dello slider con versioni SVG per evitare variazioni tra i diversi browser e sistemi operativi.
 * Implementare il rendering bicubico WebGL per l'immagine "dopo".
     - Aggiunto il rendering bicubico WebGL per l'immagine "dopo" con un ripiego (fallback) sul rendering CSS. Aggiornata la struttura HTML per includere un elemento canvas per il rendering.
+
+**15/10/2026**
+* Aggiornare gli stili per gli elementi di anteprima dei file.
+    - Aggiunti stili per prevenire il traboccamento (overflow) nelle anteprime dei file.
