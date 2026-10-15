@@ -733,3 +733,7 @@ Ejemplo:
     - Sustitución de los iconos del tirador del deslizador por versiones SVG para evitar variaciones según el navegador y el sistema operativo.
 * Implementar renderizado bicúbico WebGL para la imagen posterior.
     - Se añadió el renderizado bicúbico WebGL para la imagen "después" con una alternativa (fallback) a renderizado CSS. Se actualizó la estructura HTML para incluir un elemento canvas para el renderizado.
+
+**15/10/2026**
+* Actualizar los estilos para los elementos de vista previa de archivos.
+    - Añadir estilos para evitar el desbordamiento en las vistas previas de archivos.
