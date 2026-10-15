@@ -743,3 +743,7 @@ Beispiel:
     - Austausch der Symbole für den Schieberegler-Griff gegen SVG-Versionen, um browser- und betriebssystembedingte Unterschiede zu vermeiden.
 * WebGL-bicubisches Rendering für das Nach-Bild implementieren.
     - WebGL-bicubisches Rendering für das „Nach“-Bild mit einem Fallback auf CSS-Rendering hinzugefügt. HTML-Struktur aktualisiert, um ein Canvas-Element für das Rendering einzubinden.
+
+**15.10.2026**
+* Stile für Dateivorschauelemente aktualisieren.
+    - Stile hinzugefügt, um ein Überlaufen in Dateivorschauen zu verhindern.
