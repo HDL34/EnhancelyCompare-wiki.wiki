@@ -748,3 +748,7 @@ Example:
     - Replaced slider handle icons with SVG versions to avoid variations across browsers and operating systems.
 * Implement WebGL bicubic rendering for after image.
     - Added WebGL bicubic rendering for the 'after' image with a fallback to CSS rendering. Updated HTML structure to include a canvas element for rendering.
+
+**15/10/2026**
+* Update styles for file preview elements.
+    - Add styles to prevent overflow in file previews.
