@@ -752,3 +752,7 @@ Exemple:
     - Remplacement des icônes de la poignée du slider par des versions SVG pour éviter des variantes suivant les navigateurs et plateforme OS.
 * Implémenter le rendu bicubique WebGL pour l'image "après".
     - Ajout du rendu bicubique WebGL pour l'image "après" avec un secours (fallback) sur le rendu CSS. Mise à jour de la structure HTML pour inclure un élément canvas pour le rendu.
+
+**15/10/2026**
+* Mettre à jour les styles pour les éléments de prévisualisation de fichiers.
+    - Ajouter des styles pour éviter le débordement dans les prévisualisations de fichiers.
