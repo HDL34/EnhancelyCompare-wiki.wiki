@@ -743,3 +743,6 @@ Esempio:
 **15/10/2026**
 * Aggiornare gli stili per gli elementi di anteprima dei file.
     - Aggiunti stili per prevenire il traboccamento (overflow) nelle anteprime dei file.
+
+**16/10/2026**
+* Correggere la formattazione e aggiungere un tooltip per i nomi di file troncati.
