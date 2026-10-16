@@ -752,3 +752,6 @@ Example:
 **15/10/2026**
 * Update styles for file preview elements.
     - Add styles to prevent overflow in file previews.
+
+**16/10/2026**
+* Fix formatting and add a tooltip for truncated filenames.
