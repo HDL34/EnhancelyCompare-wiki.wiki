@@ -737,3 +737,6 @@ Ejemplo:
 **15/10/2026**
 * Actualizar los estilos para los elementos de vista previa de archivos.
     - Añadir estilos para evitar el desbordamiento en las vistas previas de archivos.
+
+**16/10/2026**
+* Corregir el formato y añadir un tooltip para los nombres de archivo truncados.
