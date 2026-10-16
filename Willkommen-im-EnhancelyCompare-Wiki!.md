@@ -747,3 +747,6 @@ Beispiel:
 **15.10.2026**
 * Stile für Dateivorschauelemente aktualisieren.
     - Stile hinzugefügt, um ein Überlaufen in Dateivorschauen zu verhindern.
+
+**16.10.2026**
+* Formatierung korrigieren und einen Tooltip für abgeschnittene Dateinamen hinzufügen.
