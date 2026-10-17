@@ -759,3 +759,7 @@ Exemple:
 
 **16/10/2026**
 * Corriger la mise en forme et ajouter une info-bulle pour les noms de fichiers tronqués.
+
+**17/10/2026**
+* Implémenter la fonctionnalité d'info-bulle pour les noms de fichiers.
+    - Ajouter une info-bulle pour les noms de fichiers tronqués au survol ou au toucher.
