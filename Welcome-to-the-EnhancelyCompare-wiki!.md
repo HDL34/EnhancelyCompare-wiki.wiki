@@ -755,3 +755,7 @@ Example:
 
 **16/10/2026**
 * Fix formatting and add a tooltip for truncated filenames.
+
+**17/10/2026**
+* Implement file name tooltip functionality.
+    - Add tooltip for truncated file names on hover or tap.
