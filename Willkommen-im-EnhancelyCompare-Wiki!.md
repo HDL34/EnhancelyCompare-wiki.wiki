@@ -750,3 +750,7 @@ Beispiel:
 
 **16.10.2026**
 * Formatierung korrigieren und einen Tooltip für abgeschnittene Dateinamen hinzufügen.
+
+**17.10.2026**
+* Tooltip-Funktionalität für Dateinamen implementieren.
+    - Tooltip für abgeschnittene Dateinamen beim Darüberfahren oder Antippen hinzufügen.
