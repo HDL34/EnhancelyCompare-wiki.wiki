@@ -746,3 +746,7 @@ Esempio:
 
 **16/10/2026**
 * Correggere la formattazione e aggiungere un tooltip per i nomi di file troncati.
+
+**17/10/2026**
+* Implementare la funzionalità tooltip per i nomi dei file.
+    - Aggiungere un tooltip per i nomi di file troncati al passaggio del mouse o al tocco.
