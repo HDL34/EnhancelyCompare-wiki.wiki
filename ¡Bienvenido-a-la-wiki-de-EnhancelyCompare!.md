@@ -740,3 +740,7 @@ Ejemplo:
 
 **16/10/2026**
 * Corregir el formato y añadir un tooltip para los nombres de archivo truncados.
+
+**17/10/2026**
+* Implementar la funcionalidad de tooltip para los nombres de archivo.
+    - Añadir un tooltip para los nombres de archivo truncados al pasar el cursor o tocar.
