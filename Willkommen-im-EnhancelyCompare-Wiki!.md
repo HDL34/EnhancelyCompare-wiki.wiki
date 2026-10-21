@@ -738,19 +738,22 @@ Beispiel:
 
 * Die Positionierungslogik des Drag-and-Drop-Ghosts refaktorisieren.
 
-**14.10.2026**
+**14/10/2026**
 * Ersetzen Sie den Text des Schieberegler-Griffs durch SVG-Symbole. 
     - Austausch der Symbole für den Schieberegler-Griff gegen SVG-Versionen, um browser- und betriebssystembedingte Unterschiede zu vermeiden.
 * WebGL-bicubisches Rendering für das Nach-Bild implementieren.
     - WebGL-bicubisches Rendering für das „Nach“-Bild mit einem Fallback auf CSS-Rendering hinzugefügt. HTML-Struktur aktualisiert, um ein Canvas-Element für das Rendering einzubinden.
 
-**15.10.2026**
+**15/10/2026**
 * Stile für Dateivorschauelemente aktualisieren.
     - Stile hinzugefügt, um ein Überlaufen in Dateivorschauen zu verhindern.
 
-**16.10.2026**
+**16/10/2026**
 * Formatierung korrigieren und einen Tooltip für abgeschnittene Dateinamen hinzufügen.
 
-**17.10.2026**
+**17/10/2026**
 * Tooltip-Funktionalität für Dateinamen implementieren.
     - Tooltip für abgeschnittene Dateinamen beim Darüberfahren oder Antippen hinzufügen.
+
+**21/10/2026**
+* Breite (width) und box-sizing zu den CSS-Stilen hinzufügen.
