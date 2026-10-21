@@ -763,3 +763,6 @@ Exemple:
 **17/10/2026**
 * Implémenter la fonctionnalité d'info-bulle pour les noms de fichiers.
     - Ajouter une info-bulle pour les noms de fichiers tronqués au survol ou au toucher.
+
+**21/10/2026**
+* Ajouter la largeur (width) et le box-sizing aux styles CSS.
