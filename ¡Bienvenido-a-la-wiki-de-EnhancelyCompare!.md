@@ -744,3 +744,6 @@ Ejemplo:
 **17/10/2026**
 * Implementar la funcionalidad de tooltip para los nombres de archivo.
     - Añadir un tooltip para los nombres de archivo truncados al pasar el cursor o tocar.
+
+**21/10/2026**
+* Añadir ancho (width) y box-sizing a los estilos CSS.
