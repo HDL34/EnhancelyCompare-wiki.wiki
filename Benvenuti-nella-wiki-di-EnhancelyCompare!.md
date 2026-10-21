@@ -750,3 +750,6 @@ Esempio:
 **17/10/2026**
 * Implementare la funzionalità tooltip per i nomi dei file.
     - Aggiungere un tooltip per i nomi di file troncati al passaggio del mouse o al tocco.
+
+**21/10/2026**
+* Aggiungere larghezza (width) e box-sizing agli stili CSS.
