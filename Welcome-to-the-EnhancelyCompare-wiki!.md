@@ -762,3 +762,6 @@ Example:
 
 **21/10/2026**
 * Add width and box-sizing to CSS styles.
+
+**27/10/2026**
+* Refactor upload function and improve memory handling.
