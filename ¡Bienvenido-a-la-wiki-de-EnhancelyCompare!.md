@@ -747,3 +747,6 @@ Ejemplo:
 
 **21/10/2026**
 * Añadir ancho (width) y box-sizing a los estilos CSS.
+
+**27/10/2026**
+* Refactorizar la función de carga y mejorar la gestión de la memoria.
