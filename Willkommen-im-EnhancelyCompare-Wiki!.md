@@ -757,3 +757,6 @@ Beispiel:
 
 **21/10/2026**
 * Breite (width) und box-sizing zu den CSS-Stilen hinzufügen.
+
+**27.10.2026**
+* Upload-Funktion überarbeiten und Speicherverwaltung verbessern.
