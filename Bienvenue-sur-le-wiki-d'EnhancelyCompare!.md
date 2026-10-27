@@ -766,3 +766,6 @@ Exemple:
 
 **21/10/2026**
 * Ajouter la largeur (width) et le box-sizing aux styles CSS.
+
+**27/10/2026**
+* Refactorisation de la fonction de téléversement et amélioration de la gestion de la mémoire.
