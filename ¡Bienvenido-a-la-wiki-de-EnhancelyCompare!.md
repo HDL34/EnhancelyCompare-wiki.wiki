@@ -26,7 +26,7 @@ Explore los detalles con la función de zoom integrada. Un botón de "Restablece
 
 <img src="https://github.com/user-attachments/assets/c8268b0b-85e1-4d61-8a63-756fc3d1a0ea" alt="image" style="max-width: 100%; height: auto;">
 
-### **Multi-ratio:**
+### **Agnóstico al formato (Omniformato o Poliformato):**
 
 Este modo te permite comparar imágenes con diferentes proporciones. Útil, por ejemplo, para comparar una foto original con una versión extendida con más material, generada con una herramienta externa de IA, o con un recorte diferente. 
 <br>
