@@ -26,7 +26,7 @@ Esplora i dettagli con la funzione di zoom integrata. Un pulsante "Ripristina" a
 
 <img src="https://github.com/user-attachments/assets/da5807eb-8e47-4e85-9e52-269be354684d" alt="image" style="max-width: 100%; height: auto;">
 
-### **Multi-rapporto:**
+### **Formato-agnostico (Omni-formato o Poli-formato):**
 
 Questa modalità permette di confrontare immagini con rapporti diversi. Utile, ad esempio, per confrontare una foto originale con una versione estesa con più materiale, generata con uno strumento esterno di IA, o con un ritaglio diverso. 
 <br>
