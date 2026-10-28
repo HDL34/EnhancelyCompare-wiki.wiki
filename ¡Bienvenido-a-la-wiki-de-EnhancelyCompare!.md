@@ -750,3 +750,6 @@ Ejemplo:
 
 **27/10/2026**
 * Refactorizar la función de carga y mejorar la gestión de la memoria.
+
+**28/10/2026**
+* Añadir funciones de depuración y mejorar la gestión de texturas.
