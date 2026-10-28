@@ -760,3 +760,6 @@ Beispiel:
 
 **27.10.2026**
 * Upload-Funktion überarbeiten und Speicherverwaltung verbessern.
+
+**28.10.2026**
+* Debugging-Funktionen hinzufügen und die Texturverwaltung verbessern.
