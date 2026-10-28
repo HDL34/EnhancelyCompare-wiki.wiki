@@ -26,7 +26,7 @@ Erkunden Sie Details mit der integrierten Zoom-Funktion. Eine Schaltfläche „Z
 
 <img src="https://github.com/user-attachments/assets/e6ba274f-32a3-497b-aff9-17de291f741c" alt="image" style="max-width: 100%; height: auto;">
 
-### **Multi-Ratio:**
+### **Format-agnostisch (Omni-Format oder Poly-Format):**
 
 Dieser Modus ermöglicht es, Bilder mit unterschiedlichen Verhältnissen zu vergleichen. Nützlich zum Beispiel, um ein Originalfoto mit einer erweiterten Version zu vergleichen, die mehr Material enthält – erstellt mit einem externen KI-Tool – oder mit einem anderen Bildausschnitt. 
 <br>
