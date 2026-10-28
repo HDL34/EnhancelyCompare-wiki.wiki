@@ -28,7 +28,7 @@ Explore the details with the built-in zoom function. A "Reset" button automatica
 
 <img src="https://github.com/user-attachments/assets/d95445f9-df70-4ceb-a80b-9221c9801d0f" alt="image" style="max-width: 100%; height: auto;">
 
-### **Multi-ratio:**
+### **Format-agnostic (Omni-format or Poly-format):**
 
 This mode allows you to compare images with different ratios. Useful for example to compare an original photo with an extended version that has more material, generated using an external AI tool, or with a different crop. 
 <br>
