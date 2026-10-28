@@ -765,3 +765,6 @@ Example:
 
 **27/10/2026**
 * Refactor upload function and improve memory handling.
+
+**28/10/2026**
+* Add debugging features and improve texture management.
