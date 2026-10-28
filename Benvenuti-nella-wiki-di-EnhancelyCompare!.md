@@ -756,3 +756,6 @@ Esempio:
 
 **27/10/2026**
 * Refactoring della funzione di caricamento e miglioramento della gestione della memoria.
+
+**28/10/2026**
+* Aggiungere funzionalità di debug e migliorare la gestione delle texture.
