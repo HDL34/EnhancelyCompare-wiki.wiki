@@ -769,3 +769,6 @@ Exemple:
 
 **27/10/2026**
 * Refactorisation de la fonction de téléversement et amélioration de la gestion de la mémoire.
+
+**28/10/2026**
+* Ajouter des fonctionnalités de débogage et améliorer la gestion des textures.
