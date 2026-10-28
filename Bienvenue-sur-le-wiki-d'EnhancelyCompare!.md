@@ -29,7 +29,7 @@ Explorez les détails grâce à la fonction de zoom intégrée. Un bouton « Ré
 
 <img src="https://github.com/user-attachments/assets/5ad49620-738d-4128-bb18-a9c5a1b3eed8" alt="image" style="max-width: 100%; height: auto;">
 
-### **Multi-ratio :**
+### **Format-agnostique (Omni-format ou Poly-format):**
 
 Ce mode permet de comparer des images aux ratios différents. Il est utile par exemple pour comparer une photo originale à une version étendue avec plus de matière, générée dans un outil externe utilisant l'IA, ou à un recadrage différent.
 <br>
