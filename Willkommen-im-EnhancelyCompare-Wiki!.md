@@ -767,3 +767,4 @@ Beispiel:
 **29.10.2026**
 * Texturverwaltung und Shader-Logik verbessern.
     - Textur-Handling für gekachelte Bilder (tiled) refaktorisieren und Shader-Funktionen aktualisieren.
+* Debugging-Funktionen in index.html verbessern.
