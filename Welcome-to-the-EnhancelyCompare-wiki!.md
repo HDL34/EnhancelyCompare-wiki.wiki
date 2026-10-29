@@ -768,3 +768,7 @@ Example:
 
 **28/10/2026**
 * Add debugging features and improve texture management.
+
+**29/10/2026**
+* Enhance texture management and shader logic.
+    - Refactor texture handling for tiled images and update shader functions.
