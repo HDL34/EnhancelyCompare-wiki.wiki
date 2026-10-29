@@ -759,3 +759,7 @@ Esempio:
 
 **28/10/2026**
 * Aggiungere funzionalità di debug e migliorare la gestione delle texture.
+
+**29/10/2026**
+* Migliorare la gestione delle texture e la logica degli shader.
+    - Ristrutturare (refactor) la gestione delle texture per le immagini affiancate (tiled) e aggiornare le funzioni dello shader.
