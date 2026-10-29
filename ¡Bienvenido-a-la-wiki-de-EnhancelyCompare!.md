@@ -757,3 +757,4 @@ Ejemplo:
 **29/10/2026**
 * Mejorar la gestión de texturas y la lógica de los shaders.
     - Refactorizar el manejo de texturas para imágenes en mosaico (tiled) y actualizar las funciones de shader.
+* Mejorar las funciones de depuración en index.html.
