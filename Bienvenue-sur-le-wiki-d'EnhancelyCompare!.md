@@ -772,3 +772,7 @@ Exemple:
 
 **28/10/2026**
 * Ajouter des fonctionnalités de débogage et améliorer la gestion des textures.
+
+**29/10/2026**
+* Améliorer la gestion des textures et la logique des shaders.
+    - Refactoriser la prise en charge des textures pour les images en mosaïque (tiled) et mettre à jour les fonctions de shader.
