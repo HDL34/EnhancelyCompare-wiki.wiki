@@ -768,3 +768,7 @@ Beispiel:
 * Texturverwaltung und Shader-Logik verbessern.
     - Textur-Handling für gekachelte Bilder (tiled) refaktorisieren und Shader-Funktionen aktualisieren.
 * Debugging-Funktionen in index.html verbessern.
+
+**31.10.2026**
+* WebGL-Rendering für das Vor-Bild implementieren.
+    - WebGL-Rendering für das „Vor“-Bild hinzugefügt, um die Leistung zu verbessern und CSS-Ebenen-Einschränkungen zu vermeiden.
