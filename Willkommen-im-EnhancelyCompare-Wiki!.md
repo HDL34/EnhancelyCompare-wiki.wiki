@@ -758,17 +758,17 @@ Beispiel:
 **21/10/2026**
 * Breite (width) und box-sizing zu den CSS-Stilen hinzufügen.
 
-**27.10.2026**
+**27/10/2026**
 * Upload-Funktion überarbeiten und Speicherverwaltung verbessern.
 
-**28.10.2026**
+**28/10/2026**
 * Debugging-Funktionen hinzufügen und die Texturverwaltung verbessern.
 
-**29.10.2026**
+**29/10/2026**
 * Texturverwaltung und Shader-Logik verbessern.
     - Textur-Handling für gekachelte Bilder (tiled) refaktorisieren und Shader-Funktionen aktualisieren.
 * Debugging-Funktionen in index.html verbessern.
 
-**31.10.2026**
+**31/10/2026**
 * WebGL-Rendering für das Vor-Bild implementieren.
     - WebGL-Rendering für das „Vor“-Bild hinzugefügt, um die Leistung zu verbessern und CSS-Ebenen-Einschränkungen zu vermeiden.
