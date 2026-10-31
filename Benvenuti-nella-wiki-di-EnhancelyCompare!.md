@@ -764,3 +764,7 @@ Esempio:
 * Migliorare la gestione delle texture e la logica degli shader.
     - Ristrutturare (refactor) la gestione delle texture per le immagini affiancate (tiled) e aggiornare le funzioni dello shader.
 * Migliorare le funzionalità di debug in index.html.
+
+**31/10/2026**
+* Implementare il rendering WebGL per l'immagine "prima".
+    - Aggiunto il rendering WebGL per l'immagine "prima" per migliorare le prestazioni ed evitare i limiti dei livelli CSS.
