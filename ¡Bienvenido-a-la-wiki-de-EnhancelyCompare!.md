@@ -758,3 +758,7 @@ Ejemplo:
 * Mejorar la gestión de texturas y la lógica de los shaders.
     - Refactorizar el manejo de texturas para imágenes en mosaico (tiled) y actualizar las funciones de shader.
 * Mejorar las funciones de depuración en index.html.
+
+**31/10/2026**
+* Implementar renderizado WebGL para la imagen anterior.
+    - Se añadió el renderizado WebGL para la imagen "antes" para mejorar el rendimiento y evitar las limitaciones de las capas CSS.
