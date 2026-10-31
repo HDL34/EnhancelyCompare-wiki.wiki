@@ -777,3 +777,7 @@ Exemple:
 * Améliorer la gestion des textures et la logique des shaders.
     - Refactoriser la prise en charge des textures pour les images en mosaïque (tiled) et mettre à jour les fonctions de shader.
 * Améliorer les fonctionnalités de débogage dans index.html.
+
+**31/10/2026**
+* Implémenter le rendu WebGL pour l'image "avant".
+    - Ajout du rendu WebGL pour l'image "avant" afin d'améliorer les performances et d'éviter les limitations des couches CSS.
