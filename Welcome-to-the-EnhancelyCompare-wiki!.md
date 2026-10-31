@@ -773,3 +773,7 @@ Example:
 * Enhance texture management and shader logic.
     - Refactor texture handling for tiled images and update shader functions.
 * Enhance debugging features in index.html.
+
+**31/10/2026**
+* Implement WebGL rendering for 'before' image.
+    - Added WebGL rendering for the 'before' image to improve performance and avoid CSS layer limitations.
