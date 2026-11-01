@@ -768,3 +768,7 @@ Esempio:
 **31/10/2026**
 * Implementare il rendering WebGL per l'immagine "prima".
     - Aggiunto il rendering WebGL per l'immagine "prima" per migliorare le prestazioni ed evitare i limiti dei livelli CSS.
+
+**01/11/2026**
+* Aggiungere informazioni di debug dettagliate e la gestione del contesto.
+    - Migliorate le informazioni di debug e la gestione del contesto WebGL.
