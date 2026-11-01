@@ -781,3 +781,7 @@ Exemple:
 **31/10/2026**
 * Implémenter le rendu WebGL pour l'image "avant".
     - Ajout du rendu WebGL pour l'image "avant" afin d'améliorer les performances et d'éviter les limitations des couches CSS.
+
+**01/11/2026**
+* Ajouter des informations de débogage détaillées et la gestion du contexte.
+    - Amélioration des informations de débogage et de la gestion du contexte WebGL.
