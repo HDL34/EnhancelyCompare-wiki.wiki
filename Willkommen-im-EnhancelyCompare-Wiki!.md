@@ -772,3 +772,7 @@ Beispiel:
 **31/10/2026**
 * WebGL-Rendering für das Vor-Bild implementieren.
     - WebGL-Rendering für das „Vor“-Bild hinzugefügt, um die Leistung zu verbessern und CSS-Ebenen-Einschränkungen zu vermeiden.
+
+**01/11/2026**
+* Detaillierte Debugging-Informationen und Kontextverwaltung hinzufügen.
+    - Verbesserte Debugging-Informationen und optimierte WebGL-Kontextverwaltung.
