@@ -777,3 +777,7 @@ Example:
 **31/10/2026**
 * Implement WebGL rendering for 'before' image.
     - Added WebGL rendering for the 'before' image to improve performance and avoid CSS layer limitations.
+
+**01/11/2026**
+* Add detailed debug information and context management.
+    - Enhanced debugging information and improved WebGL context handling.
