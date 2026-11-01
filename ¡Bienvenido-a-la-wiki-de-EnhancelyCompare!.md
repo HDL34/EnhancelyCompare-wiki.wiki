@@ -762,3 +762,7 @@ Ejemplo:
 **31/10/2026**
 * Implementar renderizado WebGL para la imagen anterior.
     - Se añadió el renderizado WebGL para la imagen "antes" para mejorar el rendimiento y evitar las limitaciones de las capas CSS.
+
+**01/11/2026**
+* Añadir información de depuración detallada y gestión de contexto.
+    - Información de depuración mejorada y mejor gestión del contexto WebGL.
