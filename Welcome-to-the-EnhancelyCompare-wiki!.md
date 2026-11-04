@@ -781,3 +781,7 @@ Example:
 **01/11/2026**
 * Add detailed debug information and context management.
     - Enhanced debugging information and improved WebGL context handling.
+
+**04/11/2026**
+* Improve responsive height handling and add zoom feature.
+    - Updated maxHeight calculation for responsive design and added double-tap zoom functionality.
