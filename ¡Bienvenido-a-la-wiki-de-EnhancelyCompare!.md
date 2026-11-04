@@ -770,3 +770,4 @@ Ejemplo:
 **04/11/2026**
 * Mejorar el manejo de altura responsiva y añadir función de zoom.
     - Se actualizó el cálculo de maxHeight para diseño responsivo y se añadió la funcionalidad de zoom con doble toque.
+* Añadir el manejo de animación para el zoom con doble toque.
