@@ -785,3 +785,7 @@ Exemple:
 **01/11/2026**
 * Ajouter des informations de débogage détaillées et la gestion du contexte.
     - Amélioration des informations de débogage et de la gestion du contexte WebGL.
+
+**04/11/2026**
+* Améliorer la gestion de la hauteur responsive et ajouter une fonctionnalité de zoom.
+    - Mise à jour du calcul de maxHeight pour le design responsive et ajout de la fonctionnalité de zoom par double-tap.
