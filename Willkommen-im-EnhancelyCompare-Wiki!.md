@@ -776,3 +776,7 @@ Beispiel:
 **01/11/2026**
 * Detaillierte Debugging-Informationen und Kontextverwaltung hinzufügen.
     - Verbesserte Debugging-Informationen und optimierte WebGL-Kontextverwaltung.
+
+**04.11.2026**
+* Responsive Höhenverwaltung verbessern und Zoom-Funktion hinzufügen.
+    - maxHeight-Berechnung für responsives Design aktualisiert und Zoom-Funktionalität per Doppeltippen hinzugefügt.
