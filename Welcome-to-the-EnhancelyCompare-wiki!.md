@@ -785,3 +785,4 @@ Example:
 **04/11/2026**
 * Improve responsive height handling and add zoom feature.
     - Updated maxHeight calculation for responsive design and added double-tap zoom functionality.
+* Add animation handling for double-tap zoom.
