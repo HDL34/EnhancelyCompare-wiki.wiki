@@ -766,3 +766,7 @@ Ejemplo:
 **01/11/2026**
 * Añadir información de depuración detallada y gestión de contexto.
     - Información de depuración mejorada y mejor gestión del contexto WebGL.
+
+**04/11/2026**
+* Mejorar el manejo de altura responsiva y añadir función de zoom.
+    - Se actualizó el cálculo de maxHeight para diseño responsivo y se añadió la funcionalidad de zoom con doble toque.
