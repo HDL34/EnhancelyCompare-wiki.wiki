@@ -780,3 +780,5 @@ Beispiel:
 **04/11/2026**
 * Responsive Höhenverwaltung verbessern und Zoom-Funktion hinzufügen.
     - maxHeight-Berechnung für responsives Design aktualisiert und Zoom-Funktionalität per Doppeltippen hinzugefügt.
+
+* Animationsbehandlung für Zoom per Doppeltippen hinzufügen.
