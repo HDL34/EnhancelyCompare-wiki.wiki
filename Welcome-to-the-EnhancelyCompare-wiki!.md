@@ -786,3 +786,6 @@ Example:
 * Improve responsive height handling and add zoom feature.
     - Updated maxHeight calculation for responsive design and added double-tap zoom functionality.
 * Add animation handling for double-tap zoom.
+
+**08/11/2026**
+* Implement continuous zoom functionality with buttons + and - of the viewport.
