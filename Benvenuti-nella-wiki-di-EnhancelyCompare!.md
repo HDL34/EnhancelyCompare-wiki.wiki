@@ -777,3 +777,6 @@ Esempio:
 * Migliorare la gestione dell'altezza responsive e aggiungere la funzionalità di zoom.
     - Aggiornato il calcolo di maxHeight per il design responsive e aggiunta la funzionalità di zoom con doppio tocco.
 * Aggiungere la gestione dell'animazione per lo zoom con doppio tocco.
+
+**08/11/2026**
+* Implementare la funzionalità di zoom continuo con i pulsanti + e - del viewport.
