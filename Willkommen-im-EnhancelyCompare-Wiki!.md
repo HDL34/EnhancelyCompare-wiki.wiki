@@ -782,3 +782,6 @@ Beispiel:
     - maxHeight-Berechnung für responsives Design aktualisiert und Zoom-Funktionalität per Doppeltippen hinzugefügt.
 
 * Animationsbehandlung für Zoom per Doppeltippen hinzufügen.
+
+**08/11/2026**
+* Kontinuierliche Zoom-Funktion mit den Tasten + und - des Ansichtsfensters (Viewport) implementieren.
