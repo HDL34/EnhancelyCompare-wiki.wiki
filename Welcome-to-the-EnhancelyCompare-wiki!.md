@@ -789,3 +789,8 @@ Example:
 
 **08/11/2026**
 * Implement continuous zoom functionality with buttons + and - of the viewport.
+
+**12/11/2026**
+* Refactor zoom functionality for better responsiveness and increase the zoom level from 20 to 40.
+    - The zoom has been increased by 20 to zoom further into the image.
+    - The zoom range is now exponential rather than linear, providing better responsiveness from 1 to 40. As a result, you no longer feel that gradual slowdown toward the end of the zoom, and the same applies when zooming out.
