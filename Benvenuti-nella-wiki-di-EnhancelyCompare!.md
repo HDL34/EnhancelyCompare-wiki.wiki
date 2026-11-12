@@ -780,3 +780,8 @@ Esempio:
 
 **08/11/2026**
 * Implementare la funzionalità di zoom continuo con i pulsanti + e - del viewport.
+
+**12/11/2026**
+* Ristrutturare (refactor) la funzionalità di zoom per una migliore reattività e aumentare il livello di zoom da 20 a 40.
+    - Lo zoom è stato aumentato di 20 per ingrandire ulteriormente l'immagine.
+    - L'intervallo di zoom è ora esponenziale anziché lineare, offrendo una migliore reattività da 1 a 40. Di conseguenza, non si avverte più quel rallentamento graduale verso la fine dello zoom, e lo stesso vale durante lo zoom indietro.
