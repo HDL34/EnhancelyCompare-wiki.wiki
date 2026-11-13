@@ -779,3 +779,6 @@ Ejemplo:
 * Refactorizar la funcionalidad de zoom para una mejor capacidad de respuesta y aumentar el nivel de zoom de 20 a 40.
     - El zoom se ha aumentado en 20 para acercar aún más la imagen.
     - El rango de zoom ahora es exponencial en lugar de lineal, lo que proporciona una mejor respuesta de 1 a 40. Como resultado, ya no se siente esa desaceleración gradual hacia el final del zoom, y lo mismo ocurre al alejar.
+
+**13/11/2026**
+* Añadir botón de acción de copia y funcionalidad de duplicación de entradas.
