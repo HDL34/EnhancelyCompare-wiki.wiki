@@ -785,3 +785,6 @@ Esempio:
 * Ristrutturare (refactor) la funzionalità di zoom per una migliore reattività e aumentare il livello di zoom da 20 a 40.
     - Lo zoom è stato aumentato di 20 per ingrandire ulteriormente l'immagine.
     - L'intervallo di zoom è ora esponenziale anziché lineare, offrendo una migliore reattività da 1 a 40. Di conseguenza, non si avverte più quel rallentamento graduale verso la fine dello zoom, e lo stesso vale durante lo zoom indietro.
+
+**13/11/2026**
+* Aggiungere il pulsante di azione per la copia e la funzionalità di duplicazione delle voci.
