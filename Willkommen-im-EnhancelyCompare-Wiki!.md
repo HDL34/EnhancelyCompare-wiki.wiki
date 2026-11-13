@@ -786,7 +786,10 @@ Beispiel:
 **08/11/2026**
 * Kontinuierliche Zoom-Funktion mit den Tasten + und - des Ansichtsfensters (Viewport) implementieren.
 
-**12.11.2026**
+**12/11/2026**
 * Zoom-Funktionalität für bessere Reaktionsfähigkeit refaktorisieren und die Zoomstufe von 20 auf 40 erhöhen.
     - Der Zoom wurde um 20 erhöht, um tiefer in das Bild hineinzuzoomen.
     - Der Zoombereich ist jetzt exponentiell statt linear, was eine bessere Reaktionsfähigkeit von 1 bis 40 bietet. Dadurch spürt man diese allmähliche Verlangsamung zum Ende des Zooms hin nicht mehr, und dasselbe gilt beim Herauszoomen.
+
+**13/11/2026**
+* Aktionsschaltfläche zum Kopieren und Funktion zum Duplizieren von Einträgen hinzufügen.
