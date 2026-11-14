@@ -788,3 +788,8 @@ Ejemplo:
 **14/11/2026**
 * Añadir traducciones de botones para múltiples idiomas.
     - Se añadieron descripciones emergentes (tooltips) en 5 idiomas a los 3 botones de cada tarjeta de comparación en la barra lateral.
+
+<img src="https://github.com/user-attachments/assets/5d7ce431-df11-4a1a-afc1-d4ae31349e67"
+     alt="image"
+     width="40%"
+     height="auto">
