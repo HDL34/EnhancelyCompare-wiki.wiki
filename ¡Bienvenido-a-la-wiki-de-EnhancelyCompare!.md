@@ -782,3 +782,7 @@ Ejemplo:
 
 **13/11/2026**
 * Añadir botón de acción de copia y funcionalidad de duplicación de entradas.
+
+**14/11/2026**
+* Añadir traducciones de botones para múltiples idiomas.
+    - Se añadieron descripciones emergentes (tooltips) en 5 idiomas a los 3 botones de cada tarjeta de comparación en la barra lateral.
