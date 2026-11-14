@@ -804,3 +804,9 @@ Beispiel:
      alt="image"
      width="40%"
      height="auto">
+
+* Stile und Animationen für angeheftete Badges refaktorisieren.
+    - Das Styling für angeheftete Badges aktualisiert und Transformationen für Verlaufseinträge mit angehefteten Badges hinzugefügt.
+<img width="310" height="205" alt="image" src="https://github.com/user-attachments/assets/18e0cd78-3942-48f4-8e82-56b793e27bfe" />
+<img width="312" height="210" alt="image" src="https://github.com/user-attachments/assets/14dacec8-79b4-446f-baec-9da9c6966949" />
+
