@@ -798,6 +798,8 @@ Example:
 **13/11/2026**
 * Add copy action button and duplicate entry functionality.
 
+<img width="356" height="364" alt="image" src="https://github.com/user-attachments/assets/553d7c0d-ed1c-43b8-abc5-3ffbc3ff3352" />
+
 **14/11/2026**
 * Add button translations for multiple languages.
     - Add tooltips in 5 languages to the 3 buttons on each comparison card in the sidebar.
