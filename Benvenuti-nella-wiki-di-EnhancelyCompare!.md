@@ -788,6 +788,8 @@ Esempio:
     - Lo zoom è stato aumentato di 20 per ingrandire ulteriormente l'immagine.
     - L'intervallo di zoom è ora esponenziale anziché lineare, offrendo una migliore reattività da 1 a 40. Di conseguenza, non si avverte più quel rallentamento graduale verso la fine dello zoom, e lo stesso vale durante lo zoom indietro.
 
+[zoom continu.webm](https://github.com/user-attachments/assets/faf4c9f6-d154-4625-9176-8cdec4d9cc22)
+
 **13/11/2026**
 * Aggiungere il pulsante di azione per la copia e la funzionalità di duplicazione delle voci.
 
