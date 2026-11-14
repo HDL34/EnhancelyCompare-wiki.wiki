@@ -799,3 +799,9 @@ Esempio:
      alt="image"
      width="40%"
      height="auto">
+
+* Ristrutturare (refactor) gli stili e le animazioni dei badge fissati.
+    - Aggiornato lo stile dei badge fissati e aggiunte trasformazioni per gli elementi della cronologia con badge fissati.
+<img width="309" height="206" alt="image" src="https://github.com/user-attachments/assets/e12dc97b-7dff-4448-a439-142406a02817" />
+<img width="313" height="210" alt="image" src="https://github.com/user-attachments/assets/203ce75b-3f86-4377-af56-4ca2068a64b2" />
+
