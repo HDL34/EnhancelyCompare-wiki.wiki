@@ -809,3 +809,8 @@ Example:
      width="40%"
      height="auto">
 
+* Refactor pinned badge styles and animations.
+    - Updated the pinned badge styling and added transformations for history items with pinned badges.
+<img width="320" height="215" alt="image" src="https://github.com/user-attachments/assets/5a0df128-84e8-417f-a0da-182c12a86220" />
+<img width="314" height="212" alt="image" src="https://github.com/user-attachments/assets/953aeb52-edfa-4431-af96-9aa1ef2085b6" />
+
