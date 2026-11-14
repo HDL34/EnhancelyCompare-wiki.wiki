@@ -799,3 +799,8 @@ Beispiel:
 **14/11/2026**
 * Schaltflächenübersetzungen für mehrere Sprachen hinzufügen.
     - Tooltips in 5 Sprachen für die 3 Schaltflächen auf jeder Vergleichskarte in der Seitenleiste hinzufügen.
+
+<img src="https://github.com/user-attachments/assets/fafdebd4-11f8-4800-8138-c138ea7b465a"
+     alt="image"
+     width="40%"
+     height="auto">
