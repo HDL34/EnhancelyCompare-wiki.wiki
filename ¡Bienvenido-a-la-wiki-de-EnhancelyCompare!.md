@@ -772,6 +772,8 @@ Ejemplo:
     - Se actualizó el cálculo de maxHeight para diseño responsivo y se añadió la funcionalidad de zoom con doble toque.
 * Añadir el manejo de animación para el zoom con doble toque.
 
+[double tap.webm](https://github.com/user-attachments/assets/e19c8da2-99fd-4dc4-8f19-9f61fa0bb8aa)
+
 **08/11/2026**
 * Implementar la funcionalidad de zoom continuo con los botones + y - del área de visualización (viewport).
 
