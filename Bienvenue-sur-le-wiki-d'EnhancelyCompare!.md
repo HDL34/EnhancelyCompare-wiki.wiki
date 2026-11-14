@@ -810,5 +810,5 @@ Exemple:
 
 <img src="https://github.com/user-attachments/assets/5c7f8d0a-5668-422e-b387-3f307f610a47"
      alt="image"
-     width="50%"
+     width="40%"
      height="auto">
