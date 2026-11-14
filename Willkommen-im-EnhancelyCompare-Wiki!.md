@@ -793,3 +793,7 @@ Beispiel:
 
 **13/11/2026**
 * Aktionsschaltfläche zum Kopieren und Funktion zum Duplizieren von Einträgen hinzufügen.
+
+**14/11/2026**
+* Schaltflächenübersetzungen für mehrere Sprachen hinzufügen.
+    - Tooltips in 5 Sprachen für die 3 Schaltflächen auf jeder Vergleichskarte in der Seitenleiste hinzufügen.
