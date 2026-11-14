@@ -812,3 +812,6 @@ Exemple:
      alt="image"
      width="40%"
      height="auto">
+
+* Refactoriser les styles et animations des badges épinglés.
+    - Mise à jour du style des badges épinglés et ajout de transformations pour les éléments d'historique dotés de badges épinglés.
