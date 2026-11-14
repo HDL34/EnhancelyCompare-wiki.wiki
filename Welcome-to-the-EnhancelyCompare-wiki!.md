@@ -797,3 +797,7 @@ Example:
 
 **13/11/2026**
 * Add copy action button and duplicate entry functionality.
+
+**14/11/2026**
+* Add button translations for multiple languages.
+    - Add tooltips in 5 languages to the 3 buttons on each comparison card in the sidebar.
