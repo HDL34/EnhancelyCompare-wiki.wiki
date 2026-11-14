@@ -780,8 +780,9 @@ Beispiel:
 **04/11/2026**
 * Responsive Höhenverwaltung verbessern und Zoom-Funktion hinzufügen.
     - maxHeight-Berechnung für responsives Design aktualisiert und Zoom-Funktionalität per Doppeltippen hinzugefügt.
-
 * Animationsbehandlung für Zoom per Doppeltippen hinzufügen.
+
+[double tap.webm](https://github.com/user-attachments/assets/f6b70b13-38d0-4a7d-9aba-3bd37f97c4a0)
 
 **08/11/2026**
 * Kontinuierliche Zoom-Funktion mit den Tasten + und - des Ansichtsfensters (Viewport) implementieren.
