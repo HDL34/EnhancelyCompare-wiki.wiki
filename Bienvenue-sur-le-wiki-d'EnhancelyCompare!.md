@@ -802,6 +802,8 @@ Exemple:
 **13/11/2026**
 * Ajouter un bouton d'action de copie et une fonctionnalité de duplication d'entrée.
 
+<img width="357" height="506" alt="image" src="https://github.com/user-attachments/assets/aadec1df-6420-4e94-a0b0-18648a4d82b5" />
+
 **14/11/2026**
 * Ajouter des traductions de boutons pour plusieurs langues.
     - Ajout d'infobulles (tooltips) en 5 langues pour les 3 boutons de chaque carte de comparaison dans la barre latérale.
