@@ -815,3 +815,4 @@ Exemple:
 
 * Refactoriser les styles et animations des badges épinglés.
     - Mise à jour du style des badges épinglés et ajout de transformations pour les éléments d'historique dotés de badges épinglés.
+<img width="315" height="213" alt="image" src="https://github.com/user-attachments/assets/b936adb8-3a2a-4a7e-a13e-e273090d09d8" />
