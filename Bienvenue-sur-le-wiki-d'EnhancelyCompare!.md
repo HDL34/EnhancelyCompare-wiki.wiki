@@ -800,6 +800,7 @@ Exemple:
 * Refactoriser la fonctionnalité de zoom pour une meilleure réactivité et augmenter le niveau de zoom de 20 à 40.
     - Le zoom a été augmenté de 20 pour zoomer davantage dans l'image.
     - La plage de zoom est désormais exponentielle plutôt que linéaire, offrant une meilleure réactivité de 1 à 40. Par conséquent, on ne ressent plus ce ralentissement progressif vers la fin du zoom, et il en va de même lors du dézoom.
+[Desktop 2026-11-14 14-53-20.webm](https://github.com/user-attachments/assets/b526c879-274b-4c77-84d1-34e3f2907528)
 
 **13/11/2026**
 * Ajouter un bouton d'action de copie et une fonctionnalité de duplication d'entrée.
