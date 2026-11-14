@@ -788,3 +788,7 @@ Esempio:
 
 **13/11/2026**
 * Aggiungere il pulsante di azione per la copia e la funzionalità di duplicazione delle voci.
+
+**14/11/2026**
+* Aggiungere traduzioni dei pulsanti per più lingue.
+    - Aggiunti suggerimenti (tooltip) in 5 lingue per i 3 pulsanti su ciascuna scheda di confronto nella barra laterale.
