@@ -797,6 +797,8 @@ Example:
     - The zoom has been increased by 20 to zoom further into the image.
     - The zoom range is now exponential rather than linear, providing better responsiveness from 1 to 40. As a result, you no longer feel that gradual slowdown toward the end of the zoom, and the same applies when zooming out.
 
+[zoom continu.webm](https://github.com/user-attachments/assets/d6e4bf90-89fe-4c58-be4e-7586d213cffd)
+
 **13/11/2026**
 * Add copy action button and duplicate entry functionality.
 
