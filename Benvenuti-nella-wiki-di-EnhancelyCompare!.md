@@ -794,3 +794,8 @@ Esempio:
 **14/11/2026**
 * Aggiungere traduzioni dei pulsanti per più lingue.
     - Aggiunti suggerimenti (tooltip) in 5 lingue per i 3 pulsanti su ciascuna scheda di confronto nella barra laterale.
+
+<img src="https://github.com/user-attachments/assets/c893f553-00dd-4bf6-a7a6-fe2ad021bbec"
+     alt="image"
+     width="40%"
+     height="auto">
