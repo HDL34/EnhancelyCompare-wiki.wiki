@@ -806,6 +806,6 @@ Example:
 
 <img src="https://github.com/user-attachments/assets/973c11d1-1f12-48c9-9cf6-7dce9acc098f"
      alt="image"
-     width="45%"
+     width="40%"
      height="auto">
 
