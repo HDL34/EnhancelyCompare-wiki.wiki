@@ -807,3 +807,8 @@ Exemple:
 **14/11/2026**
 * Ajouter des traductions de boutons pour plusieurs langues.
     - Ajout d'infobulles (tooltips) en 5 langues pour les 3 boutons de chaque carte de comparaison dans la barre latérale.
+
+<img src="https://github.com/user-attachments/assets/5c7f8d0a-5668-422e-b387-3f307f610a47"
+     alt="image"
+     width="100%"
+     height="auto">
