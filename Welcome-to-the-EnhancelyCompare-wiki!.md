@@ -803,3 +803,9 @@ Example:
 **14/11/2026**
 * Add button translations for multiple languages.
     - Add tooltips in 5 languages to the 3 buttons on each comparison card in the sidebar.
+
+<img src="https://github.com/user-attachments/assets/973c11d1-1f12-48c9-9cf6-7dce9acc098f"
+     alt="image"
+     width="45%"
+     height="auto">
+
