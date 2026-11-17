@@ -815,3 +815,6 @@ Beispiel:
 
 <br>
 <br>
+
+**17/11/2026**
+* Die Stile adj-wrapper und adj-panel refaktorisieren.
