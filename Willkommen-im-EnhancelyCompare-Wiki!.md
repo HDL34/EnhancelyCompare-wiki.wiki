@@ -813,3 +813,5 @@ Beispiel:
 <img width="310" height="205" alt="image" src="https://github.com/user-attachments/assets/18e0cd78-3942-48f4-8e82-56b793e27bfe" />
 <img width="312" height="210" alt="image" src="https://github.com/user-attachments/assets/14dacec8-79b4-446f-baec-9da9c6966949" />
 
+<br>
+<br>
