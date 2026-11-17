@@ -805,3 +805,6 @@ Ejemplo:
 
 <br>
 <br>
+
+**17/11/2026**
+* Refactorizar los estilos adj-wrapper y adj-panel.
