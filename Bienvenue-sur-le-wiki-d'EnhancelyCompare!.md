@@ -821,3 +821,6 @@ Exemple:
     - Mise à jour du style des badges épinglés et ajout de transformations pour les éléments d'historique dotés de badges épinglés.
 <img width="320" height="223" alt="image" src="https://github.com/user-attachments/assets/292b7fac-08dc-4a91-896a-d56c0ede3159" />
 <img width="315" height="213" alt="image" src="https://github.com/user-attachments/assets/b936adb8-3a2a-4a7e-a13e-e273090d09d8" />
+
+**17/11/2026**
+* Refactoriser les styles adj-wrapper et adj-panel.
