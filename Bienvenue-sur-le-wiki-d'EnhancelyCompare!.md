@@ -829,3 +829,10 @@ Exemple:
 * Refactoriser les styles de `adj-wrapper` et `adj-panel`.
     - Ajout de la possibilité d'étirer le panneau horizontalement.
 <img width="504" height="256" alt="fr" src="https://github.com/user-attachments/assets/02958525-894d-4661-ab75-b9cd63705c82" />
+
+<br>
+<br>
+
+**18/11/2026**
+* Refactoriser les styles de `adj-wrapper` et de la poignée de redimensionnement (resize handle).
+    - Déplacement du panneau de réglage du côté opposé en le positionnant sur le bord droit de la zone d'affichage (viewport) plutôt qu'à gauche. Ce qui facilite le contrôle des ajustements de l'image tout en la visualisant sur la gauche.
