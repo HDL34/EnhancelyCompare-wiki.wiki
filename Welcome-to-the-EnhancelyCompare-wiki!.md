@@ -824,3 +824,4 @@ Example:
 **17/11/2026**
 * Refactor adj-wrapper and adj-panel styles.
     - Added the ability to stretch the panel horizontally.
+<img width="504" height="256" alt="en" src="https://github.com/user-attachments/assets/3e5131c1-5845-47e4-bb1c-b60bdd751271" />
