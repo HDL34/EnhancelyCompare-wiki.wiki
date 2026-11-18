@@ -820,3 +820,10 @@ Beispiel:
 * Stile von `adj-wrapper` und `adj-panel` refaktorisieren.
     - Die Möglichkeit hinzugefügt, das Panel horizontal zu strecken.
 <img width="504" height="256" alt="de" src="https://github.com/user-attachments/assets/9a88911b-e6a7-40a4-8354-aa6f4a29ca98" />
+
+<br>
+<br>
+
+**18/11/2026**
+* Stile von `adj-wrapper` und Größenänderungs-Griff (resize handle) refaktorisieren.
+    - Das Einstellungs-Panel auf die gegenüberliegende Seite verschoben – es wird nun am rechten Rand des Viewports statt links platziert –, wodurch sich Bildanpassungen leichter steuern lassen, während man das Bild auf der linken Seite betrachtet.
