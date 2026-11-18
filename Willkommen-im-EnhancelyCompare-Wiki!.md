@@ -817,4 +817,5 @@ Beispiel:
 <br>
 
 **17/11/2026**
-* Die Stile adj-wrapper und adj-panel refaktorisieren.
+* Stile von `adj-wrapper` und `adj-panel` refaktorisieren.
+    - Die Möglichkeit hinzugefügt, das Panel horizontal zu strecken.
