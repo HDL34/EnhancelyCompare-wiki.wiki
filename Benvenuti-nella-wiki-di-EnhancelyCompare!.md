@@ -813,4 +813,5 @@ Esempio:
 <br>
 
 **17/11/2026**
-* Ristrutturare (refactor) gli stili adj-wrapper e adj-panel.
+* Ristrutturare (refactor) gli stili di `adj-wrapper` e `adj-panel`.
+    - Aggiunta la possibilità di estendere il pannello orizzontalmente.
