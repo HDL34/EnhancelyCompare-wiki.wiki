@@ -836,3 +836,4 @@ Exemple:
 **18/11/2026**
 * Refactoriser les styles de `adj-wrapper` et de la poignée de redimensionnement (resize handle).
     - Déplacement du panneau de réglage du côté opposé en le positionnant sur le bord droit de la zone d'affichage (viewport) plutôt qu'à gauche. Ce qui facilite le contrôle des ajustements de l'image tout en la visualisant sur la gauche.
+<img width="279" height="282" alt="image" src="https://github.com/user-attachments/assets/e06f9055-5401-464c-89e6-cf749766d17e" />
