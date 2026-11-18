@@ -810,3 +810,10 @@ Ejemplo:
 * Refactorizar los estilos de `adj-wrapper` y `adj-panel`.
     - Se añadió la capacidad de estirar el panel horizontalmente.
 <img width="504" height="256" alt="es" src="https://github.com/user-attachments/assets/2ddc9f55-cebd-436b-8baa-21293665b205" />
+
+<br>
+<br>
+
+**18/11/2026**
+* Refactorizar los estilos de `adj-wrapper` y del tirador de redimensionamiento (resize handle).
+    - Mover el panel de ajustes al lado opuesto —posicionándolo en el borde derecho del área de visualización (viewport) en lugar de la izquierda— facilita el control de los ajustes de la imagen mientras se visualiza a la izquierda.
