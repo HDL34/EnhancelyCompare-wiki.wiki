@@ -807,4 +807,5 @@ Ejemplo:
 <br>
 
 **17/11/2026**
-* Refactorizar los estilos adj-wrapper y adj-panel.
+* Refactorizar los estilos de `adj-wrapper` y `adj-panel`.
+    - Se añadió la capacidad de estirar el panel horizontalmente.
