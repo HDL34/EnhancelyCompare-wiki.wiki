@@ -815,3 +815,4 @@ Esempio:
 **17/11/2026**
 * Ristrutturare (refactor) gli stili di `adj-wrapper` e `adj-panel`.
     - Aggiunta la possibilità di estendere il pannello orizzontalmente.
+<img width="504" height="256" alt="it" src="https://github.com/user-attachments/assets/75115d0e-cb13-4029-8aee-ec76c7005562" />
