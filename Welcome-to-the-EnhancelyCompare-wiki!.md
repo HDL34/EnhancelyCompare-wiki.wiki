@@ -823,3 +823,4 @@ Example:
 
 **17/11/2026**
 * Refactor adj-wrapper and adj-panel styles.
+    - Added the ability to stretch the panel horizontally.
