@@ -832,3 +832,4 @@ Example:
 **18/11/2026**
 * Refactor adj-wrapper and resize handle styles.
     - Moving the adjustment panel to the opposite side—positioning it on the right edge of the viewport rather than the left—makes it easier to control image adjustments while viewing the image on the left.
+<img width="267" height="256" alt="image" src="https://github.com/user-attachments/assets/833cf5bc-2608-44e0-9f8f-dc025e1cd8ea" />
