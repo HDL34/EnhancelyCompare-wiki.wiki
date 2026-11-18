@@ -828,3 +828,4 @@ Exemple:
 **17/11/2026**
 * Refactoriser les styles de `adj-wrapper` et `adj-panel`.
     - Ajout de la possibilité d'étirer le panneau horizontalement.
+<img width="504" height="256" alt="fr" src="https://github.com/user-attachments/assets/02958525-894d-4661-ab75-b9cd63705c82" />
