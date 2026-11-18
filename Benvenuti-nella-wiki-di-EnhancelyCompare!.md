@@ -816,3 +816,10 @@ Esempio:
 * Ristrutturare (refactor) gli stili di `adj-wrapper` e `adj-panel`.
     - Aggiunta la possibilità di estendere il pannello orizzontalmente.
 <img width="504" height="256" alt="it" src="https://github.com/user-attachments/assets/75115d0e-cb13-4029-8aee-ec76c7005562" />
+
+<br>
+<br>
+
+**18/11/2026**
+* Ristrutturare (refactor) gli stili di `adj-wrapper` e della maniglia di ridimensionamento (resize handle).
+    - Lo spostamento del pannello di regolazione sul lato opposto, posizionandolo sul bordo destro del viewport anziché a sinistra, rende più semplice il controllo delle regolazioni dell'immagine mentre la si osserva sulla sinistra.
