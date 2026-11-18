@@ -823,3 +823,4 @@ Esempio:
 **18/11/2026**
 * Ristrutturare (refactor) gli stili di `adj-wrapper` e della maniglia di ridimensionamento (resize handle).
     - Lo spostamento del pannello di regolazione sul lato opposto, posizionandolo sul bordo destro del viewport anziché a sinistra, rende più semplice il controllo delle regolazioni dell'immagine mentre la si osserva sulla sinistra.
+<img width="254" height="252" alt="image" src="https://github.com/user-attachments/assets/8f049adb-13e2-4d3d-8497-9b55c7d4a394" />
