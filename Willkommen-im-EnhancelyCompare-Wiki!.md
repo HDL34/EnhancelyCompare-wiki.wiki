@@ -827,3 +827,4 @@ Beispiel:
 **18/11/2026**
 * Stile von `adj-wrapper` und Größenänderungs-Griff (resize handle) refaktorisieren.
     - Das Einstellungs-Panel auf die gegenüberliegende Seite verschoben – es wird nun am rechten Rand des Viewports statt links platziert –, wodurch sich Bildanpassungen leichter steuern lassen, während man das Bild auf der linken Seite betrachtet.
+<img width="256" height="261" alt="image" src="https://github.com/user-attachments/assets/6cd61ce6-6d38-4423-8f76-5b9dd865f343" />
