@@ -818,3 +818,10 @@ Ejemplo:
 * Refactorizar los estilos de `adj-wrapper` y del tirador de redimensionamiento (resize handle).
     - Mover el panel de ajustes al lado opuesto —posicionándolo en el borde derecho del área de visualización (viewport) en lugar de la izquierda— facilita el control de los ajustes de la imagen mientras se visualiza a la izquierda.
 <img width="262" height="260" alt="image" src="https://github.com/user-attachments/assets/f6fdb5eb-2298-49f8-a90b-1627c9f0b22b" />
+
+<br>
+<br>
+
+**19/11/2026**
+* Implementar entrada acelerada para ajustes numéricos.
+    - Se añadió la funcionalidad de entrada acelerada con los botones del ratón.
