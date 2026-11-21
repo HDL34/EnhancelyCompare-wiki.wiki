@@ -835,3 +835,10 @@ Beispiel:
 **19/11/2026**
 * Beschleunigte Eingabe für numerische Anpassungen implementieren.
     - Funktion für beschleunigte Eingabe mit den Maustasten hinzugefügt.
+
+**21.11.2026**
+* Direkte Anpassungssperre als Schaltfläche für die Bildmanipulation implementieren.
+    - Eine Funktion zum Sperren/Entsperren direkter Anpassungen über eine Schaltfläche für die manuelle Bildmanipulation hinzugefügt. Standardmäßig ist sie gesperrt.
+    - Wenn die Schaltfläche entsperrt ist, kann die manuelle Manipulation links vom Vergleichs-Schieberegler ausgeführt werden. Rechts vom Regler funktionieren Zoomen und Navigieren innerhalb des Vergleichs wie gewohnt weiter.
+* Eine Sicherheitsvorkehrung gegen versehentliches Vergessen der Sperr-/Entsperrschaltfläche hinzugefügt.
+    - Wenn die Schaltfläche entsperrt ist und man nach Abschluss des Vorgangs beim Schließen des angrenzenden Panels vergisst, sie wieder zu sperren, wird sie als Sicherheitsmaßnahme automatisch wieder gesperrt.
