@@ -852,4 +852,5 @@ Exemple:
 * Ajout d'une sécurité contre un oubli accidentel sur le bouton de verrouillage/déverrouillage.
     - Si le bouton est déverrouillé et que l'on oublie de le reverrouiller en fermant le panneau adj une fois l'opération terminée, il se reverrouille automatiquement par mesure de sécurité.
 
-[Test du nouveau bouton de verrouillage.webm](https://github.com/user-attachments/assets/c1493979-48ea-4a83-a4be-de9e3e9c9c09)
+[Test du nouveau bouton de verrouillage.webm](https://github.com/user-attachments/assets/1c77f8f9-e54f-48dc-ba90-ade0e633f2db)
+
