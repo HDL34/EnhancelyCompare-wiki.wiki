@@ -847,3 +847,5 @@ Example:
     - Once the button is unlocked, manual manipulation can be performed to the left of the comparison slider bar. To the right of the bar, zooming and navigating within the comparison continue to function as usual.
 * Added a safeguard against accidental oversight on the lock/unlock button.
     - If the button is unlocked and one forgets to lock it again when closing the adj panel after the operation is complete, it will automatically re-lock as a safety measure.
+
+[Testing the new lock button.webm](https://github.com/user-attachments/assets/0bdb6210-b6a7-4b6e-b528-712990c86002)
