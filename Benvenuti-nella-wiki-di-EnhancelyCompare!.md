@@ -840,3 +840,6 @@ Esempio:
     - Se il pulsante è sbloccato e ci si dimentica di bloccarlo nuovamente alla chiusura del pannello adiacente una volta completata l'operazione, si ribloccherà automaticamente come misura di sicurezza.
 
 [Test del nuovo pulsante di blocco.webm](https://github.com/user-attachments/assets/c269e403-d343-4a94-876a-4b61c25b8310)
+
+* Implementare la logica di posizionamento del pulsante a schermo intero.
+    - Aggiunto il comportamento del pulsante a schermo intero per regolarne la posizione in base allo stato del pannello adiacente.
