@@ -851,3 +851,4 @@ Exemple:
     - Une fois le bouton déverrouillé, la manipulation manuelle peut s'effectuer à gauche de la barre de comparaison. À droite de la barre, le zoom et la navigation au sein de la comparaison continuent de fonctionner normalement.
 * Ajout d'une sécurité contre un oubli accidentel sur le bouton de verrouillage/déverrouillage.
     - Si le bouton est déverrouillé et que l'on oublie de le reverrouiller en fermant le panneau adj une fois l'opération terminée, il se reverrouille automatiquement par mesure de sécurité.
+[Desktop 2026-11-21 17-25-04.webm](https://github.com/user-attachments/assets/793621ef-70b7-4ee7-9fd1-cbb35e358154)
