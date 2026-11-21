@@ -842,3 +842,5 @@ Beispiel:
     - Wenn die Schaltfläche entsperrt ist, kann die manuelle Manipulation links vom Vergleichs-Schieberegler ausgeführt werden. Rechts vom Regler funktionieren Zoomen und Navigieren innerhalb des Vergleichs wie gewohnt weiter.
 * Eine Sicherheitsvorkehrung gegen versehentliches Vergessen der Sperr-/Entsperrschaltfläche hinzugefügt.
     - Wenn die Schaltfläche entsperrt ist und man nach Abschluss des Vorgangs beim Schließen des angrenzenden Panels vergisst, sie wieder zu sperren, wird sie als Sicherheitsmaßnahme automatisch wieder gesperrt.
+
+[Test des neuen Verriegelungsknopfs.webm](https://github.com/user-attachments/assets/170b808b-4aa2-47f3-8fe4-8140aefdc783)
