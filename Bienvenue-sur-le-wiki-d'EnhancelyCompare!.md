@@ -844,3 +844,10 @@ Exemple:
 **19/11/2026**
 * Implémenter la saisie accélérée pour les ajustements numériques.
     - Ajout d'une fonctionnalité de saisie accélérée avec les boutons de la souris.
+
+**21/11/2026**
+* Implémenter un bouton de verrouillage des ajustements directs pour la manipulation d'image.
+    - Ajout d'une fonctionnalité permettant de verrouiller/déverrouiller les ajustements directs via un bouton, pour la manipulation manuelle de l'image. Par défaut, il est verrouillé.
+    - Une fois le bouton déverrouillé, la manipulation manuelle peut s'effectuer à gauche de la barre de comparaison. À droite de la barre, le zoom et la navigation au sein de la comparaison continuent de fonctionner normalement.
+* Ajout d'une sécurité contre un oubli accidentel sur le bouton de verrouillage/déverrouillage.
+    - Si le bouton est déverrouillé et que l'on oublie de le reverrouiller en fermant le panneau latéral une fois l'opération terminée, il se reverrouille automatiquement par mesure de sécurité.
