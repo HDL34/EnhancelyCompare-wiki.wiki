@@ -831,3 +831,10 @@ Esempio:
 **19/11/2026**
 * Implementare l'inserimento accelerato per le regolazioni numeriche.
     - Aggiunta la funzionalità di inserimento accelerato tramite i pulsanti del mouse.
+
+**21/11/2026**
+* Implementare il pulsante di blocco delle regolazioni dirette per la manipolazione dell'immagine.
+    - Aggiunta una funzionalità per bloccare/sbloccare le regolazioni dirette tramite un pulsante, per la manipolazione manuale dell'immagine. Per impostazione predefinita, è bloccato.
+    - Una volta sbloccato il pulsante, la manipolazione manuale può essere eseguita a sinistra della barra di confronto. A destra della barra, lo zoom e la navigazione all'interno del confronto continuano a funzionare come di consueto.
+* Aggiunta una protezione contro dimenticanze accidentali sul pulsante di blocco/sblocco.
+    - Se il pulsante è sbloccato e ci si dimentica di bloccarlo nuovamente alla chiusura del pannello adiacente una volta completata l'operazione, si ribloccherà automaticamente come misura di sicurezza.
