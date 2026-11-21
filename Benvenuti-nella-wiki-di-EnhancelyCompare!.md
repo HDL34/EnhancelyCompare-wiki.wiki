@@ -838,3 +838,5 @@ Esempio:
     - Una volta sbloccato il pulsante, la manipolazione manuale può essere eseguita a sinistra della barra di confronto. A destra della barra, lo zoom e la navigazione all'interno del confronto continuano a funzionare come di consueto.
 * Aggiunta una protezione contro dimenticanze accidentali sul pulsante di blocco/sblocco.
     - Se il pulsante è sbloccato e ci si dimentica di bloccarlo nuovamente alla chiusura del pannello adiacente una volta completata l'operazione, si ribloccherà automaticamente come misura di sicurezza.
+
+[Desktop 2026-11-21 18-24-37.webm](https://github.com/user-attachments/assets/6befe596-bcfa-49cd-b535-01a24f9a489e)
