@@ -839,4 +839,4 @@ Esempio:
 * Aggiunta una protezione contro dimenticanze accidentali sul pulsante di blocco/sblocco.
     - Se il pulsante è sbloccato e ci si dimentica di bloccarlo nuovamente alla chiusura del pannello adiacente una volta completata l'operazione, si ribloccherà automaticamente come misura di sicurezza.
 
-[Desktop 2026-11-21 18-24-37.webm](https://github.com/user-attachments/assets/6befe596-bcfa-49cd-b535-01a24f9a489e)
+[Test del nuovo pulsante di blocco.webm](https://github.com/user-attachments/assets/c269e403-d343-4a94-876a-4b61c25b8310)
