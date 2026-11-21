@@ -844,3 +844,6 @@ Beispiel:
     - Wenn die Schaltfläche entsperrt ist und man nach Abschluss des Vorgangs beim Schließen des angrenzenden Panels vergisst, sie wieder zu sperren, wird sie als Sicherheitsmaßnahme automatisch wieder gesperrt.
 
 [Test des neuen Verriegelungsknopfs.webm](https://github.com/user-attachments/assets/170b808b-4aa2-47f3-8fe4-8140aefdc783)
+
+* Positionierungslogik für die Vollbild-Schaltfläche implementieren.
+    - Verhalten für die Vollbild-Schaltfläche hinzugefügt, um ihre Position basierend auf dem Zustand des angrenzenden Panels anzupassen.
