@@ -850,3 +850,5 @@ Example:
 
 [Testing the new lock button.webm](https://github.com/user-attachments/assets/13100ed2-79d8-41e9-ae54-3253d710336c)
 
+* Implement fullscreen button positioning logic.
+    - Added fullscreen button behavior to adjust position based on adjacent panel state.
