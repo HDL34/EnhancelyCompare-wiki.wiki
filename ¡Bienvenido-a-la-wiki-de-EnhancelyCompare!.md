@@ -825,3 +825,10 @@ Ejemplo:
 **19/11/2026**
 * Implementar entrada acelerada para ajustes numéricos.
     - Se añadió la funcionalidad de entrada acelerada con los botones del ratón.
+
+**21/11/2026**
+* Implementar botón de bloqueo de ajustes directos para la manipulación de imágenes.
+    - Se añadió una función para bloquear/desbloquear los ajustes directos mediante un botón, para la manipulación manual de la imagen. Por defecto, está bloqueado.
+    - Una vez desbloqueado el botón, la manipulación manual puede realizarse a la izquierda de la barra deslizante de comparación. A la derecha de la barra, el zoom y la navegación dentro de la comparación siguen funcionando como de costumbre.
+* Se añadió una medida de seguridad contra olvidos accidentales en el botón de bloqueo/desbloqueo.
+    - Si el botón está desbloqueado y se olvida volver a bloquearlo al cerrar el panel adyacente tras completar la operación, se volverá a bloquear automáticamente como medida de seguridad.
