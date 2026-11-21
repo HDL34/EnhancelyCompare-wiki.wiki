@@ -834,3 +834,6 @@ Ejemplo:
     - Si el botón está desbloqueado y se olvida volver a bloquearlo al cerrar el panel adyacente tras completar la operación, se volverá a bloquear automáticamente como medida de seguridad.
 
 [Prueba del nuevo botón de bloqueo.webm](https://github.com/user-attachments/assets/431b4fac-840f-4514-8499-1cd606ab0891)
+
+* Implementar la lógica de posicionamiento del botón de pantalla completa.
+    - Se añadió el comportamiento del botón de pantalla completa para ajustar su posición según el estado del panel adyacente.
