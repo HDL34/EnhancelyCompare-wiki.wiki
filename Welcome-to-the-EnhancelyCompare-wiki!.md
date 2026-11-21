@@ -840,3 +840,10 @@ Example:
 **19/11/2026**
 * Implement accelerated input for number adjustments.
     - Added functionality for accelerated input with mouse buttons.
+
+**21/11/2026**
+* Implement direct adjustment lock button for image manipulation.
+    - Added a feature to lock/unlock direct adjustments via a button, for manual image manipulation. By default, it is locked.
+    - Once the button is unlocked, manual manipulation can be performed to the left of the comparison slider bar. To the right of the bar, zooming and navigating within the comparison continue to function as usual.
+* Added a safeguard against accidental oversight on the lock/unlock button.
+    - If the button is unlocked and one forgets to lock it again when closing the adj panel after the operation is complete, it will automatically re-lock as a safety measure.
