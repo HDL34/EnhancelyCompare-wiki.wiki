@@ -854,3 +854,5 @@ Exemple:
 
 [Test du nouveau bouton de verrouillage.webm](https://github.com/user-attachments/assets/1c77f8f9-e54f-48dc-ba90-ade0e633f2db)
 
+* Implémenter la logique de positionnement du bouton plein écran.
+    - Ajout d'un comportement pour le bouton plein écran afin d'ajuster sa position selon l'état du panneau adjacent.
