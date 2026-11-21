@@ -832,3 +832,5 @@ Ejemplo:
     - Una vez desbloqueado el botón, la manipulación manual puede realizarse a la izquierda de la barra deslizante de comparación. A la derecha de la barra, el zoom y la navegación dentro de la comparación siguen funcionando como de costumbre.
 * Se añadió una medida de seguridad contra olvidos accidentales en el botón de bloqueo/desbloqueo.
     - Si el botón está desbloqueado y se olvida volver a bloquearlo al cerrar el panel adyacente tras completar la operación, se volverá a bloquear automáticamente como medida de seguridad.
+
+[Prueba del nuevo botón de bloqueo.webm](https://github.com/user-attachments/assets/431b4fac-840f-4514-8499-1cd606ab0891)
