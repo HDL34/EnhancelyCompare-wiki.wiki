@@ -837,3 +837,17 @@ Ejemplo:
 
 * Implementar la lógica de posicionamiento del botón de pantalla completa.
     - Se añadió el comportamiento del botón de pantalla completa para ajustar su posición según el estado del panel adyacente.
+
+**Antes**
+
+<img src="https://github.com/user-attachments/assets/86f1f7b9-1044-4aec-86cc-feb52199b4cb"
+     alt="image"
+     width="50%"
+     height="auto">
+
+**Después**
+
+<img src="https://github.com/user-attachments/assets/b2d2bc9b-d45a-48b1-9837-4362d2255c1f"
+     alt="image"
+     width="50%"
+     height="auto">
