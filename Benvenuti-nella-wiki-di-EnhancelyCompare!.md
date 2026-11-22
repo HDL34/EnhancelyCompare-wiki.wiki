@@ -843,3 +843,17 @@ Esempio:
 
 * Implementare la logica di posizionamento del pulsante a schermo intero.
     - Aggiunto il comportamento del pulsante a schermo intero per regolarne la posizione in base allo stato del pannello adiacente.
+
+**Prima**
+
+<img src="https://github.com/user-attachments/assets/86f1f7b9-1044-4aec-86cc-feb52199b4cb"
+     alt="image"
+     width="50%"
+     height="auto">
+
+**Dopo**
+
+<img src="https://github.com/user-attachments/assets/b2d2bc9b-d45a-48b1-9837-4362d2255c1f"
+     alt="image"
+     width="50%"
+     height="auto">
