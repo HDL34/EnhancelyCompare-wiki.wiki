@@ -857,14 +857,14 @@ Exemple:
 * Implémenter la logique de positionnement du bouton plein écran.
     - Ajout d'un comportement pour le bouton plein écran afin d'ajuster sa position selon l'état du panneau adjacent.
 
-Avant
+                Avant
 
 <img src="https://github.com/user-attachments/assets/86f1f7b9-1044-4aec-86cc-feb52199b4cb"
      alt="image"
      width="50%"
      height="auto">
 
-Après
+                Après
 
 <img src="https://github.com/user-attachments/assets/b2d2bc9b-d45a-48b1-9837-4362d2255c1f"
      alt="image"
