@@ -867,6 +867,6 @@ Example:
      width="50%"
      height="auto">
 
-<br>
-<br>
-
+**26/11/2026**
+* Update share link.
+    - Replaced the TinyURL short link system for sharing with a custom short link using an ID-based system.
