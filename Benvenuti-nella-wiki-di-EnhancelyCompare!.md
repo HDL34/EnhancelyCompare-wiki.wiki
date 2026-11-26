@@ -858,6 +858,6 @@ Esempio:
      width="50%"
      height="auto">
 
-<br>
-<br>
-
+**26/11/2026**
+* Modifica del link di condivisione.
+    - Sostituito il sistema di link brevi TinyURL per la condivisione con un link breve personalizzato tramite un sistema basato su ID.
