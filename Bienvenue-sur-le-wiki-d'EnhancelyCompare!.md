@@ -874,4 +874,6 @@ Exemple:
 <br>
 <br>
 
-
+**26/11/2026**
+* Modification du lien de partage.
+    - Remplacement du système TinyURL du lien raccourci de partage par mon propre lien raccourci personnalisé via un système par ID.
