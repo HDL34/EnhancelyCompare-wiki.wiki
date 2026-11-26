@@ -872,7 +872,6 @@ Exemple:
      height="auto">
 
 <br>
-<br>
 
 **26/11/2026**
 * Modification du lien de partage.
