@@ -852,6 +852,6 @@ Ejemplo:
      width="50%"
      height="auto">
 
-<br>
-<br>
-
+**26/11/2026**
+* Modificación del enlace para compartir.
+    - Se reemplazó el sistema de enlaces cortos TinyURL para compartir por un enlace corto personalizado propio mediante un sistema basado en ID.
