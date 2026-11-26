@@ -862,5 +862,6 @@ Beispiel:
      width="50%"
      height="auto">
 
-<br>
-<br>
+**26.11.2026**
+* Freigabelink ändern.
+    - Das TinyURL-Kurzlink-System für die Freigabe durch einen eigenen benutzerdefinierten Kurzlink über ein ID-basiertes System ersetzt.
