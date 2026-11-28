@@ -861,3 +861,7 @@ Esempio:
 **26/11/2026**
 * Modifica del link di condivisione.
     - Sostituito il sistema di link brevi TinyURL per la condivisione con un link breve personalizzato tramite un sistema basato su ID.
+
+**28/11/2026**
+* Aggiungere la prevenzione del menu contestuale e lo zoom tramite trascinamento avanti e indietro del mouse.
+    - In modalità di regolazione libera con il mouse per una maggiore precisione, ora è possibile effettuare lo zoom avanti/indietro tenendo premuto il tasto destro del mouse e trascinando avanti e indietro.
