@@ -870,3 +870,7 @@ Example:
 **26/11/2026**
 * Update share link.
     - Replaced the TinyURL short link system for sharing with a custom short link using an ID-based system.
+
+**28/11/2026**
+* Add context menu prevention and zoom via forward/backward mouse drag.
+    - In free mouse adjustment mode for greater precision, zooming in/out can now be performed by holding down the right mouse button and dragging forward/backward.
