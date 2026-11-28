@@ -874,3 +874,6 @@ Exemple:
 **26/11/2026**
 * Modification du lien de partage.
     - Remplacement du système TinyURL du lien raccourci de partage par mon propre lien raccourci personnalisé via un système par ID.
+
+**28/11/2026**
+* Ajout d'une fonctionnalité de prévention du menu contextuel et de zoom par glisser d'avant en arrière de la souris.
