@@ -855,3 +855,7 @@ Ejemplo:
 **26/11/2026**
 * Modificación del enlace para compartir.
     - Se reemplazó el sistema de enlaces cortos TinyURL para compartir por un enlace corto personalizado propio mediante un sistema basado en ID.
+
+**28/11/2026**
+* Añadir prevención del menú contextual y zoom mediante arrastre hacia adelante y atrás con el ratón.
+    - En el modo de ajuste libre con el ratón para mayor precisión, ahora se puede acercar/alejar manteniendo pulsado el botón derecho del ratón y arrastrando hacia adelante y hacia atrás.
