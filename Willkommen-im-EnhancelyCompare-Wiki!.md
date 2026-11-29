@@ -2,7 +2,7 @@
 
 EnhancelyCompare ist ein leichtgewichtiges und intuitives Web-Tool zum Vergleichen zweier Bilder nebeneinander anhand von Direktlinks. Es ermöglicht dank seiner Zoom-Funktionen eine präzise visuelle Analyse, bietet ein helles und ein dunkles Theme und wechselt zwischen dem Einfügen von Links und dem direkten Hochladen von Dateien über die Benutzeroberfläche. Entwickelt wurde es mit Hilfe von Google Gemini und Claude (Sonnet 4.6, später Sonnet 5 für das Multi-Ratio-Anpassungspanel). Mittlerweile ist Claude AI zu meinem wichtigsten Programmier-Tool geworden, um den Bildvergleicher weiter zu verbessern.
 
-<img src="https://github.com/user-attachments/assets/912eeef0-9058-42ac-b810-19d9f19b5ae6" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/945a2582-0628-40b4-9cf5-68e732d0bb8b" alt="image" style="max-width: 100%; height: auto;">
 
 <br>
 
