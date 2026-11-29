@@ -6,15 +6,15 @@ EnhancelyCompare ist ein leichtgewichtiges und intuitives Web-Tool zum Vergleich
 
 <br>
 
-<img src="https://github.com/user-attachments/assets/cf7ae48c-94d5-43b8-80b1-b2ce75d5031c" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/917e2579-bd3a-4ee4-bbfb-876b018030b5" alt="image" style="max-width: 100%; height: auto;">
 
 <br>
 
-<img src="https://github.com/user-attachments/assets/81b58091-267a-418d-a25c-f14fef5b133b" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/3ae0f6f2-5e33-4d28-8a38-c368c58a9f63" alt="image" style="max-width: 100%; height: auto;">
 
 <br>
 
-<img src="https://github.com/user-attachments/assets/b85f043b-8223-4548-860c-cb8ae623d408" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/1d480391-19d7-4ff1-8763-9ad0850718b1" alt="image" style="max-width: 100%; height: auto;">
 
 # ✨ **Funktionen**
 
