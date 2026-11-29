@@ -2,19 +2,19 @@
 
 EnhancelyCompare is a lightweight and intuitive web tool for comparing two images side by side from direct links. It enables precise visual analysis thanks to its zoom functions, offers light and dark themes, and switches between pasting links and uploading files directly from the interface. It was built with the help of Google Gemini and Claude (Sonnet 4.6, then Sonnet 5 for the multi-ratio adjustment panel). Claude AI has now become my number one coding tool for continuing to improve the image comparator.
 
-<img src="https://github.com/user-attachments/assets/d11f7635-5b18-4f15-8ff9-b40a0b665944" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/28d19e27-8caa-4b19-acc7-bbbd2af1cd52" alt="image" style="max-width: 100%; height: auto;">
 
 <br>
 
-<img src="https://github.com/user-attachments/assets/80ced56f-b9d5-4372-8c98-808989039fc1" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/e5e91664-99b7-47ae-8b6e-d5dba8e7f469" alt="image" style="max-width: 100%; height: auto;">
 
 <br>
 
-<img src="https://github.com/user-attachments/assets/1c1976c4-2399-4f2b-9118-80d32a57db86" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/3149e2d4-5548-431b-a8ba-ef0036e2f773" alt="image" style="max-width: 100%; height: auto;">
 
 <br>
 
-<img src="https://github.com/user-attachments/assets/797b9f34-6c8e-41e1-a432-496b4a5785b1" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/261db926-86a6-4e27-a890-13d2b38216af" alt="image" style="max-width: 100%; height: auto;">
 
 # ✨ **Features**
 
