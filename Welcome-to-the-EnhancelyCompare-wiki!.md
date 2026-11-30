@@ -55,11 +55,11 @@ Also works on smartphones and tablets with support for screen rotation (includin
 
 Search and edit your comparisons using the history in the sidebar.
 
-<img src="https://github.com/user-attachments/assets/f4a4cd1b-afee-4f2d-9d4b-2a2ecb2376ae" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/878803cf-55ec-4634-a959-5016b18a0882" alt="image" style="max-width: 100%; height: auto;">
 
 <br>
 
-<img src="https://github.com/user-attachments/assets/d43d2b4b-7dbd-472e-bf6b-e51629f69548" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/3936beb0-64fd-4591-b9f3-0562dd21f364" alt="image" style="max-width: 100%; height: auto;">
 
 <br>
 
