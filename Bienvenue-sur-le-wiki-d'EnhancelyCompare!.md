@@ -57,11 +57,11 @@ Compatible smartphone et tablette, rotation de l'écran comprise (y compris en p
 
 Recherchez et modifiez vos comparaisons grâce à l'historique accessible depuis la barre latérale.
 
-<img src="https://github.com/user-attachments/assets/4043b06d-4422-4bda-a724-3fd6cf699ee6" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/d9a11381-99ca-4a16-b29a-a369e4088e72" alt="image" style="max-width: 100%; height: auto;">
 
 <br>
 
-<img src="https://github.com/user-attachments/assets/9bfc13b4-edda-481a-a744-42a95d0958f2" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/2fd37d2a-03c4-4bb8-b328-9bc1c84d10ad" alt="image" style="max-width: 100%; height: auto;">
 
 <br>
 
