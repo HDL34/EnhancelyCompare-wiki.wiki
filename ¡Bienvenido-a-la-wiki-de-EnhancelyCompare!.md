@@ -32,7 +32,7 @@ Este modo te permite comparar imágenes con diferentes proporciones. Útil, por 
 <br>
 Para ello, creé un panel con 4 deslizadores para ajustar con precisión la imagen a la izquierda en comparación con la derecha.
 
-<img src="https://github.com/user-attachments/assets/4e617b0a-cfa1-462a-8ea2-a78c90cfcf1c" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/3793e68a-663a-4b42-8b72-9ce2f2e48189" alt="image" style="max-width: 100%; height: auto;">
 
 Puedes establecer los valores desde ventana
 
