@@ -36,11 +36,11 @@ Per farlo, ho creato un pannello con 4 cursori per regolare con precisione l'imm
 
 Puoi impostare i valori da finestre
 
-<img src="https://github.com/user-attachments/assets/8fce31cc-bdfb-4455-a0a7-54ec79b2f915" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/24a65bae-edba-4f30-98ee-9f686f541032" alt="image" style="max-width: 100%; height: auto;">
 
 O dal vivo schermo
 
-<img src="https://github.com/user-attachments/assets/5ff73fc9-9bff-43cb-8f81-b1de19023140" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/8db85952-5ec1-4447-af46-8c83b14cc51c" alt="image" style="max-width: 100%; height: auto;">
 
 A seconda dell'immagine, i valori si aggiorneranno tra schermo intero e finestra a finestra. Logico perché in schermo intero siamo in 16:9 e in finestra è in base al rapporto finale dell'immagine a destra.
 
