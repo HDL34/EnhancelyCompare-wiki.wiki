@@ -32,7 +32,7 @@ Dieser Modus ermöglicht es, Bilder mit unterschiedlichen Verhältnissen zu verg
 <br>
 Dazu habe ich ein Panel mit 4 Schiebern erstellt, um das Bild links im Vergleich zur rechten Seite präzise anzupassen.
 
-<img src="https://github.com/user-attachments/assets/070fb7be-2510-4cbd-89d8-329eab9b993c" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/91c020ea-1b0e-4a4b-ae6f-bc07d3907b53" alt="image" style="max-width: 100%; height: auto;">
 
 Man kann die Werte entweder aus dem Fenster festlegen
 
