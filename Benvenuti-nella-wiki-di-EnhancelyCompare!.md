@@ -24,7 +24,7 @@ Visualizza due immagini simultaneamente per rilevare le minime differenze.
 ### **Zoom interattivo e ripristino:**
 Esplora i dettagli con la funzione di zoom integrata. Un pulsante "Ripristina" appare automaticamente per tornare alla visualizzazione iniziale.
 
-<img src="https://github.com/user-attachments/assets/da5807eb-8e47-4e85-9e52-269be354684d" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/f8bbb5bd-28ec-40dc-ab44-75ca1c80872e" alt="image" style="max-width: 100%; height: auto;">
 
 ### **Formato-agnostico (Omni-formato o Poli-formato):**
 
