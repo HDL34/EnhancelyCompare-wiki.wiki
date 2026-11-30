@@ -32,7 +32,7 @@ Questa modalità permette di confrontare immagini con rapporti diversi. Utile, a
 <br>
 Per farlo, ho creato un pannello con 4 cursori per regolare con precisione l'immagine a sinistra rispetto a destra.
 
-<img src="https://github.com/user-attachments/assets/0155658c-d682-41b8-972f-250345601230" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/7abb17db-1379-4b64-9d6f-a9cc4f950b9d" alt="image" style="max-width: 100%; height: auto;">
 
 Puoi impostare i valori da finestre
 
