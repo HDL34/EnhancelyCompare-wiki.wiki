@@ -36,11 +36,11 @@ Para ello, creé un panel con 4 deslizadores para ajustar con precisión la imag
 
 Puedes establecer los valores desde ventana
 
-<img src="https://github.com/user-attachments/assets/9047c065-17aa-43da-9da7-bfca93f82d0a" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/a33b7d37-4837-4190-b7e5-5f0fc50b7147" alt="image" style="max-width: 100%; height: auto;">
 
 Ya sea desde la pantalla completa
 
-<img src="https://github.com/user-attachments/assets/8975a324-ef5a-4acb-9e81-aee51d45eb2d" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/0de9b1c6-aed7-47fd-a29d-e3d54cb6b2be" alt="image" style="max-width: 100%; height: auto;">
 
 Dependiendo de la imagen, los valores se actualizarán entre pantalla completa y ventana. Lógico porque en pantalla completa estamos en 16:9 y en ventana es según la proporción final de la imagen de la derecha.
 
