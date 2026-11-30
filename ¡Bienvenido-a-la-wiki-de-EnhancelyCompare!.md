@@ -24,7 +24,7 @@ Visualice dos imágenes simultáneamente para detectar las diferencias más suti
 ### **Zoom interactivo y restablecimiento:**
 Explore los detalles con la función de zoom integrada. Un botón de "Restablecer" aparece automáticamente para volver a la vista inicial.
 
-<img src="https://github.com/user-attachments/assets/c8268b0b-85e1-4d61-8a63-756fc3d1a0ea" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/1d70e35d-198f-4ecc-a5c6-ab735e2792b8" alt="image" style="max-width: 100%; height: auto;">
 
 ### **Agnóstico al formato (Omniformato o Poliformato):**
 
