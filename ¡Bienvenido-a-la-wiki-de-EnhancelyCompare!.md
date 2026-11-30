@@ -53,11 +53,11 @@ También funciona en smartphones y tabletas con soporte para la rotación de pan
 
 Busca y edita tus comparaciones usando el historial en la barra lateral.
 
-<img src="https://github.com/user-attachments/assets/f5932a79-a5c4-4567-9998-0bb220b28641" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/33ed03fd-9de1-4e8e-8da2-7802ed67d7ae" alt="image" style="max-width: 100%; height: auto;">
 
 <br>
 
-<img src="https://github.com/user-attachments/assets/4a58468b-11b8-42cd-b63d-629b4266e5d0" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/76192820-12b4-4649-94eb-15b251c5efdc" alt="image" style="max-width: 100%; height: auto;">
 
 <br>
 
