@@ -38,11 +38,11 @@ To do this, I created a panel with 4 sliders to precisely adjust the image on th
 
 You can set the values either from windowed
 
-<img src="https://github.com/user-attachments/assets/f565b4ad-67e7-4fe7-878d-cf1da606e3cc" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/b990bdd6-bdc4-454e-a531-a30239bbccd7" alt="image" style="max-width: 100%; height: auto;">
 
 Either from the full screen
 
-<img src="https://github.com/user-attachments/assets/09786c06-4537-419a-9a22-2403ddc1e5d9" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/571950f5-7a2f-46d0-a123-f6059a91ae44" alt="image" style="max-width: 100%; height: auto;">
 
 Depending on the image, the values will update between full screen and windowed. Logical because in full screen we are on 16:9 and in windowed, it is according to the final ratio of the image on the right.
 
