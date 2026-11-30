@@ -27,7 +27,7 @@ Affichez deux images simultanément pour détecter les moindres différences.
 
 Explorez les détails grâce à la fonction de zoom intégrée. Un bouton « Réinitialiser » apparaît automatiquement pour revenir à l'affichage initial.
 
-<img src="https://github.com/user-attachments/assets/5ad49620-738d-4128-bb18-a9c5a1b3eed8" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/c863cf3b-4707-4277-a444-8d0367bda418" alt="image" style="max-width: 100%; height: auto;">
 
 ### **Format-agnostique (Omni-format ou Poly-format):**
 
