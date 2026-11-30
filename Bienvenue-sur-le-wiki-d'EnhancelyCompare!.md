@@ -40,11 +40,11 @@ Pour ce faire, un panneau de 4 sliders permet d'ajuster avec précision l'image 
 
 Vous pouvez régler les valeurs en mode fenêtré
 
-<img src="https://github.com/user-attachments/assets/d2c51c91-de2b-4e61-b8b2-af4559ec758b" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/be9dffbf-2c51-46a1-87b8-ef883c034983" alt="image" style="max-width: 100%; height: auto;">
 
 ou en plein écran.
 
-<img src="https://github.com/user-attachments/assets/1ab045de-daab-4174-8935-814299f561f0" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/e016e94a-5a2f-4c97-9307-98d4c5f5387e" alt="image" style="max-width: 100%; height: auto;">
 
 Les valeurs s'ajustent automatiquement entre les deux modes : le plein écran utilise un ratio 16/9, tandis que le mode fenêtré suit le ratio final de l'image de droite.
 
