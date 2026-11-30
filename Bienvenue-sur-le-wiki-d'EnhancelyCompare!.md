@@ -35,7 +35,8 @@ Ce mode permet de comparer des images aux ratios différents. Il est utile par e
 <br>
 Pour ce faire, un panneau de 4 sliders permet d'ajuster avec précision l'image de gauche par rapport à celle de droite.
 
-<img src="https://github.com/user-attachments/assets/77363360-3b6f-4cfe-a087-68ac1c26fbda" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/05fc16bb-5558-458b-aba1-abd4b4ccd464" alt="image" style="max-width: 100%; height: auto;">
+
 
 Vous pouvez régler les valeurs en mode fenêtré
 
