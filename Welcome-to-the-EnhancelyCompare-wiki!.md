@@ -26,7 +26,7 @@ View two images simultaneously to detect the slightest differences.
 
 Explore the details with the built-in zoom function. A "Reset" button automatically appears to return to the initial view.
 
-<img src="https://github.com/user-attachments/assets/d95445f9-df70-4ceb-a80b-9221c9801d0f" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/9d1da53a-44ee-4297-98d4-9d5082e72bea" alt="image" style="max-width: 100%; height: auto;">
 
 ### **Format-agnostic (Omni-format or Poly-format):**
 
