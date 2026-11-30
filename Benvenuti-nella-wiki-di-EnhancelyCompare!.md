@@ -53,11 +53,11 @@ Funziona anche su smartphone e tablet con supporto per la rotazione dello scherm
 
 Cerca e modifica i tuoi confronti utilizzando la cronologia nella barra laterale.
 
-<img src="https://github.com/user-attachments/assets/8cb5ea85-5119-4776-ba8a-0460769bb0c4" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/6379147a-7253-464e-9528-7d914b2be63b" alt="image" style="max-width: 100%; height: auto;">
 
 <br>
 
-<img src="https://github.com/user-attachments/assets/68bf291b-f9ac-4f77-820c-092aaa860d54" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/1ce3b424-0aa6-4f6d-9afa-70701b289f61" alt="image" style="max-width: 100%; height: auto;">
 
 <br>
 
