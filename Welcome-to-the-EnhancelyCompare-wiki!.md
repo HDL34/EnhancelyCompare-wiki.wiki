@@ -34,7 +34,7 @@ This mode allows you to compare images with different ratios. Useful for example
 <br>
 To do this, I created a panel with 4 sliders to precisely adjust the image on the left compared to the right.
 
-<img src="https://github.com/user-attachments/assets/2309b4f8-a0f0-4366-9596-22889a5b50a9" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/9422d90e-0f8f-492c-a4bb-bb79978b6d28" alt="image" style="max-width: 100%; height: auto;">
 
 You can set the values either from windowed
 
