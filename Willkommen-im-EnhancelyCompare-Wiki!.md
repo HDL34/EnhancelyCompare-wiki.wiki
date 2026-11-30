@@ -36,11 +36,11 @@ Dazu habe ich ein Panel mit 4 Schiebern erstellt, um das Bild links im Vergleich
 
 Man kann die Werte entweder aus dem Fenster festlegen
 
-<img src="https://github.com/user-attachments/assets/4588a13a-f592-439c-b85a-fc90d84a0709" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/c49b0d9a-2874-4bbd-bbc3-00704cd8747a" alt="image" style="max-width: 100%; height: auto;">
 
 Entweder aus dem Vollbild
 
-<img src="https://github.com/user-attachments/assets/e7889990-17e7-4b9f-a0ca-5f1342209d05" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/a35dfd06-0615-4914-ae8c-2dc6e0aa48bf" alt="image" style="max-width: 100%; height: auto;">
 
 Je nach Bild werden die Werte zwischen Vollbild und Fenster aktualisiert. Logisch, weil wir im Vollbildmodus 16:9 sind und im Fenstermodus nach dem Endverhältnis des Bildes rechts.
 
