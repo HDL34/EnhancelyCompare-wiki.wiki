@@ -53,11 +53,11 @@ Funktioniert auch auf Smartphones und Tablets mit Unterstützung für Bildschirm
 
 Suchen und bearbeiten Sie Ihre Vergleiche mithilfe des Verlaufs in der Seitenleiste.
 
-<img src="https://github.com/user-attachments/assets/6a5c3a96-d651-4778-a8ff-f2ddd94ca086" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/9c200996-6cc8-43cb-b7c5-cfc8106ceb3b" alt="image" style="max-width: 100%; height: auto;">
 
 <br>
 
-<img src="https://github.com/user-attachments/assets/62e02803-7ac3-4666-bd5d-62be31c25029" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/b595a627-d3d0-430a-ac10-e185bc23252e" alt="image" style="max-width: 100%; height: auto;">
 
 <br>
 
