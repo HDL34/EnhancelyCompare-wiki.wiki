@@ -90,6 +90,15 @@ Mit der dritten Taste können Sie den Auswahlmodus einfach verlassen und den Vor
 
 <img src="https://github.com/user-attachments/assets/60551fc3-5281-4cc1-9ade-bbbe9d81354f" alt="image" style="max-width: 100%; height: auto;">
 
+### **Neuordnung der Historien-Einträge:**
+
+Im Auswahlmodus können Sie Historien-Einträge verschieben – entweder einzeln oder in Gruppen.
+
+<img src="https://github.com/user-attachments/assets/ce412b44-5a7d-4ccf-a194-c63105ba8926"
+     alt="image"
+     width="36%"
+     height="auto">
+
 ### **Link-Umkehrung:**
 
 Falls Sie versehentlich Links oder Bilder umgekehrt haben, keine Panik! Sie müssen nicht von vorne beginnen. Mit der Umkehr-Schaltfläche können Sie die Links oder Bilder korrigieren. Nach dem Anklicken wird der Viewport automatisch aktualisiert.
