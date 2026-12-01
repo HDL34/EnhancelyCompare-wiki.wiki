@@ -86,7 +86,7 @@ You can then select one or more entries that you wish to export or delete. Examp
 
 Of course, you have the "Select All" button to select all entries. This is ideal if you want to subtract a few entries (e.g., 2 or 3) from a large number of history entries.
 
-<img src="https://github.com/user-attachments/assets/85f7e8c7-5d16-4097-99cd-b141159faa19" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/36af6baf-846b-43d8-a53b-bcaf747aad09" style="max-width: 100%; height: auto;">
 
 And the 3rd button simply allows you to cancel by exiting selection mode.
 
