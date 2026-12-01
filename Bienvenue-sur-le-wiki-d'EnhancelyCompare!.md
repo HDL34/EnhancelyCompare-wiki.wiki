@@ -94,6 +94,8 @@ Le troisième bouton permet simplement de quitter le mode sélection.
 
 <img src="https://github.com/user-attachments/assets/00e91e82-a848-4457-b007-c8e19e98ef96" alt="image" style="max-width: 100%; height: auto;">
 
+
+
 ### **Inversion des liens :**
 
 En cas d'erreur dans l'ordre des liens ou des images, pas besoin de tout refaire : un bouton d'inversion corrige l'ordre et met automatiquement à jour l'affichage.
@@ -151,11 +153,9 @@ Ou faites glisser vos images via drag and drop.
 
 Cliquez sur le bouton « Générer la vue » pour afficher la comparaison si vous êtes en mode « Coller des liens URL », ou sur « Valider le transfert » si vous êtes en mode « Uploader via ImgBB ».
 
-### **Analyser :**
+### **Analyser:**
 
-Utilisez la souris pour zoomer sur des zones spécifiques si nécessaire.
-
-<img src="https://github.com/user-attachments/assets/e89c5f4e-e6e0-40ec-b178-ce627195d0a9" alt="image" style="max-width: 100%; height: auto;">
+Utilisez la souris sur PC ou vos doigts sur écran tactile pour zoomer sur des zones spécifiques si nécessaire.
 
 ### **Copier le lien :**
 
