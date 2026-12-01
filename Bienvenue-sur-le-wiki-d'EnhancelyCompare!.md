@@ -94,9 +94,16 @@ Le troisième bouton permet simplement de quitter le mode sélection.
 
 <img src="https://github.com/user-attachments/assets/00e91e82-a848-4457-b007-c8e19e98ef96" alt="image" style="max-width: 100%; height: auto;">
 
+### **Réorganisation des entrées d'historiques:**
 
+Toujours dans le mode sélection, vous pouvez déplacer entrées d'historiques. Soit individuellement, soit par groupe.
 
-### **Inversion des liens :**
+<img src="https://github.com/user-attachments/assets/a34a37a8-76b0-4842-8ac1-a91896c127f8"
+     alt="image"
+     width="100%"
+     height="auto">
+
+### **Inversion des liens:**
 
 En cas d'erreur dans l'ordre des liens ou des images, pas besoin de tout refaire : un bouton d'inversion corrige l'ordre et met automatiquement à jour l'affichage.
 
