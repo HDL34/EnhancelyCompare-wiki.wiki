@@ -113,6 +113,12 @@ Il confronto delle immagini ora è corretto.
 
 <br>
 
+### **Modalità modifica:**
+
+Quando apri un confronto a partire dagli elementi creati, appare il pulsante "Esci dalla modalità modifica". In questo modo, non è necessario aggiornare la pagina per uscire dal confronto che si sta visualizzando.
+
+<img src="https://github.com/user-attachments/assets/a3a83797-9168-4f93-bf61-6ca9c5fc7265" alt="immagine" style="max-width: 100%; height: auto;">
+
 ### **Compatibilità estesa:**
 Funziona con i link di Google Drive e con qualsiasi servizio di hosting di immagini esterno, a condizione che siano link diretti: altrimenti il confronto non può essere generato. Funziona perfettamente su dispositivi touch come smartphone e tablet.
 
