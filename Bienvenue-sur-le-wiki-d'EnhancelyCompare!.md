@@ -65,9 +65,9 @@ Recherchez et modifiez vos comparaisons grâce à l'historique accessible depuis
 
 <br>
 
-Vous pouvez supprimer ou épingler chaque comparaison individuellement, ou tout supprimer via le bouton rouge « Tout supprimer » (toute la liste est alors effacée). L'historique complet peut également être importé et exporté au format JSON.
+Vous pouvez supprimer, copier ou épingler chaque comparaison individuellement, ou tout supprimer via le bouton rouge « Tout supprimer » (toute la liste est alors effacée). L'historique complet peut également être importé et exporté au format JSON.
 
-<img src="https://github.com/user-attachments/assets/5283848a-6c2e-4e01-8090-2eb7980a882b" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/47516349-383a-4818-9f01-3fd0433b10b6" alt="image" style="max-width: 100%; height: auto;">
 
 <br>
 
