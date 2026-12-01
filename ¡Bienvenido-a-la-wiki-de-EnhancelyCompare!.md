@@ -99,12 +99,6 @@ Siempre dentro del modo de selección, puede mover las entradas del historial, y
      width="36%"
      height="auto">
 
-### **Modo edición:**
-
-Al abrir una comparación desde las entradas creadas, aparece un botón «Salir del modo edición». De este modo, no es necesario actualizar la página para salir de la comparación que se está visualizando.
-
-<img src="https://github.com/user-attachments/assets/6950024f-2604-44fb-9304-e995b47e2049" alt="image" style="max-width: 100%; height: auto;">
-
 ### **Corrección de enlaces:**
 
 Si has invertido enlaces o imágenes por accidente, ¡no te preocupes! No es necesario empezar de nuevo. Hay un botón para corregir la inversión de enlaces o imágenes; al pulsarlo, la ventana se actualiza automáticamente.
@@ -118,6 +112,12 @@ La comparación de imágenes ahora está en el orden correcto.
 <img src="https://github.com/user-attachments/assets/d59dfeca-e221-4a1f-8e17-5a6c3419738d" alt="imagen" style="max-width: 100%; height: auto;">
 
 <br>
+
+### **Modo edición:**
+
+Al abrir una comparación desde las entradas creadas, aparece un botón «Salir del modo edición». De este modo, no es necesario actualizar la página para salir de la comparación que se está visualizando.
+
+<img src="https://github.com/user-attachments/assets/6950024f-2604-44fb-9304-e995b47e2049" alt="image" style="max-width: 100%; height: auto;">
 
 ### **Compatibilidad extendida:**
 Funciona con enlaces de Google Drive y con cualquier servicio externo de alojamiento de imágenes, siempre que sean enlaces directos: de lo contrario, la comparación no podrá generarse. Funciona perfectamente en dispositivos táctiles como smartphones y tablets.
