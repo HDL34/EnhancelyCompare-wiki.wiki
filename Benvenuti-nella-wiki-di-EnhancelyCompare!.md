@@ -76,7 +76,7 @@ Se si importa la cronologia con voci identiche al file JSON, verrà visualizzata
 
 Se desideri esportare o eliminare parte della cronologia in uno o due clic, puoi tenere premuto (circa 2 secondi) su una delle voci e queste verranno selezionate tutte.
 
-<img src="https://github.com/user-attachments/assets/ee966842-c711-48ff-b202-f66f078ee743" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/9d992110-7112-4ee5-b8e2-5d74a15e30f8" alt="image" style="max-width: 100%; height: auto;">
 
 Potrai quindi selezionare una o più voci che desideri esportare o eliminare. Esempio:
 
