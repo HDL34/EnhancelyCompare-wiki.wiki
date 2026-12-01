@@ -71,9 +71,10 @@ Vous pouvez supprimer, copier ou épingler chaque comparaison individuellement, 
 
 <br>
 
-Si vous importez un historique contenant des entrées identiques à celles déjà présentes, une fenêtre contextuelle vous demande si vous voulez « remplacer », « ajouter une copie » ou « annuler ».
+Si vous importez un historique contenant des entrées identiques à celles déjà présentes, une fenêtre contextuelle vous demande si vous voulez « remplacer », « ajouter une copie » ou « annuler ». Également, un bouton commutateur (désactiver par défaut) permet de basculer en mode "Remplacer tout"/"Annuler tout" afin de remplacer en une fois toutes les entrées identiques. À tout moment, vous pouvez fermer la fenêtre popup via la petite croix en haut à droite.
 
-<img src="https://github.com/user-attachments/assets/c616f2c2-f253-4bea-b2c7-bf04947bc8f8" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/fc3bb4ef-5f0e-4cba-a950-07f2af3ac0ae" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/7d9c447d-f607-4479-8992-2b95bd974569" alt="image" style="max-width: 100%; height: auto;">
 
 <br>
 
