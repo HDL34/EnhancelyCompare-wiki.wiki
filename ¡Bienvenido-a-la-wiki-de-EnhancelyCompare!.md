@@ -67,9 +67,10 @@ Puede eliminar, copiar o fijar cada comparación de forma individual, o bien eli
 
 <br>
 
-Si importa el historial cuando tiene entradas idénticas al archivo json, aparecerá una ventana emergente preguntándole si desea "reemplazar", "agregar una copia" o simplemente "cancelar".
+Si importa el historial cuando tiene entradas idénticas al archivo json, aparecerá una ventana emergente preguntándole si desea "reemplazar", "agregar una copia" o simplemente "cancelar". Asimismo, un interruptor (desactivado por defecto) permite cambiar al modo «Reemplazar todo» / «Cancelar todo» para reemplazar de una sola vez todas las entradas idénticas. En cualquier momento, puede cerrar la ventana emergente mediante la pequeña cruz situada en la parte superior derecha.
 
-<img src="https://github.com/user-attachments/assets/3f9c175e-aaf5-4753-91a7-44f744a1ddeb" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/df99ccc2-c7ec-4c37-96b4-1ab00e8c47bc" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/82e546b0-b98c-46a5-a660-5a6100de2932" alt="image" style="max-width: 100%; height: auto;">
 
 <br>
 
