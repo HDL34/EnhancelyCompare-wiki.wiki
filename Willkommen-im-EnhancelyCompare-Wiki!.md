@@ -76,7 +76,7 @@ Wenn Sie den Verlauf importieren, während Einträge vorhanden sind, die mit der
 
 Wenn Sie einen Teil des Verlaufs mit ein oder zwei Klicks exportieren oder löschen möchten, können Sie einen der Einträge (+/- 2 Sekunden) gedrückt halten, wodurch alle Einträge in den Auswahlmodus versetzt werden.
 
-<img src="https://github.com/user-attachments/assets/73f598af-2b5d-4055-ad04-2b943cdc9e53" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/34aa3d76-862a-475c-8e0b-185a904d1b56" alt="image" style="max-width: 100%; height: auto;">
 
 Anschließend können Sie einen oder mehrere Einträge auswählen, die Sie exportieren oder löschen möchten. Beispiel:
 
