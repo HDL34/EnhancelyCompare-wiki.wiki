@@ -154,9 +154,7 @@ Click the "Generate view" button to display the comparison if you're in "Paste U
 
 ### **Analyze:**
 
-Use the mouse to zoom in on specific areas if necessary.
-
-<img src="https://github.com/user-attachments/assets/6f7a5275-bc35-462b-ad67-6e9dd23cc095" alt="image" style="max-width: 100%; height: auto;">
+Use your mouse on a PC or your fingers on a touchscreen to zoom in on specific areas if needed.
 
 ### **Copy Link:**
 
