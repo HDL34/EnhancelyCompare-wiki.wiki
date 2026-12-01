@@ -140,9 +140,7 @@ Oder ziehen Sie Ihre Bilder direkt per Drag-and-drop hinein.
 Klicken Sie im Modus „URL-Links einfügen“ auf die Schaltfläche „Anzeige generieren“, um den Vergleich anzuzeigen, oder im Modus „Upload via ImgBB“ auf „Hochladen bestätigen“.
 
 ### **Analysieren:**
-Nutzen Sie die Maus, um bei Bedarf in spezifische Bereiche zu zoomen.
-
-<img src="https://github.com/user-attachments/assets/8ef3478d-7341-4057-a373-5d2c8474533d" alt="image" style="max-width: 100%; height: auto;">
+Verwenden Sie am PC die Maus oder auf einem Touchscreen Ihre Finger, um bei Bedarf in bestimmte Bereiche hineinzuzoomen.
 
 ### **Link kopieren:**
 Klicken Sie auf „Freigabelink kopieren“, um einen Freigabelink zu erstellen.
