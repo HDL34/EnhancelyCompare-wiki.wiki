@@ -61,9 +61,9 @@ Suchen und bearbeiten Sie Ihre Vergleiche mithilfe des Verlaufs in der Seitenlei
 
 <br>
 
-Sie können jeden Vergleich einzeln löschen oder anheften. Oder Sie löschen alles mit dem roten Button „Alle löschen“. Die gesamte Liste wird dann entfernt. Sie können die gesamte Verlaufsliste auch im JSON-Format importieren und exportieren.
+Sie können jeden Vergleich einzeln löschen, kopieren oder anheften – oder aber alles über die rote Schaltfläche „Alles löschen“ entfernen (wodurch die gesamte Liste gelöscht wird). Zudem lässt sich der vollständige Verlauf im JSON-Format importieren und exportieren.
 
-<img src="https://github.com/user-attachments/assets/a433c785-a811-48d7-b988-0575c1394bd2" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/8c9514c9-1355-4e82-a8ea-1272c290135d" alt="image" style="max-width: 100%; height: auto;">
 
 <br>
 
