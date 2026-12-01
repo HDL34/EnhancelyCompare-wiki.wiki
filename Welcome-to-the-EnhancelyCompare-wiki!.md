@@ -78,7 +78,7 @@ If you import the history while you have entries identical to the json file, a p
 
 If you want to export or delete part of the history in 1 or 2 clicks, you can press and hold (+/- 2 seconds) on one of the entries and they will all go into selection mode.
 
-<img src="https://github.com/user-attachments/assets/ac856bdc-de05-406b-844b-e757f52801c2" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/4a9dc877-b3b7-4f19-99ea-8742d22764d2" style="max-width: 100%; height: auto;">
 
 You can then select one or more entries that you wish to export or delete. Example:
 
