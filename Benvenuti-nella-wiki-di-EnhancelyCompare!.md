@@ -80,7 +80,7 @@ Se desideri esportare o eliminare parte della cronologia in uno o due clic, puoi
 
 Potrai quindi selezionare una o più voci che desideri esportare o eliminare. Esempio:
 
-<img src="https://github.com/user-attachments/assets/1ef6ca64-372c-4b98-bc4c-651ad8f35c06" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/f6f1e94b-1021-439b-b361-ac1ab2fe63b8" alt="image" style="max-width: 100%; height: auto;">
 
 Naturalmente, è disponibile il pulsante "Seleziona tutto" per selezionare tutte le voci. Questa funzione è ideale se si desidera escludere alcune voci (ad esempio, 2 o 3) da un numero elevato di voci della cronologia.
 
