@@ -61,9 +61,9 @@ Cerca e modifica i tuoi confronti utilizzando la cronologia nella barra laterale
 
 <br>
 
-È possibile eliminare o aggiungere ai preferiti ogni singolo confronto. In alternativa, è possibile eliminare tutto utilizzando il pulsante rosso "Elimina tutto". L'intero elenco verrà rimosso. È inoltre possibile importare ed esportare l'intera cronologia in formato JSON.
+È possibile eliminare, copiare o aggiungere ai preferiti ogni singolo confronto, oppure rimuovere tutto tramite il pulsante rosso «Elimina tutto» (l'intero elenco verrà così cancellato). L'intera cronologia può inoltre essere importata ed esportata in formato JSON.
 
-<img src="https://github.com/user-attachments/assets/b567baea-7f78-4385-8a57-91e4f5b36e48" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/6a97e671-1629-4b18-a238-d6717a86979e" alt="image" style="max-width: 100%; height: auto;">
 
 <br>
 
