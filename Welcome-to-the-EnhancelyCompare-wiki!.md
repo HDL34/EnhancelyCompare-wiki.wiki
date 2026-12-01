@@ -92,6 +92,15 @@ And the 3rd button simply allows you to cancel by exiting selection mode.
 
 <img src="https://github.com/user-attachments/assets/11623bfa-6467-4f94-bf22-0795c3434a48" style="max-width: 100%; height: auto;">
 
+### **Reorganizing history entries:**
+
+While in selection mode, you can move history entries—either individually or as a group.
+
+<img src="https://github.com/user-attachments/assets/679bab5c-382e-4c65-b954-22c45f3a0059"
+     alt="image"
+     width="40%"
+     height="auto">
+
 ### **Link Reversal:**
 
 If you accidentally reversed links or images, don't panic! No need to start all over again. A reverse button is available to correct reversed links or images and automatically updates the viewport after being clicked.
