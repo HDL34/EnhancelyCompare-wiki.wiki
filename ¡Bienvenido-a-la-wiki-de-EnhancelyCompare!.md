@@ -63,7 +63,7 @@ Busca y edita tus comparaciones usando el historial en la barra lateral.
 
 Puedes eliminar o fijar cada comparación individualmente. También puedes eliminar todo con el botón rojo "Eliminar todo". Se borrará la lista completa. Además, puedes importar y exportar el historial completo en formato JSON.
 
-<img src="https://github.com/user-attachments/assets/513ffcf6-48c5-4a46-b226-b681a65e0924" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/2338ce78-b91e-4cce-81c6-8499542ce770" alt="image" style="max-width: 100%; height: auto;">
 
 <br>
 
