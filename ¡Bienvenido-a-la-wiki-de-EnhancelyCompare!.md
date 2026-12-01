@@ -76,7 +76,7 @@ Si importa el historial cuando tiene entradas idénticas al archivo json, aparec
 
 Si desea exportar o eliminar parte del historial en 1 o 2 clics, puede mantener pulsada (aproximadamente 2 segundos) una de las entradas y todas entrarán en modo de selección.
 
-<img src="https://github.com/user-attachments/assets/18bdb927-6d58-46b0-a4ba-fc58e5d779dc" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/0f3f5e7d-1e5d-4b40-bf1e-ebbe8b5a48cd" alt="image" style="max-width: 100%; height: auto;">
 
 A continuación, puede seleccionar una o más entradas que desee exportar o eliminar. Ejemplo:
 
