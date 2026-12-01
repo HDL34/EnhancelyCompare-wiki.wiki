@@ -82,9 +82,9 @@ Pour exporter ou supprimer une partie de l'historique en un ou deux clics, faite
 
 <img src="https://github.com/user-attachments/assets/a1f19b9e-5b79-43a4-9b28-daf34075f3fc" alt="image" style="max-width: 100%; height: auto;">
 
-Sélectionnez ensuite une ou plusieurs entrées à exporter ou supprimer. Exemple :
+Sélectionnez ensuite une ou plusieurs entrées à exporter ou supprimer. Exemple:
 
-<img src="https://github.com/user-attachments/assets/4de6d94a-b2da-44cd-817c-c1cf438fc4aa" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/df129131-535c-406c-b6bf-51ff5cb3b575" alt="image" style="max-width: 100%; height: auto;">
 
 Le bouton « Tout sélectionner » sélectionne l'ensemble des entrées en un clic : pratique pour ne désélectionner ensuite que quelques entrées parmi un grand nombre.
 
