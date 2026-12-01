@@ -92,7 +92,7 @@ Le bouton « Tout sélectionner » sélectionne l'ensemble des entrées en un cl
 
 Le troisième bouton permet simplement de quitter le mode sélection.
 
-<img src="https://github.com/user-attachments/assets/3393bbd3-214b-4213-af63-3c735ae6235a" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/8caf3b2f-1dba-4eef-aeb8-7a7d5c46aeec" alt="image" style="max-width: 100%; height: auto;">
 
 ### **Inversion des liens :**
 
