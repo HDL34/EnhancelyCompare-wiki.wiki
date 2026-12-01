@@ -63,9 +63,9 @@ Search and edit your comparisons using the history in the sidebar.
 
 <br>
 
-You can delete or pin each comparison individually. Or delete everything using the red "Delete All" button. The entire list will be removed. You can also import and export the entire history list in JSON format.
+You can delete, copy, or pin each comparison individually, or remove everything using the red "Delete all" button (which clears the entire list). The complete history can also be imported and exported in JSON format.
 
-<img src="https://github.com/user-attachments/assets/c6d7e35d-ab63-472e-a7c6-4f24a29d5aa9" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/9386456a-8fc9-4747-a4c4-5c038e13aa25" style="max-width: 100%; height: auto;">
 
 <br>
 
