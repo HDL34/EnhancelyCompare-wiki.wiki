@@ -117,16 +117,22 @@ La comparaison est de nouveau dans le bon sens.
 
 <br>
 
-### **Compatibilité étendue :**
+### **Mode édition:**
+
+Lorsque vous ouvrez une comparaison depuis les entrées créées, un bouton "Quitter le mode édition" apparaît. Ainsi pas besoin de devoir actualiser la page pour sortir de la comparaison en cours de visionnage.
+
+<img src="https://github.com/user-attachments/assets/4850a981-c020-4606-b866-d34d136494d4" alt="image" style="max-width: 100%; height: auto;">
+
+### **Compatibilité étendue:**
 
 Fonctionne avec les liens Google Drive ainsi qu'avec tout service d'hébergement d'images externe, à condition qu'il s'agisse de liens directs : sans cela, la comparaison ne peut pas se générer. Parfaitement adapté aux appareils tactiles tels que smartphones et tablettes.
 
-### **Interface personnalisable :**
+### **Interface personnalisable:**
 
 * Basculez entre mode sombre et mode clair selon vos préférences.
 * Le thème s'adapte automatiquement au thème par défaut du navigateur.
 
-### **Multilingue :**
+### **Multilingue:**
 
 * Prise en charge intégrée pour changer la langue de l'interface en un clic, parmi cinq langues disponibles :
     - Français
