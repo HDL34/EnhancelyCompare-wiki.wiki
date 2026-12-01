@@ -90,6 +90,15 @@ Il terzo pulsante, invece, permette semplicemente di annullare l'operazione usce
 
 <img src="https://github.com/user-attachments/assets/62bdc8a4-ddbf-4f03-9522-3df9ec5da1ed" alt="image" style="max-width: 100%; height: auto;">
 
+### **Riorganizzazione delle voci della cronologia:**
+
+Sempre in modalità selezione, è possibile spostare le voci della cronologia, sia singolarmente che a gruppi.
+
+<img src="https://github.com/user-attachments/assets/1938e531-eb74-477c-9d45-1a11c85b5b2d"
+     alt="image"
+     width="36%"
+     height="auto">
+
 ### **Inversione dei link:**
 
 Se hai accidentalmente invertito link o immagini, non preoccuparti! Non c'è bisogno di ricominciare da capo. È disponibile un pulsante "Inverti" per correggere link o immagini invertiti, che aggiorna automaticamente la visualizzazione dopo essere stato cliccato.
