@@ -115,6 +115,12 @@ The image comparison is now the correct way around.
 
 <br>
 
+### **Edit mode:**
+
+When you open a comparison from the entries you have created, an "Exit edit mode" button appears. This means there is no need to refresh the page to leave the comparison you are currently viewing.
+
+<img src="https://github.com/user-attachments/assets/f56d91ae-7d53-4fb1-a133-4fc101e31d02" alt="image" style="max-width: 100%; height: auto;">
+
 ### **Extended Compatibility:** 
 
 Works with Google Drive links, as well as with any external image hosting service, provided they are direct links: otherwise the comparison cannot be generated. Works perfectly on touch devices such as smartphones and tablets.
