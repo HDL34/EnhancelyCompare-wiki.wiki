@@ -80,7 +80,7 @@ Wenn Sie einen Teil des Verlaufs mit ein oder zwei Klicks exportieren oder lösc
 
 Anschließend können Sie einen oder mehrere Einträge auswählen, die Sie exportieren oder löschen möchten. Beispiel:
 
-<img src="https://github.com/user-attachments/assets/dd696a8e-10a1-49e1-a9a5-897f0abc9a6f" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/dd696a8e-10a1-49e1-a9a5-897f0abc9a6f" alt="image" style="max-width: 125%; height: auto;">
 
 Selbstverständlich steht Ihnen die Schaltfläche „Alle auswählen“ zur Verfügung, um alle Einträge auszuwählen. Dies ist ideal, wenn Sie einige wenige Einträge (z. B. 2 oder 3) aus einer großen Anzahl von Verlaufseinträgen entfernen möchten.
 
