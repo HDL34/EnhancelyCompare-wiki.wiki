@@ -140,9 +140,7 @@ O arrastre y suelte sus imágenes directamente.
 Haga clic en el botón "Generar visualización" para mostrar la comparación si está en el modo "Pegar enlaces URL", o en "Confirmar la carga" si está en el modo "Subir vía ImgBB".
 
 ### **Analizar:**
-Use el ratón para hacer zoom en áreas específicas si es necesario.
-
-<img src="https://github.com/user-attachments/assets/dc091dc4-86e8-49fa-a643-4f3b5ebc986b" alt="image" style="max-width: 100%; height: auto;">
+Utiliza el ratón en PC o los dedos en una pantalla táctil para ampliar zonas específicas si es necesario.
 
 ### **Copiar enlace:**
 Haga clic en "Copiar enlace de compartir" para generar un enlace.
