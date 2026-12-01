@@ -88,11 +88,11 @@ Sélectionnez ensuite une ou plusieurs entrées à exporter ou supprimer. Exempl
 
 Le bouton « Tout sélectionner » sélectionne l'ensemble des entrées en un clic : pratique pour ne désélectionner ensuite que quelques entrées parmi un grand nombre.
 
-<img src="https://github.com/user-attachments/assets/61aebe07-c4b7-4767-8cc1-281f56a4e688" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/8caf3b2f-1dba-4eef-aeb8-7a7d5c46aeec" alt="image" style="max-width: 100%; height: auto;">
 
 Le troisième bouton permet simplement de quitter le mode sélection.
 
-<img src="https://github.com/user-attachments/assets/8caf3b2f-1dba-4eef-aeb8-7a7d5c46aeec" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/00e91e82-a848-4457-b007-c8e19e98ef96" alt="image" style="max-width: 100%; height: auto;">
 
 ### **Inversion des liens :**
 
