@@ -84,7 +84,7 @@ Potrai quindi selezionare una o più voci che desideri esportare o eliminare. Es
 
 Naturalmente, è disponibile il pulsante "Seleziona tutto" per selezionare tutte le voci. Questa funzione è ideale se si desidera escludere alcune voci (ad esempio, 2 o 3) da un numero elevato di voci della cronologia.
 
-<img src="https://github.com/user-attachments/assets/63fd57f8-6209-44a3-b4bf-3e3469824e89" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/75c5c17c-1ed8-47fd-b2c5-d0f9768776e2" alt="image" style="max-width: 100%; height: auto;">
 
 Il terzo pulsante, invece, permette semplicemente di annullare l'operazione uscendo dalla modalità di selezione.
 
