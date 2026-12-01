@@ -140,9 +140,7 @@ Oppure trascina le tue immagini direttamente (drag and drop).
 Clicca sul pulsante "Genera visualizzazione" per visualizzare il confronto se sei nella modalità "Incolla link URL", oppure su "Convalida caricamento" se sei nella modalità "Carica via ImgBB".
 
 ### **Analizzare:**
-Usa il mouse per zoomare su aree specifiche, se necessario.
-
-<img src="https://github.com/user-attachments/assets/d6329a6a-9605-4763-b55b-109f052ae6b1" alt="image" style="max-width: 100%; height: auto;">
+Utilizza il mouse su PC o le dita su uno schermo touch per ingrandire aree specifiche, se necessario.
 
 ### **Copia del link:**
 Clicca su "Copia link di condivisione" per generare un link.
