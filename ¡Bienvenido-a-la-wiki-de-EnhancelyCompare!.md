@@ -90,6 +90,15 @@ Y el tercer botón simplemente permite cancelar saliendo del modo de selección.
 
 <img src="https://github.com/user-attachments/assets/db88bf78-06e3-4bc4-94ed-0734cf577646" alt="image" style="max-width: 100%; height: auto;">
 
+### **Reorganización de las entradas del historial:**
+
+Siempre dentro del modo de selección, puede mover las entradas del historial, ya sea de forma individual o por grupos.
+
+<img src="https://github.com/user-attachments/assets/37475502-839d-4a54-ba74-9b46888ea14d"
+     alt="image"
+     width="36%"
+     height="auto">
+
 ### **Corrección de enlaces:**
 
 Si has invertido enlaces o imágenes por accidente, ¡no te preocupes! No es necesario empezar de nuevo. Hay un botón para corregir la inversión de enlaces o imágenes; al pulsarlo, la ventana se actualiza automáticamente.
