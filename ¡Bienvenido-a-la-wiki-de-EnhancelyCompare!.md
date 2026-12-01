@@ -80,7 +80,7 @@ Si desea exportar o eliminar parte del historial en 1 o 2 clics, puede mantener 
 
 A continuación, puede seleccionar una o más entradas que desee exportar o eliminar. Ejemplo:
 
-<img src="https://github.com/user-attachments/assets/cba04566-a19f-4aed-8087-a5bb876ca843" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/dade1c77-89ec-4eac-834a-655c96e1d372" alt="image" style="max-width: 100%; height: auto;">
 
 Por supuesto, tiene el botón "Seleccionar todo" para seleccionar todas las entradas. Esto es ideal si desea restar algunas entradas (por ejemplo, 2 o 3) de un gran número de entradas del historial.
 
