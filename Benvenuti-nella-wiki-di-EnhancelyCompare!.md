@@ -67,9 +67,10 @@ Cerca e modifica i tuoi confronti utilizzando la cronologia nella barra laterale
 
 <br>
 
-Se si importa la cronologia con voci identiche al file JSON, verrà visualizzata una finestra di dialogo che chiede se si desidera "sostituire", "aggiungere una copia" o semplicemente "annullare".
+Se si importa la cronologia con voci identiche al file JSON, verrà visualizzata una finestra di dialogo che chiede se si desidera "sostituire", "aggiungere una copia" o semplicemente "annullare". Inoltre, un interruttore (disattivato per impostazione predefinita) consente di passare alla modalità "Sostituisci tutto"/"Annulla tutto", per sostituire in un'unica operazione tutte le voci identiche. È possibile chiudere la finestra popup in qualsiasi momento utilizzando la piccola croce in alto a destra.
 
-<img src="https://github.com/user-attachments/assets/aa2dc24f-10b3-4db5-b40a-7101689f2e43" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/58915040-a58a-49ec-872e-27e54dfec0c3" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/bc828d14-81f4-434e-9e5d-8c476cc9b227" alt="image" style="max-width: 100%; height: auto;">
 
 <br>
 
