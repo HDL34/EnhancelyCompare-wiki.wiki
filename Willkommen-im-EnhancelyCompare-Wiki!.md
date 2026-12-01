@@ -84,7 +84,7 @@ Anschließend können Sie einen oder mehrere Einträge auswählen, die Sie expor
 
 Selbstverständlich steht Ihnen die Schaltfläche „Alle auswählen“ zur Verfügung, um alle Einträge auszuwählen. Dies ist ideal, wenn Sie einige wenige Einträge (z. B. 2 oder 3) aus einer großen Anzahl von Verlaufseinträgen entfernen möchten.
 
-<img src="https://github.com/user-attachments/assets/79a339bd-06c3-468e-a549-96184cbfb0f5" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/9ba11926-e6ac-427e-946c-87f7a264ebfd" alt="image" style="max-width: 100%; height: auto;">
 
 Mit der dritten Taste können Sie den Auswahlmodus einfach verlassen und den Vorgang abbrechen.
 
