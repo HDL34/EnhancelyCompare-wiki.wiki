@@ -84,7 +84,7 @@ A continuación, puede seleccionar una o más entradas que desee exportar o elim
 
 Por supuesto, tiene el botón "Seleccionar todo" para seleccionar todas las entradas. Esto es ideal si desea restar algunas entradas (por ejemplo, 2 o 3) de un gran número de entradas del historial.
 
-<img src="https://github.com/user-attachments/assets/39a38059-1d42-415d-a855-838a9ee6b5ec" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/f62fdfb7-c8d7-4930-8ce1-665f94c2d448" alt="image" style="max-width: 100%; height: auto;">
 
 Y el tercer botón simplemente permite cancelar saliendo del modo de selección.
 
