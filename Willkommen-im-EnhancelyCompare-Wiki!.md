@@ -67,9 +67,10 @@ Sie können jeden Vergleich einzeln löschen, kopieren oder anheften – oder ab
 
 <br>
 
-Wenn Sie den Verlauf importieren, während Einträge vorhanden sind, die mit der JSON-Datei identisch sind, erscheint ein Popup-Fenster mit der Frage, ob Sie "ersetzen", "eine Kopie hinzufügen" oder einfach "abbrechen" möchten.
+Wenn Sie den Verlauf importieren, während Einträge vorhanden sind, die mit der JSON-Datei identisch sind, erscheint ein Popup-Fenster mit der Frage, ob Sie "ersetzen", "eine Kopie hinzufügen" oder einfach "abbrechen" möchten. Zudem gibt es einen Umschalter (standardmäßig deaktiviert), mit dem Sie in den Modus „Alles ersetzen“ / „Alles verwerfen“ wechseln können, um alle identischen Einträge auf einmal zu ersetzen. Sie können das Popup-Fenster jederzeit über das kleine Kreuz oben rechts schließen.
 
-<img src="https://github.com/user-attachments/assets/1b5dff72-6806-4747-b1e6-0ed5f1d06740" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/030bed3f-e963-4008-a47b-3eb5a3bb7a9a" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/67bf074b-0722-42c9-9dae-08b8e1ada38c" alt="image" style="max-width: 100%; height: auto;">
 
 <br>
 
