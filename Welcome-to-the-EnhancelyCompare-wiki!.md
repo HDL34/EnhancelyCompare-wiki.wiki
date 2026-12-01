@@ -69,9 +69,10 @@ You can delete, copy, or pin each comparison individually, or remove everything 
 
 <br>
 
-If you import the history while you have entries identical to the json file, a pop-up window will appear asking if you want to "replace", "Add a copy" or simply "Cancel".
+If you import the history while you have entries identical to the json file, a pop-up window will appear asking if you want to "replace", "Add a copy" or simply "Cancel". Additionally, a toggle switch (disabled by default) allows you to switch to "Replace all"/"Cancel all" mode, enabling you to replace all identical entries at once. You can close the pop-up window at any time by clicking the small cross in the top-right corner.
 
-<img src="https://github.com/user-attachments/assets/b0f9b4dd-e3cb-4b5d-acaf-eecd95231a09" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/dd1bc054-6950-4a29-9125-27cf346285f5" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/cf33c8c4-484b-49dd-8402-6041486f213a" style="max-width: 100%; height: auto;">
 
 <br>
 
