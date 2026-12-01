@@ -113,6 +113,12 @@ Der Bildvergleich ist nun korrekt.
 
 <br>
 
+### **Bearbeitungsmodus:**
+
+Wenn Sie einen Vergleich über die erstellten Einträge öffnen, erscheint die Schaltfläche „Bearbeitungsmodus beenden“. Sie müssen die Seite also nicht neu laden, um den aktuell angezeigten Vergleich zu verlassen.
+
+<img src="https://github.com/user-attachments/assets/7ffccbcd-42d7-4edf-a0bb-ea277ae09f40" alt="image" style="max-width: 100%; height: auto;">
+
 ### **Erweiterte Kompatibilität:**
 Funktioniert mit Google Drive-Links sowie mit jedem externen Image-Hosting-Dienst, sofern es sich um Direktlinks handelt: Andernfalls kann der Vergleich nicht generiert werden. Läuft perfekt auf Touch-Geräten wie Smartphones und Tablets.
 
