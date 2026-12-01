@@ -80,7 +80,7 @@ Si vous importez un historique contenant des entrées identiques à celles déj�
 
 Pour exporter ou supprimer une partie de l'historique en un ou deux clics, faites un appui long (environ 2 secondes) sur une des entrées : toutes basculent alors en mode sélection.
 
-<img src="https://github.com/user-attachments/assets/f44066e3-0506-468a-8624-06b61d44861b" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/a1f19b9e-5b79-43a4-9b28-daf34075f3fc" alt="image" style="max-width: 100%; height: auto;">
 
 Sélectionnez ensuite une ou plusieurs entrées à exporter ou supprimer. Exemple :
 
