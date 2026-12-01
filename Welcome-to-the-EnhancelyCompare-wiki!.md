@@ -82,7 +82,7 @@ If you want to export or delete part of the history in 1 or 2 clicks, you can pr
 
 You can then select one or more entries that you wish to export or delete. Example:
 
-<img src="https://github.com/user-attachments/assets/9697fae4-a1f5-4c91-8156-a89a825d8e1e" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/25eee8cf-18d1-4497-a42c-de62bf4bed10" style="max-width: 100%; height: auto;">
 
 Of course, you have the "Select All" button to select all entries. This is ideal if you want to subtract a few entries (e.g., 2 or 3) from a large number of history entries.
 
