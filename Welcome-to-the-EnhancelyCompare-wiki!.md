@@ -98,7 +98,7 @@ While in selection mode, you can move history entries—either individually or a
 
 <img src="https://github.com/user-attachments/assets/679bab5c-382e-4c65-b954-22c45f3a0059"
      alt="image"
-     width="40%"
+     width="36%"
      height="auto">
 
 ### **Link Reversal:**
