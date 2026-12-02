@@ -32,7 +32,7 @@ Erkunden Sie Details mit der integrierten Zoomfunktion über die Schaltflächen 
      width="100%"
      height="auto">
 
-* Durch Gedrückthalten der Schaltflächen + und - ist ebenfalls ein flüssiges Zoomen möglich.
+* Ein langes Drücken der Tasten + und - ermöglicht ebenfalls ein flüssiges Hinein- und Herauszoomen.
 
 <img src="https://github.com/user-attachments/assets/277f1920-c855-4cd5-aa0a-46d5ac43d6b8" alt="image" style="max-width: 100%; height: auto;">
 
