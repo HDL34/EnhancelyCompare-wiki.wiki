@@ -34,11 +34,7 @@ Explorez les détails grâce à la fonction de zoom intégrée via les boutons +
      width="100%"
      height="auto">
 
-* Un appuie long sur les boutons + et - permet également de zoomer de manière fluide.
-
-<img src="https://github.com/user-attachments/assets/c863cf3b-4707-4277-a444-8d0367bda418" alt="image" style="max-width: 100%; height: auto;">
-
-
+* Un appuie long sur les boutons + et - permet également de zoomer et dézoomer de manière fluide.
 
 ### **Format-agnostique (Omni-format ou Poly-format):**
 
