@@ -59,6 +59,13 @@ Puoi resettare tutti i cursori ai valori predefiniti tramite il grande pulsante 
 
 Funziona anche su smartphone e tablet con supporto per la rotazione dello schermo (incluso schermo intero).
 
+Per una maggiore precisione, puoi estendere lateralmente il pannello.
+
+<img src="https://github.com/user-attachments/assets/95a2e1e4-a89a-4a82-9095-b51218502747"
+     alt="image"
+     width="55%"
+     height="auto">
+
 ### **Cronologia:**
 
 Cerca e modifica i tuoi confronti utilizzando la cronologia nella barra laterale.
