@@ -24,9 +24,15 @@ Visualice dos imágenes simultáneamente para detectar las diferencias más suti
 ### **Zoom interactivo y restablecimiento:**
 
 Explora los detalles gracias a la función de zoom integrada mediante los botones + y -. Un botón «Restablecer» aparece automáticamente para volver a la vista inicial.
-    - También puedes usar la rueda del ratón para acercar y alejar.
-    - También puedes hacer doble clic en zonas de la comparación. Esto tiene la función de acercar a la mitad en la zona clicada. El doble clic equivale a «Restablecer vista».
-    - Mantener pulsados los botones + y - también permite hacer zoom de forma fluida.
+* También puedes usar la rueda del ratón para acercar y alejar.
+* También puedes hacer doble clic en zonas de la comparación. Esto tiene la función de acercar a la mitad en la zona clicada. El doble clic equivale a «Restablecer vista».
+
+<img src="https://github.com/user-attachments/assets/9507cf4b-9e5f-46a6-a0ee-09e0a2566ff1"
+     alt="image"
+     width="100%"
+     height="auto">
+
+* Mantener pulsados los botones + y - también permite hacer zoom de forma fluida.
 
 <img src="https://github.com/user-attachments/assets/1d70e35d-198f-4ecc-a5c6-ab735e2792b8" alt="image" style="max-width: 100%; height: auto;">
 
