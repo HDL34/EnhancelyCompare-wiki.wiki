@@ -64,7 +64,7 @@ Pour plus de précision, vous pouvez étirer latéralement le panneau.
 
 <img src="https://github.com/user-attachments/assets/6618c805-9ddd-48aa-8fb8-367e1f034170"
      alt="image"
-     width="40%"
+     width="50%"
      height="auto">
 
 ### **Historique:**
