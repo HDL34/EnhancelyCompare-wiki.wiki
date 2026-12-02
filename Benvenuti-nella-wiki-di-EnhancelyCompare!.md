@@ -21,8 +21,12 @@ EnhancelyCompare è uno strumento web leggero e intuitivo per confrontare due im
 ### **Confronto multimodale:**
 Visualizza due immagini simultaneamente per rilevare le minime differenze.
 
-### **Zoom interattivo e ripristino:**
-Esplora i dettagli con la funzione di zoom integrata. Un pulsante "Ripristina" appare automaticamente per tornare alla visualizzazione iniziale.
+### **Zoom interattivo e reimpostazione:**
+
+Esplora i dettagli grazie alla funzione di zoom integrata tramite i pulsanti + e -. Un pulsante «Reimposta» appare automaticamente per tornare alla visualizzazione iniziale.
+    - Puoi utilizzare anche la rotellina del mouse per ingrandire e ridurre.
+    - Puoi anche fare doppio clic su aree del confronto. Questo ha la funzione di ingrandire a metà sull'area cliccata. Il doppio clic equivale a «Reimposta vista».
+    - Una pressione prolungata sui pulsanti + e - consente inoltre di ingrandire in modo fluido.
 
 <img src="https://github.com/user-attachments/assets/f8bbb5bd-28ec-40dc-ab44-75ca1c80872e" alt="image" style="max-width: 100%; height: auto;">
 
