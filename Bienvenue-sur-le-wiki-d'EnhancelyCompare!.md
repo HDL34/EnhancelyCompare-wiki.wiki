@@ -60,7 +60,14 @@ Le bouton « Réinitialiser toutes les valeurs » remet tous les sliders à zér
 
 Compatible smartphone et tablette, rotation de l'écran comprise (y compris en plein écran).
 
-### **Historique :**
+Pour plus de précision, vous pouvez étirer latéralement le panneau.
+
+<img src="https://github.com/user-attachments/assets/6618c805-9ddd-48aa-8fb8-367e1f034170"
+     alt="image"
+     width="35%"
+     height="auto">
+
+### **Historique:**
 
 Recherchez et modifiez vos comparaisons grâce à l'historique accessible depuis la barre latérale.
 
