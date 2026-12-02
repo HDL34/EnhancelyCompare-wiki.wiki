@@ -32,7 +32,7 @@ Explora los detalles gracias a la función de zoom integrada mediante los botone
      width="100%"
      height="auto">
 
-* Mantener pulsados los botones + y - también permite hacer zoom de forma fluida.
+* Una pulsación larga en los botones + y - también permite acercar y alejar de forma fluida.
 
 <img src="https://github.com/user-attachments/assets/1d70e35d-198f-4ecc-a5c6-ab735e2792b8" alt="image" style="max-width: 100%; height: auto;">
 
