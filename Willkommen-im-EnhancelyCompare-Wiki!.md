@@ -883,3 +883,6 @@ Beispiel:
 **28/11/2026**
 * Funktion zur Verhinderung des Kontextmenüs und zum Zoomen durch Vor-/Zurückziehen mit der Maus hinzufügen.
     - Im freien Maus-Anpassungsmodus für höhere Präzision lässt sich nun durch Gedrückthalten der rechten Maustaste und Vor-/Zurückbewegen hinein- und herauszoomen.
+
+**02/12/2026**
+* Links und Stile für „hitwebcounter“ in `index.html` aktualisieren.
