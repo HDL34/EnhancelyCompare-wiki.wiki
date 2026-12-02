@@ -60,6 +60,13 @@ You can reset all sliders to their default values via the big "Reset all values"
 
 Also works on smartphones and tablets with support for screen rotation (including full screen).
 
+For greater precision, you can stretch the panel sideways.
+
+<img src="https://github.com/user-attachments/assets/ca3fc925-4be6-4771-be8b-eb75ea9951d4"
+     alt="image"
+     width="55%"
+     height="auto">
+
 ### **History:**
 
 Search and edit your comparisons using the history in the sidebar.
