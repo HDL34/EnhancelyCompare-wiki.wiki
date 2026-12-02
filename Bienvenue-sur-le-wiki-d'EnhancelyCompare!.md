@@ -26,15 +26,15 @@ Affichez deux images simultanément pour détecter les moindres différences.
 ### **Zoom interactif et réinitialisation:**
 
 Explorez les détails grâce à la fonction de zoom intégrée via les boutons + et -. Un bouton « Réinitialiser » apparaît automatiquement pour revenir à l'affichage initial.
-    - Vous pouvez utiliser également la mollette de la souris pour zoomer et dézoomer. 
-    - Vous pouvez également double cliquer sur des zones de la comparaison. Cela a pour fonction de zoomer de moitié sur la zone cliquée. Double clic et équivalent à "Réinitialiser la vue".
+* Vous pouvez utiliser également la mollette de la souris pour zoomer et dézoomer. 
+* Vous pouvez également double cliquer sur des zones de la comparaison. Cela a pour fonction de zoomer de moitié sur la zone cliquée. Double clic et équivalent à "Réinitialiser la vue".
 
 <img src="https://github.com/user-attachments/assets/9fd48258-11de-4d1e-988f-cddd47875523"
      alt="image"
      width="100%"
      height="auto">
 
-    - Un appuie long sur les boutons + et - permet également de zoomer de manière fluide.
+* Un appuie long sur les boutons + et - permet également de zoomer de manière fluide.
 
 <img src="https://github.com/user-attachments/assets/c863cf3b-4707-4277-a444-8d0367bda418" alt="image" style="max-width: 100%; height: auto;">
 
