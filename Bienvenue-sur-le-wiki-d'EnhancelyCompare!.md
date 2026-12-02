@@ -19,11 +19,11 @@ EnhancelyCompare est un outil web léger et intuitif pour comparer deux images c
 
 # ✨ **Fonctionnalités**
 
-### **Comparaison multimode :**
+### **Comparaison multimode:**
 
 Affichez deux images simultanément pour détecter les moindres différences.
 
-### **Zoom interactif et réinitialisation :**
+### **Zoom interactif et réinitialisation:**
 
 Explorez les détails grâce à la fonction de zoom intégrée via les boutons + et -. Un bouton « Réinitialiser » apparaît automatiquement pour revenir à l'affichage initial.
     - Vous pouvez utiliser également la mollette de la souris pour zoomer et dézoomer. 
