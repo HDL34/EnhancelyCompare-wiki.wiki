@@ -59,6 +59,13 @@ Puedes restablecer todos los deslizadores a sus valores predeterminados usando e
 
 También funciona en smartphones y tabletas con soporte para la rotación de pantalla (incluyendo pantalla completa).
 
+Para mayor precisión, puede estirar lateralmente el panel.
+
+<img src="https://github.com/user-attachments/assets/da4f7eb8-61bb-434d-ade0-7a8a980fdb40"
+     alt="image"
+     width="55%"
+     height="auto">
+
 ### **Historial:**
 
 Busca y edita tus comparaciones usando el historial en la barra lateral.
