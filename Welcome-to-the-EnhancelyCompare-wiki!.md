@@ -22,9 +22,12 @@ EnhancelyCompare is a lightweight and intuitive web tool for comparing two image
 
 View two images simultaneously to detect the slightest differences.
 
-### **Interactive Zoom & Reset:** 
+### **Interactive zoom and reset:**
 
-Explore the details with the built-in zoom function. A "Reset" button automatically appears to return to the initial view.
+Explore details with the built-in zoom feature via the + and - buttons. A "Reset" button automatically appears to return to the initial view.
+    - You can also use the mouse wheel to zoom in and out.
+    - You can also double-click on areas of the comparison. This zooms halfway in on the clicked area. Double-clicking is equivalent to "Reset view".
+    - Pressing and holding the + and - buttons also allows smooth zooming.
 
 <img src="https://github.com/user-attachments/assets/9d1da53a-44ee-4297-98d4-9d5082e72bea" alt="image" style="max-width: 100%; height: auto;">
 
