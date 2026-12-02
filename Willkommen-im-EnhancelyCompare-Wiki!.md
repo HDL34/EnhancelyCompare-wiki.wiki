@@ -59,6 +59,13 @@ Du kannst alle Schieberegler über den großen "Alle Werte zurücksetzen"-Button
 
 Funktioniert auch auf Smartphones und Tablets mit Unterstützung für Bildschirmrotation (einschließlich Vollbild).
 
+Für mehr Präzision können Sie das Panel seitlich strecken.
+
+<img src="https://github.com/user-attachments/assets/27ba5481-97e8-4c37-a7ba-9fe5a31c60d7"
+     alt="image"
+     width="55%"
+     height="auto">
+
 ### **Verlauf:**
 
 Suchen und bearbeiten Sie Ihre Vergleiche mithilfe des Verlaufs in der Seitenleiste.
