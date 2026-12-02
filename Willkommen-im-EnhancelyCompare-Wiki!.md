@@ -24,9 +24,15 @@ Zeigen Sie zwei Bilder gleichzeitig an, um kleinste Unterschiede zu erkennen.
 ### **Interaktiver Zoom und Zurücksetzen:**
 
 Erkunden Sie Details mit der integrierten Zoomfunktion über die Schaltflächen + und -. Eine Schaltfläche „Zurücksetzen“ erscheint automatisch, um zur ursprünglichen Ansicht zurückzukehren.
-    - Sie können auch das Mausrad zum Hinein- und Herauszoomen verwenden.
-    - Sie können auch auf Bereiche des Vergleichs doppelklicken. Dadurch wird zur Hälfte auf den angeklickten Bereich gezoomt. Ein Doppelklick entspricht „Ansicht zurücksetzen“.
-    - Durch Gedrückthalten der Schaltflächen + und - ist ebenfalls ein flüssiges Zoomen möglich.
+* Sie können auch das Mausrad zum Hinein- und Herauszoomen verwenden.
+* Sie können auch auf Bereiche des Vergleichs doppelklicken. Dadurch wird zur Hälfte auf den angeklickten Bereich gezoomt. Ein Doppelklick entspricht „Ansicht zurücksetzen“.
+
+<img src="https://github.com/user-attachments/assets/109d017e-fe27-4110-af55-a5bed2afc7b2"
+     alt="image"
+     width="100%"
+     height="auto">
+
+* Durch Gedrückthalten der Schaltflächen + und - ist ebenfalls ein flüssiges Zoomen möglich.
 
 <img src="https://github.com/user-attachments/assets/277f1920-c855-4cd5-aa0a-46d5ac43d6b8" alt="image" style="max-width: 100%; height: auto;">
 
