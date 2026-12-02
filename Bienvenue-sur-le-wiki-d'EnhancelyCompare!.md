@@ -893,3 +893,6 @@ Exemple:
 **28/11/2026**
 * Ajout d'une fonctionnalité de prévention du menu contextuel et de zoom par glisser d'avant en arrière de la souris.
     - En mode ajustement libre à la souris pour une précision accrue, on peut désormais faire un zoom/dézoom avec le clic droit de la souris enfoncé + déplacement d'avant et arrière.
+
+**02/12/2026**
+* Mise à jour des liens et des styles de « hitwebcounter » dans index.html.
