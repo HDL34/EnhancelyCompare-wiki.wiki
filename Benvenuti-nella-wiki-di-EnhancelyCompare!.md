@@ -32,7 +32,7 @@ Esplora i dettagli grazie alla funzione di zoom integrata tramite i pulsanti + e
      width="100%"
      height="auto">
 
-* Una pressione prolungata sui pulsanti + e - consente inoltre di ingrandire in modo fluido.
+* Una pressione prolungata sui pulsanti + e - consente anche di ingrandire e ridurre in modo fluido.
 
 <img src="https://github.com/user-attachments/assets/f8bbb5bd-28ec-40dc-ab44-75ca1c80872e" alt="image" style="max-width: 100%; height: auto;">
 
