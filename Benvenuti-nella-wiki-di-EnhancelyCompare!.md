@@ -27,7 +27,7 @@ Esplora i dettagli grazie alla funzione di zoom integrata tramite i pulsanti + e
 * Puoi utilizzare anche la rotellina del mouse per ingrandire e ridurre.
 * Puoi anche fare doppio clic su aree del confronto. Questo ha la funzione di ingrandire a metà sull'area cliccata. Il doppio clic equivale a «Reimposta vista».
 
-<img src="ttps://github.com/user-attachments/assets/1ec45c77-4456-4974-99d4-fed6f0dc08f1"
+<img src="https://github.com/user-attachments/assets/1ec45c77-4456-4974-99d4-fed6f0dc08f1"
      alt="image"
      width="100%"
      height="auto">
