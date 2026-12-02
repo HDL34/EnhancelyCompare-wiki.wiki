@@ -873,3 +873,6 @@ Ejemplo:
 **28/11/2026**
 * Añadir prevención del menú contextual y zoom mediante arrastre hacia adelante y atrás con el ratón.
     - En el modo de ajuste libre con el ratón para mayor precisión, ahora se puede acercar/alejar manteniendo pulsado el botón derecho del ratón y arrastrando hacia adelante y hacia atrás.
+
+**02/12/2026**
+* Actualizar los enlaces y estilos de «hitwebcounter» en `index.html`.
