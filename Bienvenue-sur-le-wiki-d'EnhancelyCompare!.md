@@ -129,6 +129,23 @@ Le bouton carré en bas à droite de la zone de comparaison passe en **plein éc
        height="auto">
 
 ---
+
+## Partager votre comparaison
+
+1. Vérifiez que les champs AVANT et APRÈS sont remplis (liens ou fichiers déjà envoyés).
+2. Cliquez sur **Copier le lien de partage**. Le message "Lien copié !" confirme la copie.
+3. Collez le lien dans un message, un e-mail, un réseau social...
+
+Le lien obtenu est **court** (de la forme `.../s/abcd1234`) et ouvre directement la comparaison. Il contient vos images, vos titres dans les 5 langues et vos réglages d'ajustement. Les aperçus (Discord, réseaux sociaux...) affichent la vignette de l'application.
+
+Vos destinataires :
+
+- voient la comparaison avec le curseur, le zoom et le plein écran, dans leur propre langue ;
+- n'ont accès ni à votre historique ni à vos réglages de création.
+
+> Les images doivent rester en ligne à leur adresse : si l'hébergeur les supprime, le lien ne les affichera plus.
+
+---
 ### **Historique:**
 
 Recherchez et modifiez vos comparaisons grâce à l'historique accessible depuis la barre latérale.
