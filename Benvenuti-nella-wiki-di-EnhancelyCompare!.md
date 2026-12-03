@@ -121,6 +121,12 @@ Il pulsante quadrato in basso a destra dell'area di confronto attiva (e disattiv
 - Su smartphone puoi ruotare lo schermo: l'area ingrandita resta ferma.
 - Se un pannello di regolazione aperto copre il pulsante, questo si sposta in basso a sinistra.
 
+<img src="https://github.com/user-attachments/assets/b2d2bc9b-d45a-48b1-9837-4362d2255c1f"
+     alt="image"
+     width="50%"
+     height="auto">
+
+---
 ### **Cronologia:**
 
 Cerca e modifica i tuoi confronti utilizzando la cronologia nella barra laterale.
