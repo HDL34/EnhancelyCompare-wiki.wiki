@@ -36,13 +36,26 @@ Esplora i dettagli grazie alla funzione di zoom integrata tramite i pulsanti + e
 
 <img src="https://github.com/user-attachments/assets/f8bbb5bd-28ec-40dc-ab44-75ca1c80872e" alt="image" style="max-width: 100%; height: auto;">
 
-### **Formato-agnostico (Omni-formato o Poli-formato):**
+### **Pannello di regolazione dell'immagine PRIMA:**
 
-Questa modalità permette di confrontare immagini con rapporti diversi. Utile, ad esempio, per confrontare una foto originale con una versione estesa con più materiale, generata con uno strumento esterno di IA, o con un ritaglio diverso. 
+Quando le due immagini non sono perfettamente sovrapposte (inquadratura o dimensioni leggermente diverse), questo pannello consente di **riallineare l'immagine PRIMA** rispetto all'immagine DOPO.
+
+**Aprire**: fai clic sull'**icona dell'ingranaggio** a destra dell'area di confronto.
+
+<img src="https://github.com/user-attachments/assets/df184395-1279-4acf-bdfb-f436dcae2251" alt="image" style="max-width: 100%; height: auto;">
+
 <br>
-Per farlo, ho creato un pannello con 4 cursori per regolare con precisione l'immagine a sinistra rispetto a destra.
+<br>
 
-<img src="https://github.com/user-attachments/assets/7abb17db-1379-4b64-9d6f-a9cc4f950b9d" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/b84d32fd-a0eb-44c8-81bf-eab2abe20dbc" alt="image" style="max-width: 100%; height: auto;">
+
+<br>
+<br>
+
+Fai clic nuovamente su di essa (o altrove nella pagina) per chiudere.
+
+**A cosa serve?** È la modalità «Agnostica rispetto al formato (Omni-formato o Poli-formato)»: consente di confrontare immagini con **proporzioni diverse**, ad esempio una foto originale e una versione estesa con altro contenuto generato da un'IA, oppure una diversa inquadratura. Quattro cursori regolano l'immagine di sinistra rispetto a quella di destra.
+
 
 Puoi impostare i valori da finestre
 
