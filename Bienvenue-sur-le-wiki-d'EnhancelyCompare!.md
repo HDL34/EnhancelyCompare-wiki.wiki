@@ -125,7 +125,7 @@ Le bouton carré en bas à droite de la zone de comparaison passe en **plein éc
 
 <img src="https://github.com/user-attachments/assets/1a34eb92-8c3e-4775-8c9a-0c86a52a08ca"
      alt="image"
-     width="40"
+     width="100"
      height="auto">
 
 ### **Historique:**
