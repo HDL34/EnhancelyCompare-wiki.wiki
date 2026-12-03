@@ -64,6 +64,9 @@ Vuelva a hacer clic en él (o en otra parte de la página) para cerrarlo.
 | **Vertical** | Desplaza la imagen ANTES hacia arriba/abajo | -100 a +100 |
 
 - Mueva el **control deslizante** de cada ajuste o **haga clic en el número** para escribir un valor preciso. En este campo, las pequeñas flechas arriba/abajo ajustan a la centésima; manténgalas pulsadas para un desplazamiento rápido.
+
+<img src="https://github.com/user-attachments/assets/581a8eb8-765b-4f58-bf9b-6417481e3ae9" alt="image" style="max-width: 100%; height: auto;">
+
 - La flecha circular ↺ a la derecha de un ajuste lo restablece a cero. **Restablecer todos los valores** restablece todo a cero.
 - **Consejo de precisión**: arrastre el **borde izquierdo** del panel para ampliarlo. Cuanto más largo sea el control deslizante, más fino será el ajuste. En un smartphone en orientación vertical, las etiquetas reaparecen en cuanto el panel es lo suficientemente ancho.
 
