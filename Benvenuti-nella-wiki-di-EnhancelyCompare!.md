@@ -34,8 +34,6 @@ Esplora i dettagli grazie alla funzione di zoom integrata tramite i pulsanti + e
 
 * Una pressione prolungata sui pulsanti + e - consente anche di ingrandire e ridurre in modo fluido.
 
-<img src="https://github.com/user-attachments/assets/f8bbb5bd-28ec-40dc-ab44-75ca1c80872e" alt="image" style="max-width: 100%; height: auto;">
-
 ### **Pannello di regolazione dell'immagine PRIMA:**
 
 Quando le due immagini non sono perfettamente sovrapposte (inquadratura o dimensioni leggermente diverse), questo pannello consente di **riallineare l'immagine PRIMA** rispetto all'immagine DOPO.
