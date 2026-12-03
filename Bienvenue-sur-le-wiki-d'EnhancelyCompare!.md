@@ -45,9 +45,11 @@ Quand vos deux images ne sont pas parfaitement superposées (cadrage ou taille l
 <img src="https://github.com/user-attachments/assets/57820644-f6e5-4886-b52d-7c6b98280731" alt="image" style="max-width: 100%; height: auto;">
 
 <br>
+<br>
 
 <img src="https://github.com/user-attachments/assets/05fc16bb-5558-458b-aba1-abd4b4ccd464" alt="image" style="max-width: 100%; height: auto;">
 
+<br>
 <br>
 
 Cliquez à nouveau dessus (ou ailleurs sur la page) pour refermer.
