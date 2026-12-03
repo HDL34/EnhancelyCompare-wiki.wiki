@@ -36,11 +36,13 @@ Explorez les détails grâce à la fonction de zoom intégrée via les boutons +
 
 * Un appuie long sur les boutons + et - permet également de zoomer et dézoomer de manière fluide.
 
-### **Format-agnostique (Omni-format ou Poly-format):**
+### **Le panneau d'ajustement de l'image AVANT:**
 
-Ce mode permet de comparer des images aux ratios différents. Il est utile par exemple pour comparer une photo originale à une version étendue avec plus de matière, générée dans un outil externe utilisant l'IA, ou à un recadrage différent.
-<br>
-Pour ce faire, un panneau de 4 sliders permet d'ajuster avec précision l'image de gauche par rapport à celle de droite.
+Quand vos deux images ne sont pas parfaitement superposées (cadrage ou taille légèrement différents), ce panneau permet de **recaler l'image AVANT** sur l'image APRÈS.
+
+**Ouvrir** : cliquez sur la **roue crantée** à droite de la zone de comparaison. Cliquez à nouveau dessus (ou ailleurs sur la page) pour refermer.
+
+**À quoi ça sert ?** C'est le mode "Format-agnostique (Omni-format ou Poly-format)" : il permet de comparer des images aux **proportions différentes**, par exemple une photo originale et une version agrandie avec plus de matière générée par une IA, ou un recadrage différent. Quatre curseurs règlent l'image de gauche par rapport à celle de droite.
 
 <img src="https://github.com/user-attachments/assets/05fc16bb-5558-458b-aba1-abd4b4ccd464" alt="image" style="max-width: 100%; height: auto;">
 
