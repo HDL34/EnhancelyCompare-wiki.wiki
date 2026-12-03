@@ -175,7 +175,7 @@ Toujours dans le mode sélection, vous pouvez déplacer entrées d'historiques. 
 
 <img src="https://github.com/user-attachments/assets/a34a37a8-76b0-4842-8ac1-a91896c127f8"
      alt="image"
-     width="35%"
+     width="350%"
      height="auto">
 
 ### **Inversion des liens:**
