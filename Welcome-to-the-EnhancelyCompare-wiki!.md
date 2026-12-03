@@ -122,6 +122,12 @@ The square button in the bottom-right corner of the comparison area enters (and 
 - On a smartphone, you can rotate the screen: the zoomed area stays in place.
 - If an open adjustment panel overlaps the button, it moves to the bottom-left corner.
 
+<img src="https://github.com/user-attachments/assets/b2d2bc9b-d45a-48b1-9837-4362d2255c1f"
+     alt="image"
+     width="50%"
+     height="auto">
+
+---
 ### **History:**
 
 Search and edit your comparisons using the history in the sidebar.
