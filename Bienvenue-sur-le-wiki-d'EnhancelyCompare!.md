@@ -96,6 +96,8 @@ Compatible smartphone et tablette, rotation de l'écran comprise (y compris en p
 
 Juste sous le titre du panneau se trouve un petit **verrou** (une glissière). Par défaut il est **verrouillé**. Quand vous le **déverrouillez** (glissière vers la gauche), vous pouvez régler l'image AVANT directement, **uniquement dans la partie à gauche du curseur** :
 
+<img src="https://github.com/user-attachments/assets/23333195-f31a-4c28-a172-cd451a19e5c9" alt="image" style="max-width: 100%; height: auto;">
+
 | Geste | Effet |
 | --- | --- |
 | Glisser | Déplace l'image AVANT |
