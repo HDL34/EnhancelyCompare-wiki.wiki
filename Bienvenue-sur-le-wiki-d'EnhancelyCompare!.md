@@ -92,6 +92,21 @@ Les valeurs s'ajustent automatiquement entre les deux modes: le plein écran uti
 
 Compatible smartphone et tablette, rotation de l'écran comprise (y compris en plein écran).
 
+### Ajustement direct (à la souris ou au doigt)
+
+Juste sous le titre du panneau se trouve un petit **verrou** (une glissière). Par défaut il est **verrouillé**. Quand vous le **déverrouillez** (glissière vers la gauche), vous pouvez régler l'image AVANT directement, **uniquement dans la partie à gauche du curseur** :
+
+| Geste | Effet |
+| --- | --- |
+| Glisser | Déplace l'image AVANT |
+| Molette | Zoome l'image AVANT, centré sur le pointeur |
+| Clic droit maintenu + mouvement vertical (PC) | Zoom fin: vers le haut = zoom, vers le bas = dézoom |
+| Pincer à deux doigts (tactile) | Zoome et déplace l'image AVANT |
+
+À droite du curseur, le zoom et le déplacement restent ceux de la comparaison entière. Le verrou **se remet seul sur "verrouillé"** quand vous fermez le panneau, pour éviter les déplacements par erreur si vous oublier de le reverrouiller. Survolez le verrou pour lire son état.
+
+Méthode conseillée: dégrossissez avec l'ajustement direct, puis affinez avec les curseurs et les valeurs tapées.
+
 ### **Historique:**
 
 Recherchez et modifiez vos comparaisons grâce à l'historique accessible depuis la barre latérale.
