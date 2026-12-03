@@ -90,6 +90,21 @@ Je nach Bild werden die Werte zwischen Vollbild und Fenster aktualisiert. Logisc
 
 Funktioniert auch auf Smartphones und Tablets mit Unterstützung für Bildschirmrotation (einschließlich Vollbild).
 
+### Direkte Anpassung (mit Maus oder Finger)
+
+Direkt unter dem Panel-Titel befindet sich eine kleine **Sperre** (ein Schiebeschalter). Standardmäßig ist sie **gesperrt**. Wenn Sie sie **entsperren** (Schalter nach links), können Sie das VORHER-Bild direkt anpassen, **nur im Bereich links vom Schieberegler**:
+
+| Geste | Wirkung |
+| --- | --- |
+| Ziehen | Verschiebt das VORHER-Bild |
+| Mausrad | Zoomt das VORHER-Bild, zentriert auf den Zeiger |
+| Rechtsklick gedrückt halten + vertikale Bewegung (PC) | Feinzoom: nach oben = hineinzoomen, nach unten = herauszoomen |
+| Zwei-Finger-Ziehen/Pinchen (Touch) | Zoomt und verschiebt das VORHER-Bild |
+
+Rechts vom Schieberegler bleiben Zoom und Verschiebung die des gesamten Vergleichs. Die Sperre **springt beim Schließen des Panels automatisch zurück auf „gesperrt“**, um versehentliche Verschiebungen zu vermeiden, falls Sie vergessen, sie wieder zu sperren. Fahren Sie mit dem Mauszeiger über die Sperre, um ihren Zustand abzulesen.
+
+Empfohlene Methode: Grobausrichtung mit der direkten Anpassung vornehmen, danach mit den Schiebereglern und eingegebenen Werten verfeinern.
+
 ### **Verlauf:**
 
 Suchen und bearbeiten Sie Ihre Vergleiche mithilfe des Verlaufs in der Seitenleiste.
