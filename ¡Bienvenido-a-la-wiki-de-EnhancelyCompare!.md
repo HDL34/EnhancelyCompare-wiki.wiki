@@ -110,6 +110,17 @@ A la derecha del control deslizante, el zoom y el desplazamiento siguen siendo l
 
 Método recomendado: haga un ajuste aproximado con el ajuste directo y luego afine con los controles deslizantes y los valores introducidos.
 
+## Pantalla completa
+
+<img src="https://github.com/user-attachments/assets/c2f70539-6400-4a7e-864a-57ac4ac5a578" alt="image" style="max-width: 100%; height: auto;">
+
+El botón cuadrado en la esquina inferior derecha del área de comparación activa (y desactiva) la **pantalla completa**. También puede salir con la tecla **Esc**.
+
+- El zoom y la posición se conservan durante la transición.
+- Sus ajustes se convierten automáticamente para mantener la alineación entre los modos de ventana y pantalla completa, incluso si las relaciones de aspecto de la pantalla difieren.
+- En un smartphone, puede girar la pantalla: la zona ampliada permanece en su sitio.
+- Si un panel de ajuste abierto cubre el botón, este pasa a la esquina inferior izquierda.
+
 ### **Historial:**
 
 Busca y edita tus comparaciones usando el historial en la barra lateral.
