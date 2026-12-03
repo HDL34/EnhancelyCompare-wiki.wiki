@@ -128,6 +128,23 @@ The square button in the bottom-right corner of the comparison area enters (and 
      height="auto">
 
 ---
+
+## Share your comparison
+
+1. Make sure the BEFORE and AFTER fields are filled in (links or already uploaded files).
+2. Click **Copy share link**. The message "Link copied!" confirms the copy.
+3. Paste the link into a message, an email, a social network...
+
+The resulting link is **short** (in the form `.../s/abcd1234`) and opens the comparison directly. It includes your images, your titles in all 5 languages, and your adjustment settings. Link previews (Discord, social networks...) display the application thumbnail.
+
+Your recipients:
+
+- see the comparison with the slider, zoom, and fullscreen, in their own language;
+- have access neither to your history nor to your creation settings.
+
+> Images must remain online at their URL: if the host deletes them, the link will no longer display them.
+
+---
 ### **History:**
 
 Search and edit your comparisons using the history in the sidebar.
