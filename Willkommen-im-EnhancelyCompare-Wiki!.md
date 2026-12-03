@@ -54,6 +54,10 @@ Klicken Sie erneut darauf (oder an eine andere Stelle auf der Seite), um es zu s
 
 **Wofür ist es gut?** Es handelt sich um den „Format-agnostischen Modus (Omni-Format oder Poly-Format)“: Er ermöglicht den Vergleich von Bildern mit **unterschiedlichen Seitenverhältnissen**, beispielsweise einem Originalfoto und einer erweiterten Version mit zusätzlich KI-generiertem Inhalt oder einem anderen Zuschnitt. Vier Schieberegler passen das linke Bild relativ zum rechten an.
 
+Sie können die Werte im Fenstermodus anpassen.
+
+<img src="https://github.com/user-attachments/assets/d2d8c859-45e9-4aba-ab43-df862b14806b" alt="image" style="max-width: 100%; height: auto;">
+
 Entweder aus dem Vollbild
 
 <img src="https://github.com/user-attachments/assets/a35dfd06-0615-4914-ae8c-2dc6e0aa48bf" alt="image" style="max-width: 100%; height: auto;">
