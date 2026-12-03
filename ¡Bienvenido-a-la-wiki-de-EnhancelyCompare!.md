@@ -121,6 +121,12 @@ El botón cuadrado en la esquina inferior derecha del área de comparación acti
 - En un smartphone, puede girar la pantalla: la zona ampliada permanece en su sitio.
 - Si un panel de ajuste abierto cubre el botón, este pasa a la esquina inferior izquierda.
 
+<img src="https://github.com/user-attachments/assets/b2d2bc9b-d45a-48b1-9837-4362d2255c1f"
+     alt="image"
+     width="50%"
+     height="auto">
+
+---
 ### **Historial:**
 
 Busca y edita tus comparaciones usando el historial en la barra lateral.
