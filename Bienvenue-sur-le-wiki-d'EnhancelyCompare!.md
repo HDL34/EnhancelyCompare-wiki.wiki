@@ -112,6 +112,15 @@ Juste sous le titre du panneau se trouve un petit **verrou** (une glissière). P
 
 Méthode conseillée: dégrossissez avec l'ajustement direct, puis affinez avec les curseurs et les valeurs tapées.
 
+## Plein écran
+
+Le bouton carré en bas à droite de la zone de comparaison passe en **plein écran** (et en sort). Vous pouvez aussi sortir avec la touche **Échap**.
+
+- Le zoom et la position sont conservés pendant la transition.
+- Vos réglages d'ajustement sont convertis automatiquement pour garder l'alignement entre fenêtré et plein écran, même si les proportions de l'écran diffèrent.
+- Sur smartphone, vous pouvez tourner l'écran : la zone zoomée reste en place.
+- Si le panneau d'ajustement ouvert recouvre le bouton, celui-ci passe en bas à gauche.
+
 ### **Historique:**
 
 Recherchez et modifiez vos comparaisons grâce à l'historique accessible depuis la barre latérale.
