@@ -66,6 +66,12 @@ Fai clic nuovamente su di essa (o altrove nella pagina) per chiudere.
 - Sposta il **cursore** di ciascuna regolazione oppure **fai clic sul numero** per digitare un valore preciso. In questo campo, le piccole frecce su/giù regolano al centesimo; tienile premute per uno scorrimento rapido.
 - La freccia circolare a destra di una regolazione la azzera. **Reimposta tutti i valori** azzera tutto.
 - **Suggerimento di precisione**: trascina il **bordo sinistro** del pannello per allargarlo. Più lungo è il cursore, più fine è la regolazione. Su smartphone in orientamento verticale, le etichette riappaiono non appena il pannello è abbastanza largo.
+
+<img src="https://github.com/user-attachments/assets/95a2e1e4-a89a-4a82-9095-b51218502747"
+     alt="image"
+     width="55%"
+     height="auto">
+
 - Le regolazioni vengono **salvate automaticamente** nella voce della cronologia e **incluse nel link di condivisione**.
 - Le frecce della tastiera consentono una regolazione più precisa.
 
@@ -83,13 +89,6 @@ Tutti i cursori (saltando l'opacità che va da 0 al 100%) vanno da -100 a 100. H
 Puoi resettare tutti i cursori ai valori predefiniti tramite il grande pulsante "Reset all value" oppure farlo uno per uno tramite le icone accanto a ciascun cursor.
 
 Funziona anche su smartphone e tablet con supporto per la rotazione dello schermo (incluso schermo intero).
-
-Per una maggiore precisione, puoi estendere lateralmente il pannello.
-
-<img src="https://github.com/user-attachments/assets/95a2e1e4-a89a-4a82-9095-b51218502747"
-     alt="image"
-     width="55%"
-     height="auto">
 
 ### **Cronologia:**
 
