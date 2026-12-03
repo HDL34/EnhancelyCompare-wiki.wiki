@@ -34,15 +34,25 @@ Explora los detalles gracias a la función de zoom integrada mediante los botone
 
 * Una pulsación larga en los botones + y - también permite acercar y alejar de forma fluida.
 
-<img src="https://github.com/user-attachments/assets/1d70e35d-198f-4ecc-a5c6-ab735e2792b8" alt="image" style="max-width: 100%; height: auto;">
+### **Panel de ajuste de la imagen ANTES:**
 
-### **Agnóstico al formato (Omniformato o Poliformato):**
+Cuando sus dos imágenes no están perfectamente superpuestas (encuadre o tamaño ligeramente distintos), este panel permite **alinear la imagen ANTES** con la imagen DESPUÉS.
 
-Este modo te permite comparar imágenes con diferentes proporciones. Útil, por ejemplo, para comparar una foto original con una versión extendida con más material, generada con una herramienta externa de IA, o con un recorte diferente. 
+**Abrir**: haga clic en el **icono de engranaje** a la derecha del área de comparación.
+
+<img src="https://github.com/user-attachments/assets/6cee4325-2708-4a17-8c88-6601c87c85a0" alt="image" style="max-width: 100%; height: auto;">
+
 <br>
-Para ello, creé un panel con 4 deslizadores para ajustar con precisión la imagen a la izquierda en comparación con la derecha.
+<br>
 
-<img src="https://github.com/user-attachments/assets/3793e68a-663a-4b42-8b72-9ce2f2e48189" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/d607ded3-a647-4a6b-9ba6-04680740235d" alt="image" style="max-width: 100%; height: auto;">
+
+<br>
+<br>
+
+Vuelva a hacer clic en él (o en otra parte de la página) para cerrarlo.
+
+**¿Para qué sirve?** Es el modo «Agnóstico al formato (Omni-formato o Poli-formato)»: permite comparar imágenes con **proporciones diferentes**, por ejemplo una fotografía original y una versión ampliada con más contenido generado por una IA, o un reencuadre distinto. Cuatro controles deslizantes ajustan la imagen de la izquierda respecto a la de la derecha.
 
 Puedes establecer los valores desde ventana
 
