@@ -94,6 +94,11 @@ Funziona anche su smartphone e tablet con supporto per la rotazione dello scherm
 
 Subito sotto il titolo del pannello si trova un piccolo **blocco** (un interruttore a cursore). Per impostazione predefinita è **bloccato**. Quando lo **sblocchi** (cursore verso sinistra), puoi regolare l'immagine PRIMA direttamente, **solo nella parte a sinistra del cursore**:
 
+<img src="https://github.com/user-attachments/assets/bd7404ab-8667-4aa7-b131-2ced4067cfde" alt="image" style="max-width: 100%; height: auto;">
+
+<br>
+<br>
+
 | Gesto | Effetto |
 | --- | --- |
 | Trascinare | Sposta l'immagine PRIMA |
