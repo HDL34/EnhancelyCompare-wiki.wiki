@@ -37,13 +37,26 @@ Explore details with the built-in zoom feature via the + and - buttons. A "Reset
 
 <img src="https://github.com/user-attachments/assets/9d1da53a-44ee-4297-98d4-9d5082e72bea" alt="image" style="max-width: 100%; height: auto;">
 
-### **Format-agnostic (Omni-format or Poly-format):**
+**BEFORE image adjustment panel:**
 
-This mode allows you to compare images with different ratios. Useful for example to compare an original photo with an extended version that has more material, generated using an external AI tool, or with a different crop. 
+When your two images are not perfectly aligned (slightly different framing or size), this panel lets you **align the BEFORE image** to the AFTER image.
+
+**Open**: click the **gear icon** on the right side of the comparison area.
+
+<img src="https://github.com/user-attachments/assets/01ea3a40-eb7b-44e2-a027-8b3288897cec" alt="image" style="max-width: 100%; height: auto;">
+
 <br>
-To do this, I created a panel with 4 sliders to precisely adjust the image on the left compared to the right.
+<br>
 
-<img src="https://github.com/user-attachments/assets/9422d90e-0f8f-492c-a4bb-bb79978b6d28" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/05275fb8-f642-44ce-a5ff-ddb792df1292" alt="image" style="max-width: 100%; height: auto;">
+
+<br>
+<br>
+
+Click it again (or elsewhere on the page) to close.
+
+**What is it for?** It is the "Format-agnostic (Omni-format or Poly-format)" mode: it lets you compare images with **different aspect ratios**, for example an original photo and an outpainted version with extra AI-generated content, or a different crop. Four sliders adjust the left image relative to the right one.
+
 
 You can set the values either from windowed
 
