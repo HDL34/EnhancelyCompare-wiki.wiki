@@ -110,6 +110,17 @@ A destra del cursore, lo zoom e lo spostamento restano quelli dell'intero confro
 
 Metodo consigliato: esegui una regolazione grossolana con la regolazione diretta, poi rifinisci con i cursori e i valori digitati.
 
+## Schermo intero
+
+Il pulsante quadrato in basso a destra dell'area di confronto attiva (e disattiva) la modalità **schermo intero**. Puoi uscire anche con il tasto **Esc**.
+
+<img src="https://github.com/user-attachments/assets/c2f70539-6400-4a7e-864a-57ac4ac5a578" alt="image" style="max-width: 100%; height: auto;">
+
+- Zoom e posizione vengono mantenuti durante la transizione.
+- Le impostazioni di regolazione vengono convertite automaticamente per mantenere l'allineamento tra modalità a finestra e schermo intero, anche se le proporzioni dello schermo sono diverse.
+- Su smartphone puoi ruotare lo schermo: l'area ingrandita resta ferma.
+- Se un pannello di regolazione aperto copre il pulsante, questo si sposta in basso a sinistra.
+
 ### **Cronologia:**
 
 Cerca e modifica i tuoi confronti utilizzando la cronologia nella barra laterale.
