@@ -54,6 +54,21 @@ Vuelva a hacer clic en él (o en otra parte de la página) para cerrarlo.
 
 **¿Para qué sirve?** Es el modo «Agnóstico al formato (Omni-formato o Poli-formato)»: permite comparar imágenes con **proporciones diferentes**, por ejemplo una fotografía original y una versión ampliada con más contenido generado por una IA, o un reencuadre distinto. Cuatro controles deslizantes ajustan la imagen de la izquierda respecto a la de la derecha.
 
+### Los cuatro ajustes
+
+| Ajuste | Efecto | Rango |
+| --- | --- | --- |
+| **Zoom** | Amplía o reduce la imagen ANTES | -100 a +100 |
+| **Opacidad** | Hace transparente la imagen ANTES (útil para superponer) | 0 a 100 |
+| **Horizontal** | Desplaza la imagen ANTES a la izquierda/derecha | -100 a +100 |
+| **Vertical** | Desplaza la imagen ANTES hacia arriba/abajo | -100 a +100 |
+
+- Mueva el **control deslizante** de cada ajuste o **haga clic en el número** para escribir un valor preciso. En este campo, las pequeñas flechas arriba/abajo ajustan a la centésima; manténgalas pulsadas para un desplazamiento rápido.
+- La flecha circular a la derecha de un ajuste lo restablece a cero. **Restablecer todos los valores** restablece todo a cero.
+- **Consejo de precisión**: arrastre el **borde izquierdo** del panel para ampliarlo. Cuanto más largo sea el control deslizante, más fino será el ajuste. En un smartphone en orientación vertical, las etiquetas reaparecen en cuanto el panel es lo suficientemente ancho.
+- Sus ajustes se **guardan automáticamente** en la entrada del historial y **se incluyen en el enlace para compartir**.
+- Las flechas del teclado permiten un ajuste más preciso.
+
 Puedes establecer los valores desde ventana
 
 <img src="https://github.com/user-attachments/assets/a33b7d37-4837-4190-b7e5-5f0fc50b7147" alt="image" style="max-width: 100%; height: auto;">
