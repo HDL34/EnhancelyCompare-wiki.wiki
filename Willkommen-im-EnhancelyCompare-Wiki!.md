@@ -66,6 +66,12 @@ Klicken Sie erneut darauf (oder an eine andere Stelle auf der Seite), um es zu s
 - Verschieben Sie den **Schieberegler** für jede Einstellung oder **klicken Sie auf die Zahl**, um einen genauen Wert einzugeben. In diesem Feld passen die kleinen Auf-/Ab-Pfeile auf ein Hundertstel genau an; halten Sie sie für schnelles Scrollen gedrückt.
 - Der kreisförmige Pfeil rechts neben einer Einstellung setzt sie auf null zurück. **Alle Werte zurücksetzen** setzt alles auf null zurück.
 - **Präzisionstipp**: Ziehen Sie den **linken Rand** des Panels, um es zu verbreitern. Je länger der Schieberegler, desto feiner die Anpassung. Auf dem Smartphone im Hochformat erscheinen die Beschriftungen wieder, sobald das Panel breit genug ist.
+
+<img src="https://github.com/user-attachments/assets/27ba5481-97e8-4c37-a7ba-9fe5a31c60d7"
+     alt="image"
+     width="55%"
+     height="auto">
+
 - Ihre Einstellungen werden **automatisch** im Verlaufseintrag **gespeichert** und **in den Freigabelink aufgenommen**.
 - Die Pfeiltasten der Tastatur ermöglichen eine genauere Anpassung.
 
@@ -83,13 +89,6 @@ Alle Schieberegler (die Opazität von 0 bis 100 % überspringen) reichen von -10
 Du kannst alle Schieberegler über den großen "Alle Werte zurücksetzen"-Button auf ihre Standardwerte zurücksetzen oder einzeln über die Symbole neben jedem Schieberegler machen.
 
 Funktioniert auch auf Smartphones und Tablets mit Unterstützung für Bildschirmrotation (einschließlich Vollbild).
-
-Für mehr Präzision können Sie das Panel seitlich strecken.
-
-<img src="https://github.com/user-attachments/assets/27ba5481-97e8-4c37-a7ba-9fe5a31c60d7"
-     alt="image"
-     width="55%"
-     height="auto">
 
 ### **Verlauf:**
 
