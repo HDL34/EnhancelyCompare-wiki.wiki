@@ -90,6 +90,21 @@ Dependiendo de la imagen, los valores se actualizarán entre pantalla completa y
 
 También funciona en smartphones y tabletas con soporte para la rotación de pantalla (incluyendo pantalla completa).
 
+### Ajuste directo (con ratón o táctil)
+
+Justo debajo del título del panel hay un pequeño **bloqueo** (un interruptor deslizante). Por defecto está **bloqueado**. Cuando lo **desbloquea** (interruptor hacia la izquierda), puede ajustar la imagen ANTES directamente, **únicamente en la zona a la izquierda del control deslizante**:
+
+| Gesto | Efecto |
+| --- | --- |
+| Arrastrar | Mueve la imagen ANTES |
+| Rueda | Hace zoom en la imagen ANTES, centrado en el puntero |
+| Clic derecho mantenido + movimiento vertical (PC) | Zoom fino: hacia arriba = acercar, hacia abajo = alejar |
+| Pellizcar con dos dedos (táctil) | Hace zoom y mueve la imagen ANTES |
+
+A la derecha del control deslizante, el zoom y el desplazamiento siguen siendo los de la comparación completa. El bloqueo **vuelve automáticamente a «bloqueado»** al cerrar el panel, para evitar desplazamientos accidentales si olvida volver a bloquearlo. Pase el cursor sobre el bloqueo para leer su estado.
+
+Método recomendado: haga un ajuste aproximado con el ajuste directo y luego afine con los controles deslizantes y los valores introducidos.
+
 ### **Historial:**
 
 Busca y edita tus comparaciones usando el historial en la barra lateral.
