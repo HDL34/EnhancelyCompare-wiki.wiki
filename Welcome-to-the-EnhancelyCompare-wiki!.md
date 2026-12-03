@@ -65,7 +65,7 @@ Click it again (or elsewhere on the page) to close.
 | **Vertical** | Shifts the BEFORE image up/down | -100 to +100 |
 
 - Move the **slider** for each adjustment, or **click the number** to type a precise value. In this field, the small up/down arrows adjust to the nearest hundredth; hold them down for fast scrolling.
-- The circular arrow to the right of an adjustment resets it to zero. **Reset all values** resets everything to zero.
+- The circular arrow ↺ to the right of an adjustment resets it to zero. **Reset all values** resets everything to zero.
 - **Precision tip**: drag the **left edge** of the panel to widen it. The longer the slider, the finer the adjustment. On a smartphone in portrait mode, the labels reappear as soon as the panel is wide enough.
 
 <img src="https://github.com/user-attachments/assets/ca3fc925-4be6-4771-be8b-eb75ea9951d4"
