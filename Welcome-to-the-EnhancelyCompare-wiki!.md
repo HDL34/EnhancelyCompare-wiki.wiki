@@ -35,8 +35,6 @@ Explore details with the built-in zoom feature via the + and - buttons. A "Reset
 
 * Pressing and holding the + and - buttons also allows smooth zooming in and out.
 
-<img src="https://github.com/user-attachments/assets/9d1da53a-44ee-4297-98d4-9d5082e72bea" alt="image" style="max-width: 100%; height: auto;">
-
 ### **BEFORE image adjustment panel:**
 
 When your two images are not perfectly aligned (slightly different framing or size), this panel lets you **align the BEFORE image** to the AFTER image.
@@ -59,6 +57,8 @@ Click it again (or elsewhere on the page) to close.
 
 
 You can set the values either from windowed
+
+<img src="https://github.com/user-attachments/assets/ffaaf3fb-2741-4afa-877c-12ee4d3cba9e" alt="image" style="max-width: 100%; height: auto;">
 
 Either from the full screen
 
