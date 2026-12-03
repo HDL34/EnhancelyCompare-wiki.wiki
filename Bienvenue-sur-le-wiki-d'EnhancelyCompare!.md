@@ -116,6 +116,8 @@ Méthode conseillée: dégrossissez avec l'ajustement direct, puis affinez avec 
 
 Le bouton carré en bas à droite de la zone de comparaison passe en **plein écran** (et en sort). Vous pouvez aussi sortir avec la touche **Échap**.
 
+<img width="63" height="65" alt="image" src="https://github.com/user-attachments/assets/c2f70539-6400-4a7e-864a-57ac4ac5a578" />
+
 - Le zoom et la position sont conservés pendant la transition.
 - Vos réglages d'ajustement sont convertis automatiquement pour garder l'alignement entre fenêtré et plein écran, même si les proportions de l'écran diffèrent.
 - Sur smartphone, vous pouvez tourner l'écran : la zone zoomée reste en place.
