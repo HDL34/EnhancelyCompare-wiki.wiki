@@ -121,6 +121,12 @@ Die quadratische Schaltfläche unten rechts im Vergleichsbereich wechselt in den
 - Auf dem Smartphone können Sie den Bildschirm drehen: Der gezoomte Bereich bleibt an seinem Platz.
 - Wenn ein geöffnetes Anpassungspanel die Schaltfläche überdeckt, wechselt diese nach unten links.
 
+<img src="https://github.com/user-attachments/assets/b2d2bc9b-d45a-48b1-9837-4362d2255c1f"
+     alt="image"
+     width="50%"
+     height="auto">
+
+---
 ### **Verlauf:**
 
 Suchen und bearbeiten Sie Ihre Vergleiche mithilfe des Verlaufs in der Seitenleiste.
