@@ -55,6 +55,20 @@ Click it again (or elsewhere on the page) to close.
 
 **What is it for?** It is the "Format-agnostic (Omni-format or Poly-format)" mode: it lets you compare images with **different aspect ratios**, for example an original photo and an outpainted version with extra AI-generated content, or a different crop. Four sliders adjust the left image relative to the right one.
 
+### The four adjustments
+
+| Adjustment | Effect | Range |
+| --- | --- | --- |
+| **Zoom** | Enlarges or shrinks the BEFORE image | -100 to +100 |
+| **Opacity** | Makes the BEFORE image transparent (useful for overlaying) | 0 to 100 |
+| **Horizontal** | Shifts the BEFORE image left/right | -100 to +100 |
+| **Vertical** | Shifts the BEFORE image up/down | -100 to +100 |
+
+- Move the **slider** for each adjustment, or **click the number** to type a precise value. In this field, the small up/down arrows adjust to the nearest hundredth; hold them down for fast scrolling.
+- The circular arrow to the right of an adjustment resets it to zero. **Reset all values** resets everything to zero.
+- **Precision tip**: drag the **left edge** of the panel to widen it. The longer the slider, the finer the adjustment. On a smartphone in portrait mode, the labels reappear as soon as the panel is wide enough.
+- Your adjustments are **saved automatically** in the history entry, and **included in the share link**.
+- The keyboard arrow keys allow for finer adjustment
 
 You can set the values either from windowed
 
