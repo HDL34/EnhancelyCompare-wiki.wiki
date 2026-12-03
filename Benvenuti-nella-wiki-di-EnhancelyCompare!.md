@@ -54,6 +54,20 @@ Fai clic nuovamente su di essa (o altrove nella pagina) per chiudere.
 
 **A cosa serve?** È la modalità «Agnostica rispetto al formato (Omni-formato o Poli-formato)»: consente di confrontare immagini con **proporzioni diverse**, ad esempio una foto originale e una versione estesa con altro contenuto generato da un'IA, oppure una diversa inquadratura. Quattro cursori regolano l'immagine di sinistra rispetto a quella di destra.
 
+### Le quattro regolazioni
+
+| Regolazione | Effetto | Intervallo |
+| --- | --- | --- |
+| **Zoom** | Ingrandisce o riduce l'immagine PRIMA | da -100 a +100 |
+| **Opacità** | Rende l'immagine PRIMA trasparente (utile per la sovrapposizione) | da 0 a 100 |
+| **Orizzontale** | Sposta l'immagine PRIMA a sinistra/destra | da -100 a +100 |
+| **Verticale** | Sposta l'immagine PRIMA in alto/basso | da -100 a +100 |
+
+- Sposta il **cursore** di ciascuna regolazione oppure **fai clic sul numero** per digitare un valore preciso. In questo campo, le piccole frecce su/giù regolano al centesimo; tienile premute per uno scorrimento rapido.
+- La freccia circolare a destra di una regolazione la azzera. **Reimposta tutti i valori** azzera tutto.
+- **Suggerimento di precisione**: trascina il **bordo sinistro** del pannello per allargarlo. Più lungo è il cursore, più fine è la regolazione. Su smartphone in orientamento verticale, le etichette riappaiono non appena il pannello è abbastanza largo.
+- Le regolazioni vengono **salvate automaticamente** nella voce della cronologia e **incluse nel link di condivisione**.
+- Le frecce della tastiera consentono una regolazione più precisa.
 
 Puoi impostare i valori da finestre
 
