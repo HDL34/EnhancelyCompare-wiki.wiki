@@ -90,6 +90,21 @@ A seconda dell'immagine, i valori si aggiorneranno tra schermo intero e finestra
 
 Funziona anche su smartphone e tablet con supporto per la rotazione dello schermo (incluso schermo intero).
 
+### Regolazione diretta (con mouse o tocco)
+
+Subito sotto il titolo del pannello si trova un piccolo **blocco** (un interruttore a cursore). Per impostazione predefinita è **bloccato**. Quando lo **sblocchi** (cursore verso sinistra), puoi regolare l'immagine PRIMA direttamente, **solo nella parte a sinistra del cursore**:
+
+| Gesto | Effetto |
+| --- | --- |
+| Trascinare | Sposta l'immagine PRIMA |
+| Rotellina | Ingrandisce/riduce l'immagine PRIMA, centrato sul puntatore |
+| Tasto destro tenuto premuto + movimento verticale (PC) | Zoom fine: verso l'alto = ingrandisci, verso il basso = riduci |
+| Pizzico a due dita (tocco) | Ingrandisce/riduce e sposta l'immagine PRIMA |
+
+A destra del cursore, lo zoom e lo spostamento restano quelli dell'intero confronto. Il blocco **torna automaticamente su «bloccato»** quando chiudi il pannello, per evitare spostamenti accidentali se dimentichi di ribloccarlo. Passa il cursore sul blocco per leggerne lo stato.
+
+Metodo consigliato: esegui una regolazione grossolana con la regolazione diretta, poi rifinisci con i cursori e i valori digitati.
+
 ### **Cronologia:**
 
 Cerca e modifica i tuoi confronti utilizzando la cronologia nella barra laterale.
