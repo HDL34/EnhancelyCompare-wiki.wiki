@@ -127,6 +127,22 @@ Die quadratische Schaltfläche unten rechts im Vergleichsbereich wechselt in den
      height="auto">
 
 ---
+## Ihren Vergleich teilen
+
+1. Stellen Sie sicher, dass die Felder VORHER und NACHHER ausgefüllt sind (Links oder bereits hochgeladene Dateien).
+2. Klicken Sie auf **Freigabelink kopieren**. Die Meldung „Link kopiert!“ bestätigt das Kopieren.
+3. Fügen Sie den Link in eine Nachricht, eine E-Mail, ein soziales Netzwerk ein ...
+
+Der erzeugte Link ist **kurz** (im Format `.../s/abcd1234`) und öffnet den Vergleich direkt. Er enthält Ihre Bilder, Ihre Titel in allen 5 Sprachen sowie Ihre Anpassungseinstellungen. Vorschauen (Discord, soziale Netzwerke ...) zeigen die Miniaturansicht der Anwendung.
+
+Ihre Empfänger:
+
+- sehen den Vergleich mit Schieberegler, Zoom und Vollbildmodus in ihrer eigenen Sprache;
+- haben weder Zugriff auf Ihren Verlauf noch auf Ihre Erstellungseinstellungen.
+
+> Die Bilder müssen unter ihrer Adresse online bleiben: Löscht der Host sie, zeigt der Link sie nicht mehr an.
+
+---
 ### **Verlauf:**
 
 Suchen und bearbeiten Sie Ihre Vergleiche mithilfe des Verlaufs in der Seitenleiste.
