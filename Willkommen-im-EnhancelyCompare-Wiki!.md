@@ -54,6 +54,21 @@ Klicken Sie erneut darauf (oder an eine andere Stelle auf der Seite), um es zu s
 
 **Wofür ist es gut?** Es handelt sich um den „Format-agnostischen Modus (Omni-Format oder Poly-Format)“: Er ermöglicht den Vergleich von Bildern mit **unterschiedlichen Seitenverhältnissen**, beispielsweise einem Originalfoto und einer erweiterten Version mit zusätzlich KI-generiertem Inhalt oder einem anderen Zuschnitt. Vier Schieberegler passen das linke Bild relativ zum rechten an.
 
+### Die vier Einstellungen
+
+| Einstellung | Wirkung | Bereich |
+| --- | --- | --- |
+| **Zoom** | Vergrößert oder verkleinert das VORHER-Bild | -100 bis +100 |
+| **Deckkraft** | Macht das VORHER-Bild transparent (praktisch zum Überlagern) | 0 bis 100 |
+| **Horizontal** | Verschiebt das VORHER-Bild nach links/rechts | -100 bis +100 |
+| **Vertikal** | Verschiebt das VORHER-Bild nach oben/unten | -100 bis +100 |
+
+- Verschieben Sie den **Schieberegler** für jede Einstellung oder **klicken Sie auf die Zahl**, um einen genauen Wert einzugeben. In diesem Feld passen die kleinen Auf-/Ab-Pfeile auf ein Hundertstel genau an; halten Sie sie für schnelles Scrollen gedrückt.
+- Der kreisförmige Pfeil rechts neben einer Einstellung setzt sie auf null zurück. **Alle Werte zurücksetzen** setzt alles auf null zurück.
+- **Präzisionstipp**: Ziehen Sie den **linken Rand** des Panels, um es zu verbreitern. Je länger der Schieberegler, desto feiner die Anpassung. Auf dem Smartphone im Hochformat erscheinen die Beschriftungen wieder, sobald das Panel breit genug ist.
+- Ihre Einstellungen werden **automatisch** im Verlaufseintrag **gespeichert** und **in den Freigabelink aufgenommen**.
+- Die Pfeiltasten der Tastatur ermöglichen eine genauere Anpassung.
+
 Sie können die Werte im Fenstermodus anpassen.
 
 <img src="https://github.com/user-attachments/assets/d2d8c859-45e9-4aba-ab43-df862b14806b" alt="image" style="max-width: 100%; height: auto;">
