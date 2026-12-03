@@ -111,6 +111,17 @@ To the right of the slider, zooming and panning remain those of the entire compa
 
 Recommended workflow: do a rough alignment with direct adjustment, then refine with the sliders and typed values.
 
+## 8. Fullscreen
+
+The square button in the bottom-right corner of the comparison area enters (and exits) **fullscreen**. You can also exit with the **Esc** key.
+
+<img src="https://github.com/user-attachments/assets/d758f804-ad58-4d8b-a798-5a4f1ecd4659" alt="image" style="max-width: 100%; height: auto;">
+
+- Zoom and position are preserved during the transition.
+- Your adjustment settings are automatically converted to maintain alignment between windowed and fullscreen modes, even if screen aspect ratios differ.
+- On a smartphone, you can rotate the screen: the zoomed area stays in place.
+- If an open adjustment panel overlaps the button, it moves to the bottom-left corner.
+
 ### **History:**
 
 Search and edit your comparisons using the history in the sidebar.
