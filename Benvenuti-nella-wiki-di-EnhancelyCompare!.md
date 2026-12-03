@@ -64,6 +64,9 @@ Fai clic nuovamente su di essa (o altrove nella pagina) per chiudere.
 | **Verticale** | Sposta l'immagine PRIMA in alto/basso | da -100 a +100 |
 
 - Sposta il **cursore** di ciascuna regolazione oppure **fai clic sul numero** per digitare un valore preciso. In questo campo, le piccole frecce su/giù regolano al centesimo; tienile premute per uno scorrimento rapido.
+
+<img src="https://github.com/user-attachments/assets/581a8eb8-765b-4f58-bf9b-6417481e3ae9" alt="image" style="max-width: 100%; height: auto;">
+
 - La freccia circolare ↺ a destra di una regolazione la azzera. **Reimposta tutti i valori** azzera tutto.
 - **Suggerimento di precisione**: trascina il **bordo sinistro** del pannello per allargarlo. Più lungo è il cursore, più fine è la regolazione. Su smartphone in orientamento verticale, le etichette riappaiono non appena il pannello è abbastanza largo.
 
