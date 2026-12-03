@@ -111,7 +111,7 @@ To the right of the slider, zooming and panning remain those of the entire compa
 
 Recommended workflow: do a rough alignment with direct adjustment, then refine with the sliders and typed values.
 
-## 8. Fullscreen
+## Fullscreen
 
 The square button in the bottom-right corner of the comparison area enters (and exits) **fullscreen**. You can also exit with the **Esc** key.
 
