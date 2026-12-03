@@ -34,19 +34,25 @@ Erkunden Sie Details mit der integrierten Zoomfunktion über die Schaltflächen 
 
 * Ein langes Drücken der Tasten + und - ermöglicht ebenfalls ein flüssiges Hinein- und Herauszoomen.
 
-<img src="https://github.com/user-attachments/assets/277f1920-c855-4cd5-aa0a-46d5ac43d6b8" alt="image" style="max-width: 100%; height: auto;">
+### **Anpassungspanel für das VORHER-Bild:**
 
-### **Format-agnostisch (Omni-Format oder Poly-Format):**
+Wenn Ihre beiden Bilder nicht perfekt deckungsgleich sind (leicht unterschiedlicher Bildausschnitt oder unterschiedliche Größe), können Sie mit diesem Panel das **VORHER-Bild** auf das NACHHER-Bild **ausrichten**.
 
-Dieser Modus ermöglicht es, Bilder mit unterschiedlichen Verhältnissen zu vergleichen. Nützlich zum Beispiel, um ein Originalfoto mit einer erweiterten Version zu vergleichen, die mehr Material enthält – erstellt mit einem externen KI-Tool – oder mit einem anderen Bildausschnitt. 
+**Öffnen**: Klicken Sie auf das **Zahnradsymbol** rechts neben dem Vergleichsbereich.
+
+<img src="https://github.com/user-attachments/assets/b003dc58-fa33-46cf-9345-93b3283b3ca8" alt="image" style="max-width: 100%; height: auto;">
+
 <br>
-Dazu habe ich ein Panel mit 4 Schiebern erstellt, um das Bild links im Vergleich zur rechten Seite präzise anzupassen.
+<br>
 
-<img src="https://github.com/user-attachments/assets/91c020ea-1b0e-4a4b-ae6f-bc07d3907b53" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/c3db4cc3-cdc1-4ff3-a494-f4447d061828" alt="image" style="max-width: 100%; height: auto;">
 
-Man kann die Werte entweder aus dem Fenster festlegen
+<br>
+<br>
 
-<img src="https://github.com/user-attachments/assets/c49b0d9a-2874-4bbd-bbc3-00704cd8747a" alt="image" style="max-width: 100%; height: auto;">
+Klicken Sie erneut darauf (oder an eine andere Stelle auf der Seite), um es zu schließen.
+
+**Wofür ist es gut?** Es handelt sich um den „Format-agnostischen Modus (Omni-Format oder Poly-Format)“: Er ermöglicht den Vergleich von Bildern mit **unterschiedlichen Seitenverhältnissen**, beispielsweise einem Originalfoto und einer erweiterten Version mit zusätzlich KI-generiertem Inhalt oder einem anderen Zuschnitt. Vier Schieberegler passen das linke Bild relativ zum rechten an.
 
 Entweder aus dem Vollbild
 
