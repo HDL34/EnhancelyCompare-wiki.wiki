@@ -94,6 +94,11 @@ Funktioniert auch auf Smartphones und Tablets mit Unterstützung für Bildschirm
 
 Direkt unter dem Panel-Titel befindet sich eine kleine **Sperre** (ein Schiebeschalter). Standardmäßig ist sie **gesperrt**. Wenn Sie sie **entsperren** (Schalter nach links), können Sie das VORHER-Bild direkt anpassen, **nur im Bereich links vom Schieberegler**:
 
+<img src="https://github.com/user-attachments/assets/a5ebd022-6857-437a-bbea-f31778d297ca" alt="image" style="max-width: 100%; height: auto;">
+
+<br>
+<br>
+
 | Geste | Wirkung |
 | --- | --- |
 | Ziehen | Verschiebt das VORHER-Bild |
