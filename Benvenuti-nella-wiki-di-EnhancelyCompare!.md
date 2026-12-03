@@ -88,9 +88,6 @@ O dal vivo schermo
 
 A seconda dell'immagine, i valori si aggiorneranno tra schermo intero e finestra a finestra. Logico perché in schermo intero siamo in 16:9 e in finestra è in base al rapporto finale dell'immagine a destra.
 
-Tutti i cursori (saltando l'opacità che va da 0 al 100%) vanno da -100 a 100. Hai anche le frecce, per essere più precisi. 
-Puoi resettare tutti i cursori ai valori predefiniti tramite il grande pulsante "Reset all value" oppure farlo uno per uno tramite le icone accanto a ciascun cursor.
-
 Funziona anche su smartphone e tablet con supporto per la rotazione dello schermo (incluso schermo intero).
 
 ### **Cronologia:**
