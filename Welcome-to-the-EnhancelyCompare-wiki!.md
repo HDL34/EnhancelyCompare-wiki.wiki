@@ -97,6 +97,9 @@ Right below the panel title is a small **lock** (a toggle slider). By default it
 
 <img src="https://github.com/user-attachments/assets/3e40cd7f-5c73-4935-a5c6-2b1212a9deb7" alt="image" style="max-width: 100%; height: auto;">
 
+<br>
+<br>
+
 | Gesture | Effect |
 | --- | --- |
 | Drag | Moves the BEFORE image |
