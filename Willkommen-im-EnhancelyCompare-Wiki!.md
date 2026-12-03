@@ -110,6 +110,17 @@ Rechts vom Schieberegler bleiben Zoom und Verschiebung die des gesamten Vergleic
 
 Empfohlene Methode: Grobausrichtung mit der direkten Anpassung vornehmen, danach mit den Schiebereglern und eingegebenen Werten verfeinern.
 
+## Vollbild
+
+Die quadratische Schaltfläche unten rechts im Vergleichsbereich wechselt in den **Vollbildmodus** (und beendet ihn wieder). Sie können den Modus auch mit der **Esc**-Taste beenden.
+
+<img src="https://github.com/user-attachments/assets/c2f70539-6400-4a7e-864a-57ac4ac5a578" alt="image" style="max-width: 100%; height: auto;">
+
+- Zoom und Position bleiben während des Übergangs erhalten.
+- Ihre Anpassungseinstellungen werden automatisch umgerechnet, um die Ausrichtung zwischen Fenster- und Vollbildmodus beizubehalten, selbst wenn die Seitenverhältnisse des Bildschirms abweichen.
+- Auf dem Smartphone können Sie den Bildschirm drehen: Der gezoomte Bereich bleibt an seinem Platz.
+- Wenn ein geöffnetes Anpassungspanel die Schaltfläche überdeckt, wechselt diese nach unten links.
+
 ### **Verlauf:**
 
 Suchen und bearbeiten Sie Ihre Vergleiche mithilfe des Verlaufs in der Seitenleiste.
