@@ -127,6 +127,22 @@ Il pulsante quadrato in basso a destra dell'area di confronto attiva (e disattiv
      height="auto">
 
 ---
+## Condividi il tuo confronto
+
+1. Verifica che i campi PRIMA e DOPO siano compilati (link o file già caricati).
+2. Fai clic su **Copia link di condivisione**. Il messaggio «Link copiato!» conferma la copia.
+3. Incolla il link in un messaggio, un'e-mail, un social network...
+
+Il link ottenuto è **breve** (nella forma `.../s/abcd1234`) e apre direttamente il confronto. Contiene le tue immagini, i tuoi titoli nelle 5 lingue e le tue impostazioni di regolazione. Le anteprime (Discord, social network...) mostrano la miniatura dell'applicazione.
+
+I destinatari:
+
+- vedono il confronto con cursore, zoom e schermo intero, nella propria lingua;
+- non hanno accesso né alla tua cronologia né alle tue impostazioni di creazione.
+
+> Le immagini devono restare online al loro indirizzo: se l'host le elimina, il link non le mostrerà più.
+
+---
 ### **Cronologia:**
 
 Cerca e modifica i tuoi confronti utilizzando la cronologia nella barra laterale.
