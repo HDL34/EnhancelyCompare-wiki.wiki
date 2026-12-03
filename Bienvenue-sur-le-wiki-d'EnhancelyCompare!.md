@@ -123,6 +123,11 @@ Le bouton carré en bas à droite de la zone de comparaison passe en **plein éc
 - Sur smartphone, vous pouvez tourner l'écran : la zone zoomée reste en place.
 - Si le panneau d'ajustement ouvert recouvre le bouton, celui-ci passe en bas à gauche.
 
+<img src="https://github.com/user-attachments/assets/1a34eb92-8c3e-4775-8c9a-0c86a52a08ca"
+     alt="image"
+     width="40"
+     height="auto">
+
 ### **Historique:**
 
 Recherchez et modifiez vos comparaisons grâce à l'historique accessible depuis la barre latérale.
