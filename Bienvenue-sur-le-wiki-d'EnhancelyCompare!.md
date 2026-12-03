@@ -66,7 +66,7 @@ Cliquez à nouveau dessus (ou ailleurs sur la page) pour refermer.
 | **Verticale** | Décale l'image AVANT vers le haut/bas | -100 à +100 |
 
 - Déplacez le **curseur** de chaque réglage, ou **cliquez sur le nombre** pour taper une valeur précise. Dans ce champ, les petites flèches haut/bas ajustent au centième près; maintenez-les pour un défilement rapide.
-- La flèche circulaire à droite d'un réglage le remet à zéro. **Réinitialiser toutes les valeurs** remet tout à zéro.
+- La flèche circulaire ↺ à droite d'un réglage le remet à zéro. **Réinitialiser toutes les valeurs** remet tout à zéro.
 - **Astuce précision**: tirez le **bord gauche** du panneau pour l'élargir. Plus le curseur est long, plus le réglage est fin. Sur smartphone en portrait, les libellés réapparaissent dès que le panneau est assez large.
 
 <img src="https://github.com/user-attachments/assets/6618c805-9ddd-48aa-8fb8-367e1f034170"
