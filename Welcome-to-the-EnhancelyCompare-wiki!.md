@@ -89,9 +89,6 @@ Either from the full screen
 
 Depending on the image, the values will update between full screen and windowed. Logical because in full screen we are on 16:9 and in windowed, it is according to the final ratio of the image on the right.
 
-All sliders (skip the opacity that goes from 0 to 100%) range from -100 to 100. You also have the arrows to be more precise. 
-You can reset all sliders to their default values via the big "Reset all values" button or do one by one via the icons next to each slider.
-
 Also works on smartphones and tablets with support for screen rotation (including full screen).
 
 ### **History:**
