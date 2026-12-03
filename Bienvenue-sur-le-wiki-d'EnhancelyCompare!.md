@@ -48,6 +48,8 @@ Quand vos deux images ne sont pas parfaitement superposées (cadrage ou taille l
 
 <img src="https://github.com/user-attachments/assets/05fc16bb-5558-458b-aba1-abd4b4ccd464" alt="image" style="max-width: 100%; height: auto;">
 
+<br>
+
 Cliquez à nouveau dessus (ou ailleurs sur la page) pour refermer.
 
 **À quoi ça sert ?** C'est le mode "Format-agnostique (Omni-format ou Poly-format)" : il permet de comparer des images aux **proportions différentes**, par exemple une photo originale et une version agrandie avec plus de matière générée par une IA, ou un recadrage différent. Quatre curseurs règlent l'image de gauche par rapport à celle de droite.
