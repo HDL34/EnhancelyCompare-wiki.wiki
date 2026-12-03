@@ -40,11 +40,15 @@ Explorez les détails grâce à la fonction de zoom intégrée via les boutons +
 
 Quand vos deux images ne sont pas parfaitement superposées (cadrage ou taille légèrement différents), ce panneau permet de **recaler l'image AVANT** sur l'image APRÈS.
 
-**Ouvrir** : cliquez sur la **roue crantée** à droite de la zone de comparaison. Cliquez à nouveau dessus (ou ailleurs sur la page) pour refermer.
+**Ouvrir** : cliquez sur la **roue crantée** à droite de la zone de comparaison. 
 
-**À quoi ça sert ?** C'est le mode "Format-agnostique (Omni-format ou Poly-format)" : il permet de comparer des images aux **proportions différentes**, par exemple une photo originale et une version agrandie avec plus de matière générée par une IA, ou un recadrage différent. Quatre curseurs règlent l'image de gauche par rapport à celle de droite.
+<img src="https://github.com/user-attachments/assets/57820644-f6e5-4886-b52d-7c6b98280731" alt="image" style="max-width: 100%; height: auto;">
 
 <img src="https://github.com/user-attachments/assets/05fc16bb-5558-458b-aba1-abd4b4ccd464" alt="image" style="max-width: 100%; height: auto;">
+
+Cliquez à nouveau dessus (ou ailleurs sur la page) pour refermer.
+
+**À quoi ça sert ?** C'est le mode "Format-agnostique (Omni-format ou Poly-format)" : il permet de comparer des images aux **proportions différentes**, par exemple une photo originale et une version agrandie avec plus de matière générée par une IA, ou un recadrage différent. Quatre curseurs règlent l'image de gauche par rapport à celle de droite.
 
 
 Vous pouvez régler les valeurs en mode fenêtré
