@@ -88,10 +88,7 @@ ou en plein écran.
 
 <img src="https://github.com/user-attachments/assets/e016e94a-5a2f-4c97-9307-98d4c5f5387e" alt="image" style="max-width: 100%; height: auto;">
 
-Les valeurs s'ajustent automatiquement entre les deux modes : le plein écran utilise un ratio 16/9, tandis que le mode fenêtré suit le ratio final de l'image de droite.
-
-Tous les sliders vont de -100 à 100, à l'exception de l'opacité qui va de 0 à 100 %. Les flèches du clavier permettent un réglage plus précis.
-Le bouton « Réinitialiser toutes les valeurs » remet tous les sliders à zéro en un clic. Chaque slider dispose aussi de sa propre icône de réinitialisation individuelle.
+Les valeurs s'ajustent automatiquement entre les deux modes: le plein écran utilise un ratio 16/9, tandis que le mode fenêtré suit le ratio final de l'image de droite.
 
 Compatible smartphone et tablette, rotation de l'écran comprise (y compris en plein écran).
 
