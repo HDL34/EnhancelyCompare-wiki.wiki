@@ -88,9 +88,6 @@ Ya sea desde la pantalla completa
 
 Dependiendo de la imagen, los valores se actualizarán entre pantalla completa y ventana. Lógico porque en pantalla completa estamos en 16:9 y en ventana es según la proporción final de la imagen de la derecha.
 
-Todos los deslizadores (sin contar la opacidad que va de 0 a 100%) van de -100 a 100. También tienes las flechas, para ser más precisos. 
-Puedes restablecer todos los deslizadores a sus valores predeterminados usando el gran botón de "Restablecer todos los valores" o hacerlo uno a uno mediante los iconos junto a cada deslizador.
-
 También funciona en smartphones y tabletas con soporte para la rotación de pantalla (incluyendo pantalla completa).
 
 ### **Historial:**
