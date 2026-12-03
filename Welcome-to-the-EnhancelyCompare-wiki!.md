@@ -91,6 +91,21 @@ Depending on the image, the values will update between full screen and windowed.
 
 Also works on smartphones and tablets with support for screen rotation (including full screen).
 
+### Direct adjustment (mouse or touch)
+
+Right below the panel title is a small **lock** (a toggle slider). By default it is **locked**. When you **unlock** it (slider to the left), you can adjust the BEFORE image directly, **only in the area to the left of the slider**:
+
+| Gesture | Effect |
+| --- | --- |
+| Drag | Moves the BEFORE image |
+| Scroll wheel | Zooms the BEFORE image, centered on the pointer |
+| Right-click held + vertical movement (PC) | Fine zoom: upward = zoom in, downward = zoom out |
+| Two-finger pinch (touch) | Zooms and moves the BEFORE image |
+
+To the right of the slider, zooming and panning remain those of the entire comparison. The lock **automatically resets to "locked"** when you close the panel, to prevent accidental shifts if you forget to lock it again. Hover over the lock to read its state.
+
+Recommended workflow: do a rough alignment with direct adjustment, then refine with the sliders and typed values.
+
 ### **History:**
 
 Search and edit your comparisons using the history in the sidebar.
