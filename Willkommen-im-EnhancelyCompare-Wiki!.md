@@ -64,6 +64,9 @@ Klicken Sie erneut darauf (oder an eine andere Stelle auf der Seite), um es zu s
 | **Vertikal** | Verschiebt das VORHER-Bild nach oben/unten | -100 bis +100 |
 
 - Verschieben Sie den **Schieberegler** für jede Einstellung oder **klicken Sie auf die Zahl**, um einen genauen Wert einzugeben. In diesem Feld passen die kleinen Auf-/Ab-Pfeile auf ein Hundertstel genau an; halten Sie sie für schnelles Scrollen gedrückt.
+
+<img src="https://github.com/user-attachments/assets/581a8eb8-765b-4f58-bf9b-6417481e3ae9" alt="image" style="max-width: 100%; height: auto;">
+
 - Der kreisförmige Pfeil ↺ rechts neben einer Einstellung setzt sie auf null zurück. **Alle Werte zurücksetzen** setzt alles auf null zurück.
 - **Präzisionstipp**: Ziehen Sie den **linken Rand** des Panels, um es zu verbreitern. Je länger der Schieberegler, desto feiner die Anpassung. Auf dem Smartphone im Hochformat erscheinen die Beschriftungen wieder, sobald das Panel breit genug ist.
 
