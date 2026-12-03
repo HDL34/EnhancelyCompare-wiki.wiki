@@ -56,6 +56,21 @@ Cliquez à nouveau dessus (ou ailleurs sur la page) pour refermer.
 
 **À quoi ça sert ?** C'est le mode "Format-agnostique (Omni-format ou Poly-format)" : il permet de comparer des images aux **proportions différentes**, par exemple une photo originale et une version agrandie avec plus de matière générée par une IA, ou un recadrage différent. Quatre curseurs règlent l'image de gauche par rapport à celle de droite.
 
+### Les quatre réglages
+
+| Réglage | Effet | Plage |
+| --- | --- | --- |
+| **Zoom** | Agrandit ou réduit l'image AVANT | -100 à +100 |
+| **Opacité** | Rend l'image AVANT transparente (pratique pour superposer) | 0 à 100 |
+| **Horizontale** | Décale l'image AVANT vers la gauche/droite | -100 à +100 |
+| **Verticale** | Décale l'image AVANT vers le haut/bas | -100 à +100 |
+
+- Déplacez le **curseur** de chaque réglage, ou **cliquez sur le nombre** pour taper une valeur précise. Dans ce champ, les petites flèches haut/bas ajustent au centième près ; maintenez-les pour un défilement rapide.
+- La flèche circulaire à droite d'un réglage le remet à zéro. **Réinitialiser toutes les valeurs** remet tout à zéro.
+- **Astuce précision** : tirez le **bord gauche** du panneau pour l'élargir. Plus le curseur est long, plus le réglage est fin. Sur smartphone en portrait, les libellés réapparaissent dès que le panneau est assez large.
+- Vos réglages sont **enregistrés automatiquement** dans l'entrée d'historique, et **inclus dans le lien de partage**.
+- Les flèches du clavier permettent un réglage plus précis.
+
 Vous pouvez régler les valeurs en mode fenêtré
 
 <img src="https://github.com/user-attachments/assets/be9dffbf-2c51-46a1-87b8-ef883c034983" alt="image" style="max-width: 100%; height: auto;">
