@@ -94,6 +94,11 @@ También funciona en smartphones y tabletas con soporte para la rotación de pan
 
 Justo debajo del título del panel hay un pequeño **bloqueo** (un interruptor deslizante). Por defecto está **bloqueado**. Cuando lo **desbloquea** (interruptor hacia la izquierda), puede ajustar la imagen ANTES directamente, **únicamente en la zona a la izquierda del control deslizante**:
 
+<img src="https://github.com/user-attachments/assets/133852c8-fb9f-42a9-a425-700509f5c515" alt="image" style="max-width: 100%; height: auto;">
+
+<br>
+<br>
+
 | Gesto | Efecto |
 | --- | --- |
 | Arrastrar | Mueve la imagen ANTES |
