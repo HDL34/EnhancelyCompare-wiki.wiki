@@ -88,9 +88,6 @@ Entweder aus dem Vollbild
 
 Je nach Bild werden die Werte zwischen Vollbild und Fenster aktualisiert. Logisch, weil wir im Vollbildmodus 16:9 sind und im Fenstermodus nach dem Endverhältnis des Bildes rechts.
 
-Alle Schieberegler (die Opazität von 0 bis 100 % überspringen) reichen von -100 bis 100. Außerdem gibt es die Pfeile, um genauer zu sein. 
-Du kannst alle Schieberegler über den großen "Alle Werte zurücksetzen"-Button auf ihre Standardwerte zurücksetzen oder einzeln über die Symbole neben jedem Schieberegler machen.
-
 Funktioniert auch auf Smartphones und Tablets mit Unterstützung für Bildschirmrotation (einschließlich Vollbild).
 
 ### **Verlauf:**
