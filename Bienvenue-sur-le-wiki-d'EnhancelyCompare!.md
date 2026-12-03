@@ -173,9 +173,9 @@ Le troisième bouton permet simplement de quitter le mode sélection.
 
 Toujours dans le mode sélection, vous pouvez déplacer entrées d'historiques. Soit individuellement, soit par groupe.
 
-<img src="https://github.com/user-attachments/assets/a34a37a8-76b0-4842-8ac1-a91896c127f8"
+<img src="https://github.com/user-attachments/assets/b2d2bc9b-d45a-48b1-9837-4362d2255c1f"
      alt="image"
-     width="350%"
+     width="50%"
      height="auto">
 
 ### **Inversion des liens:**
