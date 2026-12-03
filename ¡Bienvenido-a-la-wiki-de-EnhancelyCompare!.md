@@ -66,6 +66,12 @@ Vuelva a hacer clic en él (o en otra parte de la página) para cerrarlo.
 - Mueva el **control deslizante** de cada ajuste o **haga clic en el número** para escribir un valor preciso. En este campo, las pequeñas flechas arriba/abajo ajustan a la centésima; manténgalas pulsadas para un desplazamiento rápido.
 - La flecha circular a la derecha de un ajuste lo restablece a cero. **Restablecer todos los valores** restablece todo a cero.
 - **Consejo de precisión**: arrastre el **borde izquierdo** del panel para ampliarlo. Cuanto más largo sea el control deslizante, más fino será el ajuste. En un smartphone en orientación vertical, las etiquetas reaparecen en cuanto el panel es lo suficientemente ancho.
+
+<img src="https://github.com/user-attachments/assets/da4f7eb8-61bb-434d-ade0-7a8a980fdb40"
+     alt="image"
+     width="55%"
+     height="auto">
+
 - Sus ajustes se **guardan automáticamente** en la entrada del historial y **se incluyen en el enlace para compartir**.
 - Las flechas del teclado permiten un ajuste más preciso.
 
@@ -83,13 +89,6 @@ Todos los deslizadores (sin contar la opacidad que va de 0 a 100%) van de -100 a
 Puedes restablecer todos los deslizadores a sus valores predeterminados usando el gran botón de "Restablecer todos los valores" o hacerlo uno a uno mediante los iconos junto a cada deslizador.
 
 También funciona en smartphones y tabletas con soporte para la rotación de pantalla (incluyendo pantalla completa).
-
-Para mayor precisión, puede estirar lateralmente el panel.
-
-<img src="https://github.com/user-attachments/assets/da4f7eb8-61bb-434d-ade0-7a8a980fdb40"
-     alt="image"
-     width="55%"
-     height="auto">
 
 ### **Historial:**
 
