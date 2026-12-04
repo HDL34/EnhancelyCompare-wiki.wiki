@@ -322,18 +322,6 @@ Toujours dans le mode sélection, vous pouvez déplacer entrées d'historiques. 
      width="50%"
      height="auto">
 
-### **Inversion des liens:**
-
-En cas d'erreur dans l'ordre des liens ou des images, pas besoin de tout refaire : un bouton d'inversion corrige l'ordre et met automatiquement à jour l'affichage.
-
-<img src="https://github.com/user-attachments/assets/ed846584-a88c-4661-9d21-a64449698b17" alt="image" style="max-width: 100%; height: auto;">
-
-<br>
-
-La comparaison est de nouveau dans le bon sens.
-
-<img src="https://github.com/user-attachments/assets/77e1c352-f08e-4132-abc9-41c5902e8224" alt="image" style="max-width: 100%; height: auto;">
-
 <br>
 
 ### **Mode édition:**
