@@ -322,8 +322,6 @@ Toujours dans le mode sélection, vous pouvez déplacer entrées d'historiques. 
      width="50%"
      height="auto">
 
-<br>
-
 ### **Mode édition:**
 
 Lorsque vous ouvrez une comparaison depuis les entrées créées, un bouton "Quitter le mode édition" apparaît. Ainsi pas besoin de devoir actualiser la page pour sortir de la comparaison en cours de visionnage.
