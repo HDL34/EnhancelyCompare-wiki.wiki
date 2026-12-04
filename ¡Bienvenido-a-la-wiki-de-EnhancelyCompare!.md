@@ -299,7 +299,19 @@ Abra la barra lateral con la flecha en el borde izquierdo. Cada comparación gen
 
 <br>
 
-Puede eliminar, copiar o fijar cada comparación de forma individual, o bien eliminarlo todo mediante el botón rojo «Eliminar todo» (con lo que se borra la lista completa). Asimismo, es posible importar y exportar el historial completo en formato JSON.
+### Qué muestra cada tarjeta
+
+Miniatura, título (en su idioma), fecha de captura de la foto (si figura en sus metadatos EXIF), resolución, formato y peso de cada imagen, fecha de creación (con la mención «modificada» si la ha editado).
+
+### Acciones
+
+| Acción | Cómo |
+| --- | --- |
+| **Abrir** una comparación | Hacer clic en la tarjeta |
+| **Fijar** (permanece arriba en la lista) | Pasar el cursor sobre la tarjeta y hacer clic en la chincheta |
+| **Duplicar** | Icono de copia: crea una copia justo debajo del original |
+| **Eliminar** | Icono de papelera |
+| **Eliminar todo** | Botón rojo en la parte superior de la barra (con confirmación) |
 
 <img src="https://github.com/user-attachments/assets/2338ce78-b91e-4cce-81c6-8499542ce770" alt="image" style="max-width: 100%; height: auto;">
 
