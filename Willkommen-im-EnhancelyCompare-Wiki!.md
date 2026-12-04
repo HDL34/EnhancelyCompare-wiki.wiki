@@ -269,7 +269,8 @@ Die quadratische Schaltfläche unten rechts im Vergleichsbereich wechselt in den
      height="auto">
 
 ---
-## Ihren Vergleich teilen
+
+## 9.  Ihren Vergleich teilen
 
 1. Stellen Sie sicher, dass die Felder VORHER und NACHHER ausgefüllt sind (Links oder bereits hochgeladene Dateien).
 2. Klicken Sie auf **Freigabelink kopieren**. Die Meldung „Link kopiert!“ bestätigt das Kopieren.
