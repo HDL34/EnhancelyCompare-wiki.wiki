@@ -286,7 +286,8 @@ Your recipients:
 > Images must remain online at their URL: if the host deletes them, the link will no longer display them.
 
 ---
-### **History:**
+
+## 10. History
 
 Search and edit your comparisons using the history in the sidebar.
 
