@@ -248,6 +248,8 @@ Direkt unter dem Panel-Titel befindet sich eine kleine **Sperre** (ein Schiebesc
 
 Rechts vom Schieberegler bleiben Zoom und Verschiebung die des gesamten Vergleichs. Die Sperre **springt beim Schließen des Panels automatisch zurück auf „gesperrt“**, um versehentliche Verschiebungen zu vermeiden, falls Sie vergessen, sie wieder zu sperren. Fahren Sie mit dem Mauszeiger über die Sperre, um ihren Zustand abzulesen.
 
+[Test des neuen Verriegelungsknopfs.webm](https://github.com/user-attachments/assets/170b808b-4aa2-47f3-8fe4-8140aefdc783)
+
 Empfohlene Methode: Grobausrichtung mit der direkten Anpassung vornehmen, danach mit den Schiebereglern und eingegebenen Werten verfeinern.
 
 ## 8. Vollbild
