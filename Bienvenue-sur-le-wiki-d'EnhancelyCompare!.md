@@ -175,7 +175,7 @@ Le zoom s'applique aux **deux images à la fois**, pour comparer exactement la m
      width="100%"
      height="auto">
 
-### **Le panneau d'ajustement de l'image AVANT:**
+## 7. Le panneau d'ajustement de l'image AVANT
 
 Quand vos deux images ne sont pas parfaitement superposées (cadrage ou taille légèrement différents), ce panneau permet de **recaler l'image AVANT** sur l'image APRÈS.
 
