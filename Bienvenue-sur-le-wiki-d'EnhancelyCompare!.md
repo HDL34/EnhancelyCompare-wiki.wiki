@@ -101,6 +101,48 @@ Si vos images sont déjà en ligne, passez le menu sur **Coller des liens URL**,
 - Les hébergeurs conseillés sont proposés sous forme de logos (Zupimages, Freeimage, Goopics, Imgur, Postimages, ImgBB). Cliquez sur un logo pour ouvrir le site, envoyez-y votre image, puis copiez le lien direct.
 - Les liens **Google Drive** (partage public) et les pages **Imgur** sont aussi reconnus et convertis automatiquement. Sans lien direct, la comparaison ne peut pas se générer.
 
+### Inverser AVANT et APRÈS
+
+Le bouton à double flèche entre les deux champs échange les deux images en un clic.
+
+Pas besoin de tout refaire en cas d'erreur d'ordre : la comparaison est mise à jour automatiquement.
+
+<img src="https://github.com/user-attachments/assets/ed846584-a88c-4661-9d21-a64449698b17" alt="image" style="max-width: 100%; height: auto;">
+
+<br>
+
+La comparaison est de nouveau dans le bon sens.
+
+<img src="https://github.com/user-attachments/assets/77e1c352-f08e-4132-abc9-41c5902e8224" alt="image" style="max-width: 100%; height: auto;">
+
+---
+
+## 4. Donner un titre (traduit automatiquement)
+
+Cinq champs de titre existent : français, anglais, allemand, italien, espagnol.
+
+- Écrivez votre titre dans **un seul** champ : au bout de moins d'une seconde, les quatre autres sont **traduits automatiquement** (traduction DeepL).
+- Chaque personne voit le titre dans **sa** langue.
+- Attention : si vous modifiez un champ plus tard, les quatre autres sont **réécrits** par la nouvelle traduction, même si vous les aviez personnalisés.
+- Un mot isolé est parfois mal traduit : préférez une courte phrase.
+- Sans titre, un titre par défaut est affiché ("Comparaison d'image").
+
+---
+
+## 5. Afficher la comparaison
+
+Cliquez sur **Générer la vue** (ou **Valider le transfert** en mode fichier). Un cercle de chargement apparaît, puis la comparaison s'affiche et une nouvelle entrée est ajoutée à l'historique.
+
+Dans la zone de comparaison :
+
+- L'étiquette **Avant** est à gauche, **Après** à droite.
+- **Faites glisser le cercle blanc** (le curseur) vers la gauche ou la droite pour révéler l'une ou l'autre image.
+- Vous pouvez l'attraper n'importe où sur sa barre verticale, à la souris comme au doigt.
+
+Bon à savoir : l'image AVANT est affichée **pixel par pixel** (utile pour juger la basse résolution), tandis que l'image APRÈS est **lissée** pour un rendu net, même à fort zoom.
+
+---
+
 # ✨ **Fonctionnalités**
 
 ### **Comparaison multimode:**
