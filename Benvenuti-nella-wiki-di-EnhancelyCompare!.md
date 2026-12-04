@@ -268,7 +268,8 @@ Il pulsante quadrato in basso a destra dell'area di confronto attiva (e disattiv
      height="auto">
 
 ---
-## Condividi il tuo confronto
+
+## 9. Condividi il tuo confronto
 
 1. Verifica che i campi PRIMA e DOPO siano compilati (link o file già caricati).
 2. Fai clic su **Copia link di condivisione**. Il messaggio «Link copiato!» conferma la copia.
@@ -284,7 +285,8 @@ I destinatari:
 > Le immagini devono restare online al loro indirizzo: se l'host le elimina, il link non le mostrerà più.
 
 ---
-### **Cronologia:**
+
+## 10. Cronologia
 
 Cerca e modifica i tuoi confronti utilizzando la cronologia nella barra laterale.
 
