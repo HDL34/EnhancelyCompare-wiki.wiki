@@ -287,9 +287,9 @@ Your recipients:
 
 ---
 
-## 10. History
+## 10. History (sidebar)
 
-Search and edit your comparisons using the history in the sidebar.
+Open the sidebar with the arrow on the left edge. Every generated comparison is saved there **automatically**, **only in your browser**.
 
 <img src="https://github.com/user-attachments/assets/878803cf-55ec-4634-a959-5016b18a0882" alt="image" style="max-width: 100%; height: auto;">
 
