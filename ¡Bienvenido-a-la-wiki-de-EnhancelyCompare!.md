@@ -100,6 +100,48 @@ Si sus imágenes ya están en línea, cambie el menú a **Pegar enlaces URL** y 
 - Los alojamientos recomendados se muestran en forma de logotipos (Zupimages, Freeimage, Goopics, Imgur, Postimages, ImgBB). Haga clic en un logotipo para abrir el sitio, suba allí su imagen y luego copie el enlace directo.
 - Los enlaces de **Google Drive** (uso compartido público) y las páginas de **Imgur** también se reconocen y convierten automáticamente. Sin un enlace directo, la comparación no puede generarse.
 
+### Invertir ANTES y DESPUÉS
+
+El botón de doble flecha entre los dos campos intercambia ambas imágenes con un clic.
+
+No hace falta rehacer nada si el orden es incorrecto: la comparación se actualiza automáticamente.
+
+<img src="https://github.com/user-attachments/assets/09d90bf0-a8df-40c8-9ac6-f16722e7d51e" alt="image" style="max-width: 100%; height: auto;">
+
+<br>
+
+La comparación vuelve a estar en el sentido correcto.
+
+<img src="https://github.com/user-attachments/assets/d59dfeca-e221-4a1f-8e17-5a6c3419738d" alt="image" style="max-width: 100%; height: auto;">
+
+---
+
+## 4. Asignar un título (traducido automáticamente)
+
+Existen cinco campos de título: francés, inglés, alemán, italiano y español.
+
+- Escriba su título en **un solo** campo: en menos de un segundo, los otros cuatro se **traducen automáticamente** (traducción DeepL).
+- Cada persona ve el título en **su** idioma.
+- Atención: si edita un campo más adelante, los otros cuatro se **sobrescriben** con la nueva traducción, incluso si los había personalizado.
+- Una palabra suelta a veces se traduce mal: prefiera una frase corta.
+- Sin título, se muestra un título predeterminado («Comparación de imágenes»).
+
+---
+
+## 5. Mostrar la comparación
+
+Haga clic en **Generar vista** (o **Confirmar subida** en el modo de archivo). Aparece un indicador de carga, luego se muestra la comparación y se añade una nueva entrada al historial.
+
+En el área de comparación:
+
+- La etiqueta **Antes** está a la izquierda y **Después** a la derecha.
+- **Arrastre el círculo blanco** (el control deslizante) hacia la izquierda o hacia la derecha para revelar una u otra imagen.
+- Puede sujetarlo en cualquier punto de su barra vertical, tanto con el ratón como de forma táctil.
+
+Conviene saber: la imagen ANTES se muestra **píxel por píxel** (útil para evaluar la baja resolución), mientras que la imagen DESPUÉS se **suaviza** para ofrecer un aspecto nítido incluso con mucho zoom.
+
+---
+
 # ✨ **Funcionalidades**
 
 ### **Comparación multimodo:**
