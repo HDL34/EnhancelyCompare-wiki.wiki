@@ -65,6 +65,32 @@ That's it. The rest of this manual details each feature.
 
 ---
 
+## 3. Adding your two images
+
+The **Mode** menu in the creation panel offers two ways to add your images.
+
+### Mode 1 - Upload a file (default)
+
+1. Click **Browse (BEFORE)** or **drag and drop** a file onto the button.
+2. Do the same for **AFTER**.
+3. The file name appears inside a badge. The red **x** cancels the selection. If the name is too long, it is truncated with "...": hover over it (mouse) or tap it (touchscreen) to read it in full.
+4. Click **Confirm upload**. The image is compressed to WebP and then uploaded to the ImgBB host. A progress bar appears during compression and during upload to the host.
+
+Good to know:
+
+- Accepted formats: JPEG, PNG, WebP, GIF, AVIF.
+- Maximum size per file: **60 MB**. The image is compressed before uploading, turning a large PNG into a much lighter file.
+- Both files are not required at the same time: you can upload only one of the two and keep the existing link for the other.
+- If the comparison preview does not appear, there is no need to re-upload the files. The links are already created. Simply switch to Mode 2 - Paste links (URL). You will see the direct links. Then just click **Generate view** to display the comparison.
+
+### Mode 2 - Paste links (URL)
+
+If your images are already online, set the menu to **Paste URL links**, then paste a link into each field.
+
+- Use **direct links**, meaning ones that end with the image extension (`.png`, `.jpg`, `.jpeg`, `.webp`, etc.).
+- Recommended hosts are shown as logos (Zupimages, Freeimage, Goopics, Imgur, Postimages, ImgBB). Click a logo to open the site, upload your image there, and then copy the direct link.
+- **Google Drive** links (public sharing) and **Imgur** pages are also recognized and converted automatically. Without a direct link, the comparison cannot be generated.
+
 # ✨ **Features**
 
 ### **Multimode Comparison:**
