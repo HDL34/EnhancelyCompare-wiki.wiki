@@ -16,6 +16,27 @@ EnhancelyCompare es una herramienta web ligera e intuitiva para comparar dos im�
 
 <img src="https://github.com/user-attachments/assets/2bf45a76-9dec-4fe8-aa4e-3359c3a51886" alt="image" style="max-width: 100%; height: auto;">
 
+---
+
+## Índice
+
+1. Primeros pasos en 1 minuto
+2. Descubrir la pantalla
+3. Añadir sus dos imágenes
+4. Asignar un título (traducido automáticamente)
+5. Mostrar la comparación
+6. Acercar y desplazarse
+7. El panel de ajuste de la imagen ANTES
+8. Pantalla completa
+9. Compartir su comparación
+10. El historial (barra lateral)
+11. Guardar y restaurar su historial
+12. Idioma y tema
+13. Preguntas frecuentes y solución de problemas
+14. Guía rápida de gestos
+
+---
+
 # ✨ **Funcionalidades**
 
 ### **Comparación multimodo:**
