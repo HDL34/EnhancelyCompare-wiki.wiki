@@ -65,6 +65,33 @@ C'est tout. Le reste de ce manuel détaille chaque fonction.
 > Quand vous ouvrez un **lien partagé**, seule la comparaison s'affiche : la barre latérale, le panneau de création et le panneau d'ajustement sont masqués.
 
 ---
+
+## 3. Ajouter vos deux images
+
+Le menu **Mode** du panneau de création propose deux façons d'ajouter vos images.
+
+### Mode 1 - Envoyer un fichier (par défaut)
+
+1. Cliquez sur **Parcourir (AVANT)** ou **glissez-déposez** un fichier sur le bouton.
+2. Faites de même pour **APRÈS**.
+3. Le nom du fichier apparaît dans une pastille. La croix rouge **x** annule le choix. Si le nom est trop long, il est coupé par "..." : survolez-le (souris) ou touchez-le (écran tactile) pour le lire en entier.
+4. Cliquez sur **Valider le transfert**. L'image est compressée en WebP puis envoyée sur l'hébergeur ImgBB. Une barre de progression s'affiche au moment de la compression et au moment de l'envoie sur l'hébergeur.
+
+À savoir :
+
+- Formats acceptés : JPEG, PNG, WebP, GIF, AVIF.
+- Taille maximale par fichier : **60 Mo**. L'image est compressée avant l'envoi, un gros PNG devient bien plus léger.
+- Les deux fichiers ne sont pas obligatoires en même temps : vous pouvez n'envoyer que l'un des deux et garder le lien existant de l'autre.
+- Si l'aperçu de comparaison ne s'affiche pas, pas la peine de renvoyer les fichiers. Les liens sont déjà créés. Il suffit alors de passer dans le mode 2 -Coller des liens (URL). Vous verrez les liens directe. Il suffit alors que cliquer sur Générer la vue pour faire apparaître la comparaison.
+
+### Mode 2 - Coller des liens (URL)
+
+Si vos images sont déjà en ligne, passez le menu sur **Coller des liens URL**, puis collez un lien dans chaque champ.
+
+- Utilisez des **liens directs**, c'est-à-dire qui finissent par l'extension de l'image (`.png`, `.jpg`, `.jpeg`, `.webp`...).
+- Les hébergeurs conseillés sont proposés sous forme de logos (Zupimages, Freeimage, Goopics, Imgur, Postimages, ImgBB). Cliquez sur un logo pour ouvrir le site, envoyez-y votre image, puis copiez le lien direct.
+- Les liens **Google Drive** (partage public) et les pages **Imgur** sont aussi reconnus et convertis automatiquement. Sans lien direct, la comparaison ne peut pas se générer.
+
 # ✨ **Fonctionnalités**
 
 ### **Comparaison multimode:**
