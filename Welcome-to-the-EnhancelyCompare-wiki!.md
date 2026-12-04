@@ -100,6 +100,48 @@ If your images are already online, set the menu to **Paste URL links**, then pas
 - Recommended hosts are shown as logos (Zupimages, Freeimage, Goopics, Imgur, Postimages, ImgBB). Click a logo to open the site, upload your image there, and then copy the direct link.
 - **Google Drive** links (public sharing) and **Imgur** pages are also recognized and converted automatically. Without a direct link, the comparison cannot be generated.
 
+### Swap BEFORE and AFTER
+
+The double-arrow button between the two fields swaps the two images in one click.
+
+No need to start over if the order is wrong: the comparison updates automatically.
+
+<img src="https://github.com/user-attachments/assets/f79d38fc-9ac6-47aa-b4f7-b5afa1170312" alt="image" style="max-width: 100%; height: auto;">
+
+<br>
+
+The comparison is back in the right order.
+
+<img src="https://github.com/user-attachments/assets/95cc1236-1028-4df8-afa5-8e683843982a" alt="image" style="max-width: 100%; height: auto;">
+
+---
+
+## 4. Giving a title (automatically translated)
+
+There are five title fields: French, English, German, Italian, Spanish.
+
+- Enter your title in **a single** field: in less than a second, the other four are **automatically translated** (DeepL translation).
+- Each viewer sees the title in **their** language.
+- Warning: if you edit a field later, the other four are **overwritten** by the new translation, even if you had customized them.
+- A single word is sometimes translated poorly: prefer a short phrase.
+- Without a title, a default title is displayed ("Image comparison").
+
+---
+
+## 5. Displaying the comparison
+
+Click **Generate view** (or **Confirm upload** in file mode). A loading spinner appears, then the comparison is displayed and a new entry is added to the history.
+
+In the comparison area:
+
+- The **Before** label is on the left, **After** on the right.
+- **Drag the white circle** (the slider) left or right to reveal either image.
+- You can grab it anywhere along its vertical bar, using either a mouse or touch.
+
+Good to know: the BEFORE image is rendered **pixel by pixel** (useful for judging low resolution), while the AFTER image is **smoothed** for a crisp look, even at high zoom.
+
+---
+
 # ✨ **Features**
 
 ### **Multimode Comparison:**
