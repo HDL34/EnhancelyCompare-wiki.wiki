@@ -37,6 +37,34 @@ EnhancelyCompare es una herramienta web ligera e intuitiva para comparar dos im�
 
 ---
 
+## 1. Primeros pasos en 1 minuto
+
+1. Abra la aplicación en su navegador (PC, smartphone o tableta).
+2. Haga clic en **Examinar (ANTES)** y elija su primera imagen, luego en **Examinar (DESPUÉS)** para la segunda.
+3. Haga clic en **Confirmar subida**.
+4. Arrastre el control deslizante blanco en el centro de la imagen para comparar.
+5. Haga clic en **Copiar enlace para compartir** para enviar la comparación a alguien.
+
+Eso es todo. El resto de este manual detalla cada función.
+
+> Vídeo: un tutorial muestra cómo obtener enlaces directos desde alojamientos de imágenes: <https://www.youtube.com/watch?v=KWQblJgHV18>
+
+---
+
+## 2. Descubrir la pantalla
+
+| Zona | Función |
+| --- | --- |
+| **Encabezado** (arriba) | Nombre de la aplicación (clic = volver al inicio), enlace de donación de PayPal, selector de idioma, cambio de tema claro/oscuro |
+| **Barra lateral** (a la izquierda, plegada) | Su historial de comparaciones. Ábrala con la flecha en el centro del borde izquierdo |
+| **Panel de creación** (arriba en la página) | Títulos, selección del modo de importación, campos ANTES/DESPUÉS, botones de generación y compartición |
+| **Área de comparación** (en el centro) | Ambas imágenes, el control deslizante, botones de zoom y pantalla completa |
+| **Pie de página** | Enlace al wiki de GitHub, créditos, contador de visitas |
+
+> Cuando abra un **enlace compartido**, solo se muestra la comparación: la barra lateral, el panel de creación y el panel de ajuste permanecen ocultos.
+
+---
+
 # ✨ **Funcionalidades**
 
 ### **Comparación multimodo:**
