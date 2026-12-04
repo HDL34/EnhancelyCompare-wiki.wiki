@@ -249,6 +249,8 @@ Juste sous le titre du panneau se trouve un petit **verrou** (une glissière). P
 
 À droite du curseur, le zoom et le déplacement restent ceux de la comparaison entière. Le verrou **se remet seul sur "verrouillé"** quand vous fermez le panneau, pour éviter les déplacements par erreur si vous oublier de le reverrouiller. Survolez le verrou pour lire son état.
 
+[Test du nouveau bouton de verrouillage.webm](https://github.com/user-attachments/assets/1c77f8f9-e54f-48dc-ba90-ade0e633f2db)
+
 Méthode conseillée: dégrossissez avec l'ajustement direct, puis affinez avec les curseurs et les valeurs tapées.
 
 ## 8. Plein écran
