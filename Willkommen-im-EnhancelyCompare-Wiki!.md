@@ -174,7 +174,7 @@ Der Zoom gilt für **beide Bilder gleichzeitig**, um exakt denselben Bereich zu 
      width="100%"
      height="auto">
 
-### **Anpassungspanel für das VORHER-Bild:**
+## 7. Anpassungspanel für das VORHER-Bild:
 
 Wenn Ihre beiden Bilder nicht perfekt deckungsgleich sind (leicht unterschiedlicher Bildausschnitt oder unterschiedliche Größe), können Sie mit diesem Panel das **VORHER-Bild** auf das NACHHER-Bild **ausrichten**.
 
