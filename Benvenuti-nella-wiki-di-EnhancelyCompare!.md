@@ -249,7 +249,7 @@ A destra del cursore, lo zoom e lo spostamento restano quelli dell'intero confro
 
 Metodo consigliato: esegui una regolazione grossolana con la regolazione diretta, poi rifinisci con i cursori e i valori digitati.
 
-## Schermo intero
+## 8. Schermo intero
 
 Il pulsante quadrato in basso a destra dell'area di confronto attiva (e disattiva) la modalità **schermo intero**. Puoi uscire anche con il tasto **Esc**.
 
