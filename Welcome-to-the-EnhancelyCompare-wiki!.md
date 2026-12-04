@@ -149,6 +149,22 @@ Good to know: the BEFORE image is rendered **pixel by pixel** (useful for judgin
 
 ---
 
+## 6. Zooming and panning
+
+Zooming applies to **both images at once**, to compare the exact same area. It ranges from 1x to **40x**.
+
+| Action | PC (mouse) | Smartphone / tablet |
+| --- | --- | --- |
+| Zoom in / out | Scroll wheel, or **+** and **-** buttons | Two-finger pinch, or **+** and **-** buttons |
+| Continuous zoom | Hold down a **+** or **-** button | Hold down a **+** or **-** button |
+| Pan | Drag with the left mouse button | Drag with one finger |
+| Quick 10x zoom | Double-click a point (double-click again = back to 1x) | Double-tap a point (double-tap again = back to 1x) |
+| Reset everything | **Reset view** button (appears when you have zoomed or panned) | same |
+
+A single click on **+** or **-** zooms by 50%. Held for more than a quarter of a second, zooming becomes continuous and smooth.
+
+[zoom continu.webm](https://github.com/user-attachments/assets/3b0a320a-1d8d-4643-a0cc-fe3cca1ba2c1)
+
 # ✨ **Features**
 
 ### **Multimode Comparison:**
