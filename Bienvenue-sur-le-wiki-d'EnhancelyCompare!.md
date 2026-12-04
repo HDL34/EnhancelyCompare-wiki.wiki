@@ -45,6 +45,8 @@ EnhancelyCompare est un outil web léger et intuitif pour comparer deux images c
 
 ---
 
+# ✨ **Fonctionnalités**
+
 ## 1. Premiers pas en 1 minute
 
 1. Ouvrez l'application dans votre navigateur (PC, smartphone ou tablette).
@@ -162,28 +164,16 @@ Le zoom s'applique aux **deux images à la fois**, pour comparer exactement la m
 | Zoom x10 rapide | Double-clic sur un point (re-double-clic = retour x1) | Double-tap sur un point (re-double-tap = retour x1) |
 | Tout remettre | Bouton **Réinitialiser la vue** (apparaît quand vous avez zoomé ou déplacé) | idem |
 
-Un simple clic sur **+** ou **-** zoome de 50 %. Maintenu plus d'un quart de seconde, le zoom devient continu et fluide.
+- Un simple clic sur **+** ou **-** zoome de 50 %. Maintenu plus d'un quart de seconde, le zoom devient continu et fluide.
 
 [zoom continu.webm](https://github.com/user-attachments/assets/3b0a320a-1d8d-4643-a0cc-fe3cca1ba2c1)
 
-# ✨ **Fonctionnalités**
-
-### **Comparaison multimode:**
-
-Affichez deux images simultanément pour détecter les moindres différences.
-
-### **Zoom interactif et réinitialisation:**
-
-Explorez les détails grâce à la fonction de zoom intégrée via les boutons + et -. Un bouton « Réinitialiser » apparaît automatiquement pour revenir à l'affichage initial.
-* Vous pouvez utiliser également la mollette de la souris pour zoomer et dézoomer. 
-* Vous pouvez également double cliquer sur des zones de la comparaison. Cela a pour fonction de zoomer de moitié sur la zone cliquée. Double clic et équivalent à "Réinitialiser la vue".
+- zoom x10 rapide
 
 <img src="https://github.com/user-attachments/assets/9fd48258-11de-4d1e-988f-cddd47875523"
      alt="image"
      width="100%"
      height="auto">
-
-* Un appuie long sur les boutons + et - permet également de zoomer et dézoomer de manière fluide.
 
 ### **Le panneau d'ajustement de l'image AVANT:**
 
