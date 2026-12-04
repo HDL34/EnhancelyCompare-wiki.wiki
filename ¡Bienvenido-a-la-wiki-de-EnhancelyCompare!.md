@@ -287,9 +287,9 @@ Sus destinatarios:
 
 ---
 
-## 10. Historial
+## 10. El historial (barra lateral)
 
-Busca y edita tus comparaciones usando el historial en la barra lateral.
+Abra la barra lateral con la flecha en el borde izquierdo. Cada comparación generada se guarda allí **automáticamente**, **únicamente en su navegador**.
 
 <img src="https://github.com/user-attachments/assets/33ed03fd-9de1-4e8e-8da2-7802ed67d7ae" alt="image" style="max-width: 100%; height: auto;">
 
