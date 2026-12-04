@@ -44,6 +44,8 @@ EnhancelyCompare ist ein leichtgewichtiges und intuitives Web-Tool zum Gegenübe
 
 ---
 
+# ✨ **Funktionen**
+
 ## 1. Erste Schritte in 1 Minute
 
 1. Öffnen Sie die Anwendung in Ihrem Browser (PC, Smartphone oder Tablet).
@@ -161,27 +163,16 @@ Der Zoom gilt für **beide Bilder gleichzeitig**, um exakt denselben Bereich zu 
 | Schneller 10x-Zoom | Doppelklick auf einen Punkt (erneuter Doppelklick = zurück zu 1x) | Doppeltipp auf einen Punkt (erneuter Doppeltipp = zurück zu 1x) |
 | Alles zurücksetzen | Schaltfläche **Ansicht zurücksetzen** (erscheint, wenn gezoomt oder verschoben wurde) | ebenso |
 
-Ein einfacher Klick auf **+** oder **-** zoomt um 50 %. Wird die Taste länger als eine Viertelsekunde gedrückt gehalten, wird der Zoom kontinuierlich und flüssig.
+- Ein einfacher Klick auf **+** oder **-** zoomt um 50 %. Wird die Taste länger als eine Viertelsekunde gedrückt gehalten, wird der Zoom kontinuierlich und flüssig.
 
 [zoom continu.webm](https://github.com/user-attachments/assets/3b0a320a-1d8d-4643-a0cc-fe3cca1ba2c1)
 
-# ✨ **Funktionen**
-
-### **Multimodaler Vergleich:**
-Zeigen Sie zwei Bilder gleichzeitig an, um kleinste Unterschiede zu erkennen.
-
-### **Interaktiver Zoom und Zurücksetzen:**
-
-Erkunden Sie Details mit der integrierten Zoomfunktion über die Schaltflächen + und -. Eine Schaltfläche „Zurücksetzen“ erscheint automatisch, um zur ursprünglichen Ansicht zurückzukehren.
-* Sie können auch das Mausrad zum Hinein- und Herauszoomen verwenden.
-* Sie können auch auf Bereiche des Vergleichs doppelklicken. Dadurch wird zur Hälfte auf den angeklickten Bereich gezoomt. Ein Doppelklick entspricht „Ansicht zurücksetzen“.
+- Schneller 10x-Zoom
 
 <img src="https://github.com/user-attachments/assets/109d017e-fe27-4110-af55-a5bed2afc7b2"
      alt="image"
      width="100%"
      height="auto">
-
-* Ein langes Drücken der Tasten + und - ermöglicht ebenfalls ein flüssiges Hinein- und Herauszoomen.
 
 ### **Anpassungspanel für das VORHER-Bild:**
 
