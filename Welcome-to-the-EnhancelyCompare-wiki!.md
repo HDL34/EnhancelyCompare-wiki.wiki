@@ -299,7 +299,19 @@ Open the sidebar with the arrow on the left edge. Every generated comparison is 
 
 <br>
 
-You can delete, copy, or pin each comparison individually, or remove everything using the red "Delete all" button (which clears the entire list). The complete history can also be imported and exported in JSON format.
+### What each card shows
+
+Thumbnail, title (in your language), photo capture date (if present in its EXIF metadata), resolution, format, and file size of each image, creation date (with the label "modified" if you edited it).
+
+### Actions
+
+| Action | How |
+| --- | --- |
+| **Open** a comparison | Click the card |
+| **Pin** (stays at the top of the list) | Hover over the card and click the pin |
+| **Duplicate** | Copy icon: creates a copy right below the original |
+| **Delete** | Trash icon |
+| **Delete all** | Red button at the top of the sidebar (with confirmation) |
 
 <img src="https://github.com/user-attachments/assets/9386456a-8fc9-4747-a4c4-5c038e13aa25" style="max-width: 100%; height: auto;">
 
