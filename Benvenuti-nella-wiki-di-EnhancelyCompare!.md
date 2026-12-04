@@ -147,6 +147,22 @@ Buono a sapersi: l'immagine PRIMA viene mostrata **pixel per pixel** (utile per 
 
 ---
 
+## 6. Zoom e spostamento
+
+Lo zoom si applica a **entrambe le immagini contemporaneamente**, per confrontare esattamente la stessa area. Va da 1x a **40x**.
+
+| Azione | PC (mouse) | Smartphone / tablet |
+| --- | --- | --- |
+| Ingrandire / ridurre | Rotellina oppure pulsanti **+** e **-** | Pizzico a due dita oppure pulsanti **+** e **-** |
+| Zoom continuo | Tenere premuto un pulsante **+** o **-** | Tenere premuto un pulsante **+** o **-** |
+| Spostarsi | Trascinare con il tasto sinistro | Trascinare con un dito |
+| Zoom 10x rapido | Doppio clic su un punto (nuovo doppio clic = ritorno a 1x) | Doppio tocco su un punto (nuovo doppio tocco = ritorno a 1x) |
+| Reimpostare tutto | Pulsante **Reimposta vista** (appare quando hai ingrandito o spostato) | idem |
+
+Un singolo clic su **+** o **-** ingrandisce o riduce del 50%. Se tenuto premuto per più di un quarto di secondo, lo zoom diventa continuo e fluido.
+
+[zoom continu.webm](https://github.com/user-attachments/assets/3b0a320a-1d8d-4643-a0cc-fe3cca1ba2c1)
+
 # ✨ **Funzionalità**
 
 ### **Confronto multimodale:**
