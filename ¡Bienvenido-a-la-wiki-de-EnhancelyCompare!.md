@@ -44,6 +44,8 @@ EnhancelyCompare es una herramienta web ligera e intuitiva para comparar dos im�
 
 ---
 
+# ✨ **Funcionalidades**
+
 ## 1. Primeros pasos en 1 minuto
 
 1. Abra la aplicación en su navegador (PC, smartphone o tableta).
@@ -161,27 +163,16 @@ El zoom se aplica a **ambas imágenes a la vez**, para comparar exactamente la m
 | Zoom 10x rápido | Doble clic en un punto (otro doble clic = volver a 1x) | Doble toque en un punto (otro doble toque = volver a 1x) |
 | Restablecer todo | Botón **Restablecer vista** (aparece al acercar o desplazar) | ídem |
 
-Un solo clic en **+** o **-** acerca o aleja un 50%. Si se mantiene pulsado más de un cuarto de segundo, el zoom se vuelve continuo y fluido.
+- Un solo clic en **+** o **-** acerca o aleja un 50%. Si se mantiene pulsado más de un cuarto de segundo, el zoom se vuelve continuo y fluido.
 
 [zoom continu.webm](https://github.com/user-attachments/assets/3b0a320a-1d8d-4643-a0cc-fe3cca1ba2c1)
 
-# ✨ **Funcionalidades**
-
-### **Comparación multimodo:**
-Visualice dos imágenes simultáneamente para detectar las diferencias más sutiles.
-
-### **Zoom interactivo y restablecimiento:**
-
-Explora los detalles gracias a la función de zoom integrada mediante los botones + y -. Un botón «Restablecer» aparece automáticamente para volver a la vista inicial.
-* También puedes usar la rueda del ratón para acercar y alejar.
-* También puedes hacer doble clic en zonas de la comparación. Esto tiene la función de acercar a la mitad en la zona clicada. El doble clic equivale a «Restablecer vista».
+- Zoom 10x rápido
 
 <img src="https://github.com/user-attachments/assets/9507cf4b-9e5f-46a6-a0ee-09e0a2566ff1"
      alt="image"
      width="100%"
      height="auto">
-
-* Una pulsación larga en los botones + y - también permite acercar y alejar de forma fluida.
 
 ### **Panel de ajuste de la imagen ANTES:**
 
