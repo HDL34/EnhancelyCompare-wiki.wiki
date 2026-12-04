@@ -287,9 +287,9 @@ Ihre Empfänger:
 
 ---
 
-## 10. Verlauf
+## 10. Der Verlauf (Seitenleiste)
 
-Suchen und bearbeiten Sie Ihre Vergleiche mithilfe des Verlaufs in der Seitenleiste.
+Öffnen Sie die Seitenleiste mit dem Pfeil am linken Rand. Jeder erstellte Vergleich wird dort **automatisch** und **ausschließlich in Ihrem Browser** gespeichert.
 
 <img src="https://github.com/user-attachments/assets/9c200996-6cc8-43cb-b7c5-cfc8106ceb3b" alt="image" style="max-width: 100%; height: auto;">
 
