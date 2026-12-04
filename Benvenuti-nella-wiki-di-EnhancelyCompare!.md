@@ -173,7 +173,7 @@ Lo zoom si applica a **entrambe le immagini contemporaneamente**, per confrontar
      width="100%"
      height="auto">
 
-### **Pannello di regolazione dell'immagine PRIMA:**
+## 7. Pannello di regolazione dell'immagine PRIMA:
 
 Quando le due immagini non sono perfettamente sovrapposte (inquadratura o dimensioni leggermente diverse), questo pannello consente di **riallineare l'immagine PRIMA** rispetto all'immagine DOPO.
 
