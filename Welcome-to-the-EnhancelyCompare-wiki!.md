@@ -174,7 +174,7 @@ Zooming applies to **both images at once**, to compare the exact same area. It r
      width="100%"
      height="auto">
 
-### **BEFORE image adjustment panel:**
+## 7. BEFORE image adjustment panel:
 
 When your two images are not perfectly aligned (slightly different framing or size), this panel lets you **align the BEFORE image** to the AFTER image.
 
