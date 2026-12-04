@@ -72,8 +72,17 @@ Das **Modus**-Menü im Erstellungspanel bietet zwei Möglichkeiten, Ihre Bilder 
 ### Modus 1 - Datei hochladen (Standard)
 
 1. Klicken Sie auf **Durchsuchen (VORHER)** oder **ziehen Sie eine Datei per Drag-and-drop** auf die Schaltfläche.
+
+<img src="https://github.com/user-attachments/assets/bc662a64-12c7-4dbc-bd6d-fd11c77bb028" alt="image" style="max-width: 100%; height: auto;">
+
 2. Gehen Sie für **NACHHER** genauso vor.
+
+<img src="https://github.com/user-attachments/assets/3a58aba0-b4f5-4d5d-aa1c-df9c35e545d2" alt="image" style="max-width: 100%; height: auto;">
+
 3. Der Dateiname erscheint in einem Badge. Das rote **x** bricht die Auswahl ab. Ist der Name zu lang, wird er mit „...“ gekürzt: Bewegen Sie den Mauszeiger darüber (Maus) oder tippen Sie darauf (Touchscreen), um ihn vollständig zu lesen.
+
+<img src="https://github.com/user-attachments/assets/3303ec3d-eeb1-42fc-8f23-bc72188dd0b33" alt="image" />
+
 4. Klicken Sie auf **Upload bestätigen**. Das Bild wird in WebP komprimiert und anschließend auf den Hoster ImgBB hochgeladen. Während der Komprimierung und des Uploads auf den Hoster wird ein Fortschrittsbalken angezeigt.
 
 Gut zu wissen:
