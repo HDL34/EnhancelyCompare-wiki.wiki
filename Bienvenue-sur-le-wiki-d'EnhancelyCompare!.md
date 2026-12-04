@@ -288,9 +288,9 @@ Vos destinataires:
 
 ---
 
-## 10. Historique
+## 10. L'historique (barre latérale)
 
-Recherchez et modifiez vos comparaisons grâce à l'historique accessible depuis la barre latérale.
+Ouvrez la barre latérale avec la flèche sur le bord gauche. Chaque comparaison générée y est enregistrée **automatiquement**, **uniquement dans votre navigateur**.
 
 <img src="https://github.com/user-attachments/assets/d9a11381-99ca-4a16-b29a-a369e4088e72" alt="image" style="max-width: 100%; height: auto;">
 
