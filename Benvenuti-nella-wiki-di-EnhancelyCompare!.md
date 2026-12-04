@@ -2,7 +2,12 @@
 
 **Confronta due immagini con un cursore prima/dopo, ingrandisci fino al singolo pixel e condividi il risultato con un semplice link.**
 
-EnhancelyCompare è uno strumento web leggero e intuitivo per confrontare due immagini affiancate a partire da link diretti. Consente un'analisi visiva precisa grazie alle sue funzioni di zoom, offre temi chiaro e scuro, e alterna tra l'incolla di link e il caricamento diretto di file dall'interfaccia. È stato sviluppato con l'aiuto di Google Gemini e Claude (Sonnet 4.6, poi Sonnet 5 per il pannello di regolazione multi-rapporto). Ora Claude AI è diventato il mio strumento di programmazione numero uno per continuare a migliorare il comparatore di immagini.
+Applicazione online: <https://enhancelycompare.pages.dev>
+
+- Video tutorial: <https://www.youtube.com/watch?v=KWQblJgHV18>
+- Autore: Harald de Luca
+
+EnhancelyCompare è uno strumento web leggero e intuitivo per confrontare due immagini affiancate. Consente un'analisi visiva precisa grazie allo zoom, offre temi chiaro e scuro e funziona sia su PC sia su smartphone e tablet. L'ho sviluppato con l'aiuto di Google Gemini e poi con Claude Sonnet.
 
 <img src="https://github.com/user-attachments/assets/fdde84fc-f3fd-4dc5-8d35-c0bd5f1a1c7a" alt="image" style="max-width: 100%; height: auto;">
 
