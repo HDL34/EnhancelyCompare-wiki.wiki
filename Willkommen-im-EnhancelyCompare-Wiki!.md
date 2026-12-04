@@ -299,7 +299,19 @@ Ihre Empfänger:
 
 <br>
 
-Sie können jeden Vergleich einzeln löschen, kopieren oder anheften – oder aber alles über die rote Schaltfläche „Alles löschen“ entfernen (wodurch die gesamte Liste gelöscht wird). Zudem lässt sich der vollständige Verlauf im JSON-Format importieren und exportieren.
+### Was jede Karte anzeigt
+
+Miniaturansicht, Titel (in Ihrer Sprache), Aufnahmedatum des Fotos (falls in den EXIF-Metadaten vorhanden), Auflösung, Format und Dateigröße jedes Bildes, Erstellungsdatum (mit dem Hinweis „geändert“, falls Sie es bearbeitet haben).
+
+### Aktionen
+
+| Aktion | Wie |
+| --- | --- |
+| Einen Vergleich **öffnen** | Auf die Karte klicken |
+| **Anheften** (bleibt oben in der Liste) | Mit der Maus über die Karte fahren und auf die Stecknadel klicken |
+| **Duplizieren** | Kopiersymbol: Erstellt eine Kopie direkt unter dem Original |
+| **Löschen** | Papierkorbsymbol |
+| **Alle löschen** | Rote Schaltfläche oben in der Leiste (mit Bestätigung) |
 
 <img src="https://github.com/user-attachments/assets/8c9514c9-1355-4e82-a8ea-1272c290135d" alt="image" style="max-width: 100%; height: auto;">
 
