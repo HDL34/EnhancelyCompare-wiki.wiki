@@ -71,8 +71,17 @@ Il menu **Modalità** nel pannello di creazione offre due modi per aggiungere le
 ### Modalità 1 - Carica un file (predefinita)
 
 1. Fai clic su **Sfoglia (PRIMA)** o **trascina e rilascia** un file sul pulsante.
+
+<img src="https://github.com/user-attachments/assets/20f49bd7-6884-451d-be7d-46f4f8ecc4cb" alt="image" style="max-width: 100%; height: auto;">
+
 2. Fai lo stesso per **DOPO**.
+
+<img src="https://github.com/user-attachments/assets/9e574f45-f034-4306-a8a4-185bc6f5bdf2" alt="image" style="max-width: 100%; height: auto;">
+
 3. Il nome del file appare in un badge. La **x** rossa annulla la scelta. Se il nome è troppo lungo, viene troncato con «...»: passa sopra il cursore (mouse) o tocca (touchscreen) per leggerlo per intero.
+
+<img src="https://github.com/user-attachments/assets/3303ec3d-eeb1-42fc-8f23-bc72188dd0b33" alt="image" style="max-width: 100%; height: auto;">
+
 4. Fai clic su **Conferma caricamento**. L'immagine viene compressa in WebP e poi inviata sull'host ImgBB. Una barra di avanzamento viene mostrata durante la compressione e durante l'invio sull'host.
 
 Da sapere:
