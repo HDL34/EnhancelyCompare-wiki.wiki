@@ -319,20 +319,6 @@ Im Auswahlmodus können Sie Historien-Einträge verschieben – entweder einzeln
      width="36%"
      height="auto">
 
-### **Link-Umkehrung:**
-
-Falls Sie versehentlich Links oder Bilder umgekehrt haben, keine Panik! Sie müssen nicht von vorne beginnen. Mit der Umkehr-Schaltfläche können Sie die Links oder Bilder korrigieren. Nach dem Anklicken wird der Viewport automatisch aktualisiert.
-
-<img src="https://github.com/user-attachments/assets/deddff8e-bcb9-4e93-8809-9b1b7e41e18b" alt="image" style="max-width: 100%; height: auto;">
-
-<br>
-
-Der Bildvergleich ist nun korrekt.
-
-<img src="https://github.com/user-attachments/assets/4f3ba6d7-66f0-438f-8556-408a572e9fbd" alt="image" style="max-width: 100%; height: auto;">
-
-<br>
-
 ### **Bearbeitungsmodus:**
 
 Wenn Sie einen Vergleich über die erstellten Einträge öffnen, erscheint die Schaltfläche „Bearbeitungsmodus beenden“. Sie müssen die Seite also nicht neu laden, um den aktuell angezeigten Vergleich zu verlassen.
