@@ -81,7 +81,7 @@ Das **Modus**-Menü im Erstellungspanel bietet zwei Möglichkeiten, Ihre Bilder 
 
 3. Der Dateiname erscheint in einem Badge. Das rote **x** bricht die Auswahl ab. Ist der Name zu lang, wird er mit „...“ gekürzt: Bewegen Sie den Mauszeiger darüber (Maus) oder tippen Sie darauf (Touchscreen), um ihn vollständig zu lesen.
 
-<img src="https://github.com/user-attachments/assets/3303ec3d-eeb1-42fc-8f23-bc72188dd0b33" alt="image" />
+<img src="https://github.com/user-attachments/assets/3303ec3d-eeb1-42fc-8f23-bc72188dd0b33" alt="image" style="max-width: 100%; height: auto;">
 
 4. Klicken Sie auf **Upload bestätigen**. Das Bild wird in WebP komprimiert und anschließend auf den Hoster ImgBB hochgeladen. Während der Komprimierung und des Uploads auf den Hoster wird ein Fortschrittsbalken angezeigt.
 
