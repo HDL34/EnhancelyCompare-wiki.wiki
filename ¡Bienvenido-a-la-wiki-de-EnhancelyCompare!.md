@@ -174,7 +174,7 @@ El zoom se aplica a **ambas imágenes a la vez**, para comparar exactamente la m
      width="100%"
      height="auto">
 
-### **Panel de ajuste de la imagen ANTES:**
+## 7. Panel de ajuste de la imagen ANTES:
 
 Cuando sus dos imágenes no están perfectamente superpuestas (encuadre o tamaño ligeramente distintos), este panel permite **alinear la imagen ANTES** con la imagen DESPUÉS.
 
