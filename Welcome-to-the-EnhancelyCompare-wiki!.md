@@ -1,5 +1,7 @@
 <h1 align="center"><b>EnhancelyCompare - User Manual</b></h1>
 
+**Compare two images with a before/after slider, zoom in down to the pixel, and share the result with a simple link.**
+
 EnhancelyCompare is a lightweight and intuitive web tool for comparing two images side by side from direct links. It enables precise visual analysis thanks to its zoom functions, offers light and dark themes, and switches between pasting links and uploading files directly from the interface. It was built with the help of Google Gemini and Claude (Sonnet 4.6, then Sonnet 5 for the multi-ratio adjustment panel). Claude AI has now become my number one coding tool for continuing to improve the image comparator.
 
 <img src="https://github.com/user-attachments/assets/28d19e27-8caa-4b19-acc7-bbbd2af1cd52" alt="image" style="max-width: 100%; height: auto;">
