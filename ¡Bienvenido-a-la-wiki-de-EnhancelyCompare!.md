@@ -65,6 +65,32 @@ Eso es todo. El resto de este manual detalla cada función.
 
 ---
 
+## 3. Añadir sus dos imágenes
+
+El menú **Modo** del panel de creación ofrece dos formas de añadir sus imágenes.
+
+### Modo 1 - Subir un archivo (por defecto)
+
+1. Haga clic en **Examinar (ANTES)** o **arrastre y suelte** un archivo sobre el botón.
+2. Haga lo mismo para **DESPUÉS**.
+3. El nombre del archivo aparece en una insignia. La **x** roja cancela la selección. Si el nombre es demasiado largo, se corta con «...»: pase el cursor por encima (ratón) o tóquelo (pantalla táctil) para leerlo completo.
+4. Haga clic en **Confirmar subida**. La imagen se comprime en WebP y luego se envía al alojamiento ImgBB. Se muestra una barra de progreso durante la compresión y durante el envío al alojamiento.
+
+A tener en cuenta:
+
+- Formatos aceptados: JPEG, PNG, WebP, GIF, AVIF.
+- Tamaño máximo por archivo: **60 MB**. La imagen se comprime antes de enviarse, haciendo que un PNG pesado sea mucho más ligero.
+- Los dos archivos no son obligatorios al mismo tiempo: puede enviar solo uno de los dos y conservar el enlace existente del otro.
+- Si la vista previa de comparación no se muestra, no hace falta volver a enviar los archivos. Los enlaces ya están creados. Basta con pasar al Modo 2 - Pegar enlaces (URL). Verá los enlaces directos. Entonces solo tiene que hacer clic en **Generar vista** para que aparezca la comparación.
+
+### Modo 2 - Pegar enlaces (URL)
+
+Si sus imágenes ya están en línea, cambie el menú a **Pegar enlaces URL** y luego pegue un enlace en cada campo.
+
+- Utilice **enlaces directos**, es decir, que terminen con la extensión de la imagen (`.png`, `.jpg`, `.jpeg`, `.webp`...).
+- Los alojamientos recomendados se muestran en forma de logotipos (Zupimages, Freeimage, Goopics, Imgur, Postimages, ImgBB). Haga clic en un logotipo para abrir el sitio, suba allí su imagen y luego copie el enlace directo.
+- Los enlaces de **Google Drive** (uso compartido público) y las páginas de **Imgur** también se reconocen y convierten automáticamente. Sin un enlace directo, la comparación no puede generarse.
+
 # ✨ **Funcionalidades**
 
 ### **Comparación multimodo:**
