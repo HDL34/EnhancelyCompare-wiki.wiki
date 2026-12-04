@@ -95,7 +95,7 @@ Le menu **Mode** du panneau de création propose deux façons d'ajouter vos imag
 
 4. Cliquez sur **Valider le transfert**. L'image est compressée en WebP puis envoyée sur l'hébergeur ImgBB. Une barre de progression s'affiche au moment de la compression et au moment de l'envoie sur l'hébergeur.
 
-À savoir :
+À savoir:
 
 - Formats acceptés : JPEG, PNG, WebP, GIF, AVIF.
 - Taille maximale par fichier : **60 Mo**. L'image est compressée avant l'envoi, un gros PNG devient bien plus léger.
@@ -142,7 +142,7 @@ Cinq champs de titre existent : français, anglais, allemand, italien, espagnol.
 
 Cliquez sur **Générer la vue** (ou **Valider le transfert** en mode fichier). Un cercle de chargement apparaît, puis la comparaison s'affiche et une nouvelle entrée est ajoutée à l'historique.
 
-Dans la zone de comparaison :
+Dans la zone de comparaison:
 
 - L'étiquette **Avant** est à gauche, **Après** à droite.
 - **Faites glisser le cercle blanc** (le curseur) vers la gauche ou la droite pour révéler l'une ou l'autre image.
@@ -251,7 +251,7 @@ Juste sous le titre du panneau se trouve un petit **verrou** (une glissière). P
 
 Méthode conseillée: dégrossissez avec l'ajustement direct, puis affinez avec les curseurs et les valeurs tapées.
 
-## Plein écran
+## 8. Plein écran
 
 Le bouton carré en bas à droite de la zone de comparaison passe en **plein écran** (et en sort). Vous pouvez aussi sortir avec la touche **Échap**.
 
