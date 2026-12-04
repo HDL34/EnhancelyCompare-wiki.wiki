@@ -248,6 +248,8 @@ Justo debajo del título del panel hay un pequeño **bloqueo** (un interruptor d
 
 A la derecha del control deslizante, el zoom y el desplazamiento siguen siendo los de la comparación completa. El bloqueo **vuelve automáticamente a «bloqueado»** al cerrar el panel, para evitar desplazamientos accidentales si olvida volver a bloquearlo. Pase el cursor sobre el bloqueo para leer su estado.
 
+[Prueba del nuevo botón de bloqueo.webm](https://github.com/user-attachments/assets/431b4fac-840f-4514-8499-1cd606ab0891)
+
 Método recomendado: haga un ajuste aproximado con el ajuste directo y luego afine con los controles deslizantes y los valores introducidos.
 
 ## 8. Pantalla completa
