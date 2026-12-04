@@ -149,6 +149,22 @@ Conviene saber: la imagen ANTES se muestra **píxel por píxel** (útil para eva
 
 ---
 
+## 6. Acercar y desplazarse
+
+El zoom se aplica a **ambas imágenes a la vez**, para comparar exactamente la misma zona. Va de 1x a **40x**.
+
+| Acción | PC (ratón) | Smartphone / tableta |
+| --- | --- | --- |
+| Acercar / alejar | Rueda o botones **+** y **-** | Pellizcar con dos dedos o botones **+** y **-** |
+| Zoom continuo | Mantener pulsado un botón **+** o **-** | Mantener pulsado un botón **+** o **-** |
+| Desplazarse | Arrastrar con el botón izquierdo | Arrastrar con un dedo |
+| Zoom 10x rápido | Doble clic en un punto (otro doble clic = volver a 1x) | Doble toque en un punto (otro doble toque = volver a 1x) |
+| Restablecer todo | Botón **Restablecer vista** (aparece al acercar o desplazar) | ídem |
+
+Un solo clic en **+** o **-** acerca o aleja un 50%. Si se mantiene pulsado más de un cuarto de segundo, el zoom se vuelve continuo y fluido.
+
+[zoom continu.webm](https://github.com/user-attachments/assets/3b0a320a-1d8d-4643-a0cc-fe3cca1ba2c1)
+
 # ✨ **Funcionalidades**
 
 ### **Comparación multimodo:**
