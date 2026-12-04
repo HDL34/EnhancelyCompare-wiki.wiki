@@ -248,6 +248,8 @@ Right below the panel title is a small **lock** (a toggle slider). By default it
 
 To the right of the slider, zooming and panning remain those of the entire comparison. The lock **automatically resets to "locked"** when you close the panel, to prevent accidental shifts if you forget to lock it again. Hover over the lock to read its state.
 
+[Testing the new lock button.webm](https://github.com/user-attachments/assets/13100ed2-79d8-41e9-ae54-3253d710336c)
+
 Recommended workflow: do a rough alignment with direct adjustment, then refine with the sliders and typed values.
 
 ## 8. Fullscreen
