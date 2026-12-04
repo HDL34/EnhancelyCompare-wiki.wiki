@@ -16,6 +16,27 @@ EnhancelyCompare is a lightweight and intuitive web tool for comparing two image
 
 <img src="https://github.com/user-attachments/assets/261db926-86a6-4e27-a890-13d2b38216af" alt="image" style="max-width: 100%; height: auto;">
 
+---
+
+## Table of Contents
+
+1. Getting started in 1 minute
+2. Exploring the screen
+3. Adding your two images
+4. Giving a title (automatically translated)
+5. Displaying the comparison
+6. Zooming and panning
+7. The BEFORE image adjustment panel
+8. Fullscreen
+9. Sharing your comparison
+10. History (sidebar)
+11. Backing up and restoring your history
+12. Language and theme
+13. Frequently asked questions and troubleshooting
+14. Gesture cheat sheet
+
+---
+
 # ✨ **Features**
 
 ### **Multimode Comparison:**
