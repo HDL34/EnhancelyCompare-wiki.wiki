@@ -250,7 +250,7 @@ Rechts vom Schieberegler bleiben Zoom und Verschiebung die des gesamten Vergleic
 
 Empfohlene Methode: Grobausrichtung mit der direkten Anpassung vornehmen, danach mit den Schiebereglern und eingegebenen Werten verfeinern.
 
-## Vollbild
+## 8. Vollbild
 
 Die quadratische Schaltfläche unten rechts im Vergleichsbereich wechselt in den **Vollbildmodus** (und beendet ihn wieder). Sie können den Modus auch mit der **Esc**-Taste beenden.
 
