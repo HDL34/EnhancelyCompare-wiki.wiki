@@ -65,6 +65,32 @@ Das ist alles. Der Rest dieses Handbuchs erläutert jede Funktion im Detail.
 
 ---
 
+## 3. Ihre beiden Bilder hinzufügen
+
+Das **Modus**-Menü im Erstellungspanel bietet zwei Möglichkeiten, Ihre Bilder hinzuzufügen.
+
+### Modus 1 - Datei hochladen (Standard)
+
+1. Klicken Sie auf **Durchsuchen (VORHER)** oder **ziehen Sie eine Datei per Drag-and-drop** auf die Schaltfläche.
+2. Gehen Sie für **NACHHER** genauso vor.
+3. Der Dateiname erscheint in einem Badge. Das rote **x** bricht die Auswahl ab. Ist der Name zu lang, wird er mit „...“ gekürzt: Bewegen Sie den Mauszeiger darüber (Maus) oder tippen Sie darauf (Touchscreen), um ihn vollständig zu lesen.
+4. Klicken Sie auf **Upload bestätigen**. Das Bild wird in WebP komprimiert und anschließend auf den Hoster ImgBB hochgeladen. Während der Komprimierung und des Uploads auf den Hoster wird ein Fortschrittsbalken angezeigt.
+
+Gut zu wissen:
+
+- Unterstützte Formate: JPEG, PNG, WebP, GIF, AVIF.
+- Maximale Größe pro Datei: **60 MB**. Das Bild wird vor dem Hochladen komprimiert, wodurch eine große PNG-Datei deutlich leichter wird.
+- Beide Dateien sind nicht gleichzeitig erforderlich: Sie können nur eine der beiden hochladen und den vorhandenen Link für die andere beibehalten.
+- Wenn die Vergleichsvorschau nicht angezeigt wird, müssen die Dateien nicht erneut hochgeladen werden. Die Links sind bereits erstellt. Wechseln Sie einfach in Modus 2 - Links einfügen (URL). Dort sehen Sie die Direktlinks. Klicken Sie dann einfach auf **Ansicht generieren**, um den Vergleich anzuzeigen.
+
+### Modus 2 - Links einfügen (URL)
+
+Wenn Ihre Bilder bereits online sind, stellen Sie das Menü auf **URL-Links einfügen** und fügen Sie in jedes Feld einen Link ein.
+
+- Verwenden Sie **Direktlinks**, also Links, die auf die Bilddateiendung enden (`.png`, `.jpg`, `.jpeg`, `.webp` usw.).
+- Empfohlene Hoster werden als Logos angeboten (Zupimages, Freeimage, Goopics, Imgur, Postimages, ImgBB). Klicken Sie auf ein Logo, um die Website zu öffnen, laden Sie dort Ihr Bild hoch und kopieren Sie dann den Direktlink.
+- **Google-Drive**-Links (öffentliche Freigabe) und **Imgur**-Seiten werden ebenfalls automatisch erkannt und umgewandelt. Ohne Direktlink kann der Vergleich nicht generiert werden.
+
 # ✨ **Funktionen**
 
 ### **Multimodaler Vergleich:**
