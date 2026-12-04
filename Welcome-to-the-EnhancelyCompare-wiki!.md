@@ -72,8 +72,17 @@ The **Mode** menu in the creation panel offers two ways to add your images.
 ### Mode 1 - Upload a file (default)
 
 1. Click **Browse (BEFORE)** or **drag and drop** a file onto the button.
+
+<img src="https://github.com/user-attachments/assets/db869eb6-e178-4836-8bf5-54c5c2e1bd68" alt="image" style="max-width: 100%; height: auto;">
+
 2. Do the same for **AFTER**.
+
+<img src="https://github.com/user-attachments/assets/0215d322-a0a4-4ac7-850a-4cbe9395d82f" alt="image" style="max-width: 100%; height: auto;">
+
 3. The file name appears inside a badge. The red **x** cancels the selection. If the name is too long, it is truncated with "...": hover over it (mouse) or tap it (touchscreen) to read it in full.
+
+<img src="https://github.com/user-attachments/assets/0e1e9642-3abe-4c97-8ff9-e5160f2cb4ff" alt="image" style="max-width: 100%; height: auto;">
+
 4. Click **Confirm upload**. The image is compressed to WebP and then uploaded to the ImgBB host. A progress bar appears during compression and during upload to the host.
 
 Good to know:
