@@ -270,7 +270,7 @@ The square button in the bottom-right corner of the comparison area enters (and 
 
 ---
 
-## Share your comparison
+## 9. Share your comparison
 
 1. Make sure the BEFORE and AFTER fields are filled in (links or already uploaded files).
 2. Click **Copy share link**. The message "Link copied!" confirms the copy.
