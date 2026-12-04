@@ -37,6 +37,34 @@ EnhancelyCompare is a lightweight and intuitive web tool for comparing two image
 
 ---
 
+## 1. Getting started in 1 minute
+
+1. Open the application in your browser (PC, smartphone, or tablet).
+2. Click **Browse (BEFORE)** and choose your first image, then **Browse (AFTER)** for the second.
+3. Click **Confirm upload**.
+4. Drag the white slider in the middle of the image to compare.
+5. Click **Copy share link** to send the comparison to someone.
+
+That's it. The rest of this manual details each feature.
+
+> Video: a tutorial shows how to get direct links from image hosts: <https://www.youtube.com/watch?v=KWQblJgHV18>
+
+---
+
+## 2. Exploring the screen
+
+| Area | Role |
+| --- | --- |
+| **Header** (at the top) | Application name (click = return to home), PayPal donation link, language selector, light/dark theme toggle |
+| **Sidebar** (on the left, collapsed) | Your comparison history. Open it with the arrow in the middle of the left edge |
+| **Creation panel** (at the top of the page) | Titles, import mode selection, BEFORE/AFTER fields, generation and sharing buttons |
+| **Comparison area** (in the center) | Both images, the slider, zoom and fullscreen buttons |
+| **Footer** | Link to the GitHub wiki, credits, visit counter |
+
+> When you open a **shared link**, only the comparison is displayed: the sidebar, creation panel, and adjustment panel are hidden.
+
+---
+
 # ✨ **Features**
 
 ### **Multimode Comparison:**
