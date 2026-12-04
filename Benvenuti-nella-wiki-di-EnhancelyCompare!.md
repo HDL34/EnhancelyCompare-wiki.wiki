@@ -298,7 +298,19 @@ Apri la barra laterale con la freccia sul bordo sinistro. Ogni confronto generat
 
 <br>
 
-È possibile eliminare, copiare o aggiungere ai preferiti ogni singolo confronto, oppure rimuovere tutto tramite il pulsante rosso «Elimina tutto» (l'intero elenco verrà così cancellato). L'intera cronologia può inoltre essere importata ed esportata in formato JSON.
+### Cosa mostra ogni scheda
+
+Miniatura, titolo (nella tua lingua), data di scatto della foto (se presente nei metadati EXIF), risoluzione, formato e peso di ciascuna immagine, data di creazione (con la dicitura «modificata» se l'hai modificata).
+
+### Azioni
+
+| Azione | Come |
+| --- | --- |
+| **Aprire** un confronto | Fare clic sulla scheda |
+| **Fissare** (resta in cima all'elenco) | Passare il cursore sulla scheda e fare clic sulla puntina |
+| **Duplicare** | Icona di copia: crea una copia subito sotto l'originale |
+| **Eliminare** | Icona del cestino |
+| **Elimina tutto** | Pulsante rosso in alto nella barra (con conferma) |
 
 <img src="https://github.com/user-attachments/assets/6a97e671-1629-4b18-a238-d6717a86979e" alt="image" style="max-width: 100%; height: auto;">
 
