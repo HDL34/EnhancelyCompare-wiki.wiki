@@ -1,5 +1,5 @@
 
-<h1 align="center"><b>EnhancelyCompare</b></h1>
+<h1 align="center"><b># EnhancelyCompare - Manuel utilisateur</b></h1>
 
 EnhancelyCompare est un outil web léger et intuitif pour comparer deux images côte à côte à partir de liens directs. Il permet une analyse visuelle précise grâce à ses fonctions de zoom, propose des thèmes clair et sombre, et bascule entre saisie de liens et import de fichiers directement depuis l'interface. Il a été développé avec l'aide de Google Gemini et de Claude (Sonnet 4.6, puis Sonnet 5 pour le panneau d'ajustement multi-ratio). Maintenant Claude AI est devenue mon outil de codage N°1 pour continuer à améliorer le comparateur d'image.
 
