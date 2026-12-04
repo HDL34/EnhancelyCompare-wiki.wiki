@@ -247,6 +247,8 @@ Subito sotto il titolo del pannello si trova un piccolo **blocco** (un interrutt
 
 A destra del cursore, lo zoom e lo spostamento restano quelli dell'intero confronto. Il blocco **torna automaticamente su «bloccato»** quando chiudi il pannello, per evitare spostamenti accidentali se dimentichi di ribloccarlo. Passa il cursore sul blocco per leggerne lo stato.
 
+[Test del nuovo pulsante di blocco.webm](https://github.com/user-attachments/assets/c269e403-d343-4a94-876a-4b61c25b8310)
+
 Metodo consigliato: esegui una regolazione grossolana con la regolazione diretta, poi rifinisci con i cursori e i valori digitati.
 
 ## 8. Schermo intero
