@@ -319,20 +319,6 @@ Siempre dentro del modo de selección, puede mover las entradas del historial, y
      width="36%"
      height="auto">
 
-### **Corrección de enlaces:**
-
-Si has invertido enlaces o imágenes por accidente, ¡no te preocupes! No es necesario empezar de nuevo. Hay un botón para corregir la inversión de enlaces o imágenes; al pulsarlo, la ventana se actualiza automáticamente.
-
-<img src="https://github.com/user-attachments/assets/09d90bf0-a8df-40c8-9ac6-f16722e7d51e" alt="imagen" style="max-width: 100%; height: auto;">
-
-<br>
-
-La comparación de imágenes ahora está en el orden correcto.
-
-<img src="https://github.com/user-attachments/assets/d59dfeca-e221-4a1f-8e17-5a6c3419738d" alt="imagen" style="max-width: 100%; height: auto;">
-
-<br>
-
 ### **Modo edición:**
 
 Al abrir una comparación desde las entradas creadas, aparece un botón «Salir del modo edición». De este modo, no es necesario actualizar la página para salir de la comparación que se está visualizando.
