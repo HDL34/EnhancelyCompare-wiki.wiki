@@ -269,7 +269,8 @@ El botón cuadrado en la esquina inferior derecha del área de comparación acti
      height="auto">
 
 ---
-## Compartir su comparación
+
+## 9. Compartir su comparación
 
 1. Compruebe que los campos ANTES y DESPUÉS estén rellenados (enlaces o archivos ya subidos).
 2. Haga clic en **Copiar enlace para compartir**. El mensaje «¡Enlace copiado!» confirma la copia.
@@ -285,7 +286,8 @@ Sus destinatarios:
 > Las imágenes deben permanecer en línea en su dirección: si el proveedor de alojamiento las elimina, el enlace ya no las mostrará.
 
 ---
-### **Historial:**
+
+## 10. Historial
 
 Busca y edita tus comparaciones usando el historial en la barra lateral.
 
