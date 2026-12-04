@@ -98,6 +98,47 @@ Se le tue immagini sono già online, imposta il menu su **Incolla link URL**, po
 - Usa **link diretti**, cioè che terminano con l'estensione dell'immagine (`.png`, `.jpg`, `.jpeg`, `.webp`...).
 - Gli host consigliati sono proposti sotto forma di loghi (Zupimages, Freeimage, Goopics, Imgur, Postimages, ImgBB). Fai clic su un logo per aprire il sito, carica lì la tua immagine, poi copia il link diretto.
 - I link **Google Drive** (condivisione pubblica) e le pagine **Imgur** vengono riconosciuti e convertiti automaticamente. Senza un link diretto, il confronto non può essere generato.
+### Inverti PRIMA e DOPO
+
+Il pulsante con la doppia freccia tra i due campi scambia le due immagini con un clic.
+
+Non serve rifare tutto in caso di ordine errato: il confronto si aggiorna automaticamente.
+
+<img src="https://github.com/user-attachments/assets/fc1f95f5-8497-495d-8049-8bd0327000d4" alt="image" style="max-width: 100%; height: auto;">
+
+<br>
+
+Il confronto è di nuovo nel verso giusto.
+
+<img src="https://github.com/user-attachments/assets/21007649-43cd-48bd-9b8a-ad8e2578772e" alt="image" style="max-width: 100%; height: auto;">
+
+---
+
+## 4. Assegnare un titolo (tradotto automaticamente)
+
+Sono presenti cinque campi per il titolo: francese, inglese, tedesco, italiano, spagnolo.
+
+- Scrivi il titolo in **un solo** campo: in meno di un secondo gli altri quattro vengono **tradotti automaticamente** (traduzione DeepL).
+- Ogni persona vede il titolo nella **propria** lingua.
+- Attenzione: se modifichi un campo in seguito, gli altri quattro vengono **sovrascritti** dalla nuova traduzione, anche se li avevi personalizzati.
+- Una parola isolata viene talvolta tradotta male: preferisci una breve frase.
+- Senza titolo, viene mostrato un titolo predefinito («Confronto immagini»).
+
+---
+
+## 5. Mostrare il confronto
+
+Fai clic su **Genera vista** (oppure **Conferma caricamento** in modalità file). Compare un indicatore di caricamento, poi viene mostrato il confronto e una nuova voce viene aggiunta alla cronologia.
+
+Nell'area di confronto:
+
+- L'etichetta **Prima** è a sinistra, **Dopo** a destra.
+- **Trascina il cerchio bianco** (il cursore) verso sinistra o verso destra per rivelare l'una o l'altra immagine.
+- Puoi afferrarlo in qualsiasi punto lungo la sua barra verticale, sia con il mouse sia con il tocco.
+
+Buono a sapersi: l'immagine PRIMA viene mostrata **pixel per pixel** (utile per valutare la bassa risoluzione), mentre l'immagine DOPO viene **levigata** per una resa nitida anche con forte zoom.
+
+---
 
 # ✨ **Funzionalità**
 
