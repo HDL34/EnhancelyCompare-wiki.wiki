@@ -43,6 +43,9 @@ EnhancelyCompare è uno strumento web leggero e intuitivo per confrontare due im
 14. Promemoria dei gesti
 
 ---
+
+# ✨ **Funzionalità**
+
 ## 1. Primi passi in 1 minuto
 
 1. Apri l'applicazione nel tuo browser (PC, smartphone o tablet).
@@ -159,27 +162,16 @@ Lo zoom si applica a **entrambe le immagini contemporaneamente**, per confrontar
 | Zoom 10x rapido | Doppio clic su un punto (nuovo doppio clic = ritorno a 1x) | Doppio tocco su un punto (nuovo doppio tocco = ritorno a 1x) |
 | Reimpostare tutto | Pulsante **Reimposta vista** (appare quando hai ingrandito o spostato) | idem |
 
-Un singolo clic su **+** o **-** ingrandisce o riduce del 50%. Se tenuto premuto per più di un quarto di secondo, lo zoom diventa continuo e fluido.
+- Un singolo clic su **+** o **-** ingrandisce o riduce del 50%. Se tenuto premuto per più di un quarto di secondo, lo zoom diventa continuo e fluido.
 
 [zoom continu.webm](https://github.com/user-attachments/assets/3b0a320a-1d8d-4643-a0cc-fe3cca1ba2c1)
 
-# ✨ **Funzionalità**
-
-### **Confronto multimodale:**
-Visualizza due immagini simultaneamente per rilevare le minime differenze.
-
-### **Zoom interattivo e reimpostazione:**
-
-Esplora i dettagli grazie alla funzione di zoom integrata tramite i pulsanti + e -. Un pulsante «Reimposta» appare automaticamente per tornare alla visualizzazione iniziale.
-* Puoi utilizzare anche la rotellina del mouse per ingrandire e ridurre.
-* Puoi anche fare doppio clic su aree del confronto. Questo ha la funzione di ingrandire a metà sull'area cliccata. Il doppio clic equivale a «Reimposta vista».
+- Zoom 10x rapido
 
 <img src="https://github.com/user-attachments/assets/1ec45c77-4456-4974-99d4-fed6f0dc08f1"
      alt="image"
      width="100%"
      height="auto">
-
-* Una pressione prolungata sui pulsanti + e - consente anche di ingrandire e ridurre in modo fluido.
 
 ### **Pannello di regolazione dell'immagine PRIMA:**
 
