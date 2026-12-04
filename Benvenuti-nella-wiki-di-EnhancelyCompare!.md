@@ -317,20 +317,6 @@ Sempre in modalità selezione, è possibile spostare le voci della cronologia, s
      width="36%"
      height="auto">
 
-### **Inversione dei link:**
-
-Se hai accidentalmente invertito link o immagini, non preoccuparti! Non c'è bisogno di ricominciare da capo. È disponibile un pulsante "Inverti" per correggere link o immagini invertiti, che aggiorna automaticamente la visualizzazione dopo essere stato cliccato.
-
-<img src="https://github.com/user-attachments/assets/fc1f95f5-8497-495d-8049-8bd0327000d4" alt="immagine" style="max-width: 100%; height: auto;">
-
-<br>
-
-Il confronto delle immagini ora è corretto.
-
-<img src="https://github.com/user-attachments/assets/21007649-43cd-48bd-9b8a-ad8e2578772e" alt="immagine" style="max-width: 100%; height: auto;">
-
-<br>
-
 ### **Modalità modifica:**
 
 Quando apri un confronto a partire dagli elementi creati, appare il pulsante "Esci dalla modalità modifica". In questo modo, non è necessario aggiornare la pagina per uscire dal confronto che si sta visualizzando.
