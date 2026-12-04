@@ -250,7 +250,7 @@ A la derecha del control deslizante, el zoom y el desplazamiento siguen siendo l
 
 Método recomendado: haga un ajuste aproximado con el ajuste directo y luego afine con los controles deslizantes y los valores introducidos.
 
-## Pantalla completa
+## 8. Pantalla completa
 
 <img src="https://github.com/user-attachments/assets/c2f70539-6400-4a7e-864a-57ac4ac5a578" alt="image" style="max-width: 100%; height: auto;">
 
