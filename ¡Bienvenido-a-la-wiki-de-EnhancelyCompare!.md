@@ -72,8 +72,17 @@ El menú **Modo** del panel de creación ofrece dos formas de añadir sus imáge
 ### Modo 1 - Subir un archivo (por defecto)
 
 1. Haga clic en **Examinar (ANTES)** o **arrastre y suelte** un archivo sobre el botón.
+
+<img src="https://github.com/user-attachments/assets/d4d06638-8237-49a8-b606-e1ef097c45e5" alt="image" style="max-width: 100%; height: auto;">
+
 2. Haga lo mismo para **DESPUÉS**.
+
+<img src="https://github.com/user-attachments/assets/3e451073-06f6-4a64-973a-c5e78b9409b5" alt="image" style="max-width: 100%; height: auto;">
+
 3. El nombre del archivo aparece en una insignia. La **x** roja cancela la selección. Si el nombre es demasiado largo, se corta con «...»: pase el cursor por encima (ratón) o tóquelo (pantalla táctil) para leerlo completo.
+
+<img src="https://github.com/user-attachments/assets/3303ec3d-eeb1-42fc-8f23-bc72188dd0b33" alt="image" style="max-width: 100%; height: auto;">
+
 4. Haga clic en **Confirmar subida**. La imagen se comprime en WebP y luego se envía al alojamiento ImgBB. Se muestra una barra de progreso durante la compresión y durante el envío al alojamiento.
 
 A tener en cuenta:
