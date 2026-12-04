@@ -321,20 +321,6 @@ While in selection mode, you can move history entries—either individually or a
      width="36%"
      height="auto">
 
-### **Link Reversal:**
-
-If you accidentally reversed links or images, don't panic! No need to start all over again. A reverse button is available to correct reversed links or images and automatically updates the viewport after being clicked.
-
-<img src="https://github.com/user-attachments/assets/f79d38fc-9ac6-47aa-b4f7-b5afa1170312" alt="image" style="max-width: 100%; height: auto;">
-
-<br>
-
-The image comparison is now the correct way around.
-
-<img src="https://github.com/user-attachments/assets/95cc1236-1028-4df8-afa5-8e683843982a" alt="image" style="max-width: 100%; height: auto;">
-
-<br>
-
 ### **Edit mode:**
 
 When you open a comparison from the entries you have created, an "Exit edit mode" button appears. This means there is no need to refresh the page to leave the comparison you are currently viewing.
