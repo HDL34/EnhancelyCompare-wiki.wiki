@@ -286,7 +286,8 @@ Ihre Empfänger:
 > Die Bilder müssen unter ihrer Adresse online bleiben: Löscht der Host sie, zeigt der Link sie nicht mehr an.
 
 ---
-### **Verlauf:**
+
+## 10. Verlauf
 
 Suchen und bearbeiten Sie Ihre Vergleiche mithilfe des Verlaufs in der Seitenleiste.
 
