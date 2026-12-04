@@ -44,6 +44,8 @@ EnhancelyCompare is a lightweight, intuitive web tool for comparing two images s
 
 ---
 
+# ✨ **Features**
+
 ## 1. Getting started in 1 minute
 
 1. Open the application in your browser (PC, smartphone, or tablet).
@@ -161,28 +163,16 @@ Zooming applies to **both images at once**, to compare the exact same area. It r
 | Quick 10x zoom | Double-click a point (double-click again = back to 1x) | Double-tap a point (double-tap again = back to 1x) |
 | Reset everything | **Reset view** button (appears when you have zoomed or panned) | same |
 
-A single click on **+** or **-** zooms by 50%. Held for more than a quarter of a second, zooming becomes continuous and smooth.
+- A single click on **+** or **-** zooms by 50%. Held for more than a quarter of a second, zooming becomes continuous and smooth.
 
 [zoom continu.webm](https://github.com/user-attachments/assets/3b0a320a-1d8d-4643-a0cc-fe3cca1ba2c1)
 
-# ✨ **Features**
-
-### **Multimode Comparison:**
-
-View two images simultaneously to detect the slightest differences.
-
-### **Interactive zoom and reset:**
-
-Explore details with the built-in zoom feature via the + and - buttons. A "Reset" button automatically appears to return to the initial view.
-* You can also use the mouse wheel to zoom in and out.
-* You can also double-click on areas of the comparison. This zooms halfway in on the clicked area. Double-clicking is equivalent to "Reset view".
+- Quick 10x zoom
 
 <img src="https://github.com/user-attachments/assets/2c318a4b-071e-4ae0-814f-68bff930dc3a"
      alt="image"
      width="100%"
      height="auto">
-
-* Pressing and holding the + and - buttons also allows smooth zooming in and out.
 
 ### **BEFORE image adjustment panel:**
 
