@@ -300,7 +300,19 @@ Ouvrez la barre latérale avec la flèche sur le bord gauche. Chaque comparaison
 
 <br>
 
-Vous pouvez supprimer, copier ou épingler chaque comparaison individuellement, ou tout supprimer via le bouton rouge « Tout supprimer » (toute la liste est alors effacée). L'historique complet peut également être importé et exporté au format JSON.
+### Ce que montre chaque carte
+
+Miniature, titre (dans votre langue), date de prise de vue de la photo (si elle est dans ses métadonnées EXIF), résolution, format et poids de chaque image, date de création (avec la mention "modifiée" si vous l'avez éditée).
+
+### Actions
+
+| Action | Comment |
+| --- | --- |
+| **Ouvrir** une comparaison | Cliquer sur la carte |
+| **Épingler** (reste en haut de la liste) | Survoler la carte puis cliquer sur l'épingle |
+| **Dupliquer** | Icône de copie : crée une copie juste sous l'original |
+| **Supprimer** | Icône de corbeille |
+| **Tout supprimer** | Bouton rouge en haut de la barre (avec confirmation) |
 
 <img src="https://github.com/user-attachments/assets/47516349-383a-4818-9f01-3fd0433b10b6" alt="image" style="max-width: 100%; height: auto;">
 
