@@ -82,7 +82,7 @@ Le menu **Mode** du panneau de création propose deux façons d'ajouter vos imag
 
 3. Le nom du fichier apparaît dans une pastille. La croix rouge **x** annule le choix. Si le nom est trop long, il est coupé par "..." : survolez-le (souris) ou touchez-le (écran tactile) pour le lire en entier.
 
-<img src="https://github.com/user-attachments/assets/3303ec3d-eeb1-42fc-8f23-bc72188dd0b33" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/611c4f70-d3ec-43dc-982b-b8dba0827f77" alt="image" style="max-width: 100%; height: auto;">
 
 4. Cliquez sur **Valider le transfert**. L'image est compressée en WebP puis envoyée sur l'hébergeur ImgBB. Une barre de progression s'affiche au moment de la compression et au moment de l'envoie sur l'hébergeur.
 
