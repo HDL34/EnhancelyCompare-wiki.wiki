@@ -271,7 +271,7 @@ Le bouton carré en bas à droite de la zone de comparaison passe en **plein éc
 
 ---
 
-## Partager votre comparaison
+## 9. Partager votre comparaison
 
 1. Vérifiez que les champs AVANT et APRÈS sont remplis (liens ou fichiers déjà envoyés).
 2. Cliquez sur **Copier le lien de partage**. Le message "Lien copié !" confirme la copie.
