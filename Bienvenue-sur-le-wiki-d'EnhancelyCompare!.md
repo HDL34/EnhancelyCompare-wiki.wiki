@@ -150,6 +150,22 @@ Bon à savoir : l'image AVANT est affichée **pixel par pixel** (utile pour juge
 
 ---
 
+## 6. Zoomer et se déplacer
+
+Le zoom s'applique aux **deux images à la fois**, pour comparer exactement la même zone. Il va de x1 à **x40**.
+
+| Action | PC (souris) | Smartphone / tablette |
+| --- | --- | --- |
+| Zoomer / dézoomer | Molette, ou boutons **+** et **-** | Pincer avec deux doigts, ou boutons **+** et **-** |
+| Zoom continu | Maintenir un bouton **+** ou **-** | Maintenir un bouton **+** ou **-** |
+| Se déplacer | Glisser avec le bouton gauche | Glisser avec un doigt |
+| Zoom x10 rapide | Double-clic sur un point (re-double-clic = retour x1) | Double-tap sur un point (re-double-tap = retour x1) |
+| Tout remettre | Bouton **Réinitialiser la vue** (apparaît quand vous avez zoomé ou déplacé) | idem |
+
+Un simple clic sur **+** ou **-** zoome de 50 %. Maintenu plus d'un quart de seconde, le zoom devient continu et fluide.
+
+[zoom continu.webm](https://github.com/user-attachments/assets/3b0a320a-1d8d-4643-a0cc-fe3cca1ba2c1)
+
 # ✨ **Fonctionnalités**
 
 ### **Comparaison multimode:**
