@@ -64,6 +64,32 @@ Tutto qui. Il resto di questo manuale illustra ogni funzione nel dettaglio.
 
 ---
 
+## 3. Aggiungere le due immagini
+
+Il menu **Modalità** nel pannello di creazione offre due modi per aggiungere le immagini.
+
+### Modalità 1 - Carica un file (predefinita)
+
+1. Fai clic su **Sfoglia (PRIMA)** o **trascina e rilascia** un file sul pulsante.
+2. Fai lo stesso per **DOPO**.
+3. Il nome del file appare in un badge. La **x** rossa annulla la scelta. Se il nome è troppo lungo, viene troncato con «...»: passa sopra il cursore (mouse) o tocca (touchscreen) per leggerlo per intero.
+4. Fai clic su **Conferma caricamento**. L'immagine viene compressa in WebP e poi inviata sull'host ImgBB. Una barra di avanzamento viene mostrata durante la compressione e durante l'invio sull'host.
+
+Da sapere:
+
+- Formati accettati: JPEG, PNG, WebP, GIF, AVIF.
+- Dimensione massima per file: **60 MB**. L'immagine viene compressa prima dell'invio, rendendo un file PNG pesante molto più leggero.
+- I due file non sono obbligatori nello stesso momento: puoi inviarne solo uno dei due e mantenere il link esistente dell'altro.
+- Se l'anteprima del confronto non viene visualizzata, non serve inviare di nuovo i file. I link sono già creati. Basta passare alla Modalità 2 - Incolla link (URL). Vedrai i link diretti. A quel punto basta fare clic su **Genera vista** per far apparire il confronto.
+
+### Modalità 2 - Incolla link (URL)
+
+Se le tue immagini sono già online, imposta il menu su **Incolla link URL**, poi incolla un link in ciascun campo.
+
+- Usa **link diretti**, cioè che terminano con l'estensione dell'immagine (`.png`, `.jpg`, `.jpeg`, `.webp`...).
+- Gli host consigliati sono proposti sotto forma di loghi (Zupimages, Freeimage, Goopics, Imgur, Postimages, ImgBB). Fai clic su un logo per aprire il sito, carica lì la tua immagine, poi copia il link diretto.
+- I link **Google Drive** (condivisione pubblica) e le pagine **Imgur** vengono riconosciuti e convertiti automaticamente. Senza un link diretto, il confronto non può essere generato.
+
 # ✨ **Funzionalità**
 
 ### **Confronto multimodale:**
