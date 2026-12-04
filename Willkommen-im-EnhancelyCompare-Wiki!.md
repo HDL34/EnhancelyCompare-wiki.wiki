@@ -100,6 +100,48 @@ Wenn Ihre Bilder bereits online sind, stellen Sie das Menü auf **URL-Links einf
 - Empfohlene Hoster werden als Logos angeboten (Zupimages, Freeimage, Goopics, Imgur, Postimages, ImgBB). Klicken Sie auf ein Logo, um die Website zu öffnen, laden Sie dort Ihr Bild hoch und kopieren Sie dann den Direktlink.
 - **Google-Drive**-Links (öffentliche Freigabe) und **Imgur**-Seiten werden ebenfalls automatisch erkannt und umgewandelt. Ohne Direktlink kann der Vergleich nicht generiert werden.
 
+### VORHER und NACHHER tauschen
+
+Die Schaltfläche mit dem Doppelpfeil zwischen den beiden Feldern tauscht die beiden Bilder mit einem Klick aus.
+
+Bei falscher Reihenfolge muss nichts neu gemacht werden: Der Vergleich wird automatisch aktualisiert.
+
+<img src="https://github.com/user-attachments/assets/deddff8e-bcb9-4e93-8809-9b1b7e41e18b" alt="image" style="max-width: 100%; height: auto;">
+
+<br>
+
+Der Vergleich hat wieder die richtige Reihenfolge.
+
+<img src="https://github.com/user-attachments/assets/4f3ba6d7-66f0-438f-8556-408a572e9fbd" alt="image" style="max-width: 100%; height: auto;">
+
+---
+
+## 4. Einen Titel vergeben (automatisch übersetzt)
+
+Es gibt fünf Titelfelder: Französisch, Englisch, Deutsch, Italienisch, Spanisch.
+
+- Geben Sie Ihren Titel in **ein einziges** Feld ein: Nach weniger als einer Sekunde werden die anderen vier **automatisch übersetzt** (DeepL-Übersetzung).
+- Jede Person sieht den Titel in **ihrer** Sprache.
+- Achtung: Wenn Sie ein Feld später bearbeiten, werden die anderen vier durch die neue Übersetzung **überschrieben**, selbst wenn Sie sie individuell angepasst hatten.
+- Ein einzelnes Wort wird manchmal schlecht übersetzt: Bevorzugen Sie einen kurzen Satz.
+- Ohne Titel wird ein Standardtitel angezeigt („Bildvergleich“).
+
+---
+
+## 5. Den Vergleich anzeigen
+
+Klicken Sie auf **Ansicht generieren** (oder **Upload bestätigen** im Dateimodus). Ein Ladekreis erscheint, dann wird der Vergleich angezeigt und ein neuer Eintrag zum Verlauf hinzugefügt.
+
+Im Vergleichsbereich:
+
+- Das Label **Vorher** befindet sich links, **Nachher** rechts.
+- **Ziehen Sie den weißen Kreis** (den Schieberegler) nach links oder rechts, um das eine oder andere Bild sichtbar zu machen.
+- Sie können ihn an jeder beliebigen Stelle entlang seiner vertikalen Linie greifen, sowohl mit der Maus als auch per Touch.
+
+Gut zu wissen: Das VORHER-Bild wird **Pixel für Pixel** dargestellt (nützlich zur Beurteilung niedriger Auflösungen), während das NACHHER-Bild für eine klare Darstellung auch bei starkem Zoom **geglättet** wird.
+
+---
+
 # ✨ **Funktionen**
 
 ### **Multimodaler Vergleich:**
