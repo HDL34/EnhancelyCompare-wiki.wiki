@@ -286,9 +286,9 @@ I destinatari:
 
 ---
 
-## 10. Cronologia
+## 10. La cronologia (barra laterale)
 
-Cerca e modifica i tuoi confronti utilizzando la cronologia nella barra laterale.
+Apri la barra laterale con la freccia sul bordo sinistro. Ogni confronto generato viene salvato lì **automaticamente**, **solo nel tuo browser**.
 
 <img src="https://github.com/user-attachments/assets/6379147a-7253-464e-9528-7d914b2be63b" alt="image" style="max-width: 100%; height: auto;">
 
