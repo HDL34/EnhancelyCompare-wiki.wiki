@@ -149,6 +149,22 @@ Gut zu wissen: Das VORHER-Bild wird **Pixel für Pixel** dargestellt (nützlich 
 
 ---
 
+## 6. Zoomen und verschieben
+
+Der Zoom gilt für **beide Bilder gleichzeitig**, um exakt denselben Bereich zu vergleichen. Er reicht von 1x bis **40x**.
+
+| Aktion | PC (Maus) | Smartphone / Tablet |
+| --- | --- | --- |
+| Hinein- / Herauszoomen | Mausrad oder Schaltflächen **+** und **-** | Zwei-Finger-Ziehen/Pinchen oder Schaltflächen **+** und **-** |
+| Kontinuierlicher Zoom | Schaltfläche **+** oder **-** gedrückt halten | Schaltfläche **+** oder **-** gedrückt halten |
+| Verschieben | Mit linker Maustaste ziehen | Mit einem Finger ziehen |
+| Schneller 10x-Zoom | Doppelklick auf einen Punkt (erneuter Doppelklick = zurück zu 1x) | Doppeltipp auf einen Punkt (erneuter Doppeltipp = zurück zu 1x) |
+| Alles zurücksetzen | Schaltfläche **Ansicht zurücksetzen** (erscheint, wenn gezoomt oder verschoben wurde) | ebenso |
+
+Ein einfacher Klick auf **+** oder **-** zoomt um 50 %. Wird die Taste länger als eine Viertelsekunde gedrückt gehalten, wird der Zoom kontinuierlich und flüssig.
+
+[zoom continu.webm](https://github.com/user-attachments/assets/3b0a320a-1d8d-4643-a0cc-fe3cca1ba2c1)
+
 # ✨ **Funktionen**
 
 ### **Multimodaler Vergleich:**
