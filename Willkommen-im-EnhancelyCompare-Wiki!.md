@@ -8,20 +8,6 @@ Online-Anwendung: <https://enhancelycompare.pages.dev>
 
 EnhancelyCompare ist ein leichtgewichtiges und intuitives Web-Tool zum Gegenüberstellen zweier Bilder. Es ermöglicht eine präzise visuelle Analyse per Zoom, bietet helle und dunkle Designs und funktioniert sowohl auf dem PC als auch auf Smartphone und Tablet. Ich habe es mithilfe von Google Gemini und anschließend mit Claude Sonnet entwickelt.
 
-<img src="https://github.com/user-attachments/assets/945a2582-0628-40b4-9cf5-68e732d0bb8b" alt="image" style="max-width: 100%; height: auto;">
-
-<br>
-
-<img src="https://github.com/user-attachments/assets/917e2579-bd3a-4ee4-bbfb-876b018030b5" alt="image" style="max-width: 100%; height: auto;">
-
-<br>
-
-<img src="https://github.com/user-attachments/assets/3ae0f6f2-5e33-4d28-8a38-c368c58a9f63" alt="image" style="max-width: 100%; height: auto;">
-
-<br>
-
-<img src="https://github.com/user-attachments/assets/1d480391-19d7-4ff1-8763-9ad0850718b1" alt="image" style="max-width: 100%; height: auto;">
-
 ---
 
 ## Inhaltsverzeichnis
@@ -48,6 +34,21 @@ EnhancelyCompare ist ein leichtgewichtiges und intuitives Web-Tool zum Gegenübe
 ## 1. Erste Schritte in 1 Minute
 
 1. Öffnen Sie die Anwendung in Ihrem Browser (PC, Smartphone oder Tablet).
+
+<img src="https://github.com/user-attachments/assets/945a2582-0628-40b4-9cf5-68e732d0bb8b" alt="image" style="max-width: 100%; height: auto;">
+
+<br>
+
+<img src="https://github.com/user-attachments/assets/917e2579-bd3a-4ee4-bbfb-876b018030b5" alt="image" style="max-width: 100%; height: auto;">
+
+<br>
+
+<img src="https://github.com/user-attachments/assets/3ae0f6f2-5e33-4d28-8a38-c368c58a9f63" alt="image" style="max-width: 100%; height: auto;">
+
+<br>
+
+<img src="https://github.com/user-attachments/assets/1d480391-19d7-4ff1-8763-9ad0850718b1" alt="image" style="max-width: 100%; height: auto;">
+
 2. Klicken Sie auf **Durchsuchen (VORHER)** und wählen Sie Ihr erstes Bild, dann auf **Durchsuchen (NACHHER)** für das zweite.
 3. Klicken Sie auf **Upload bestätigen**.
 4. Ziehen Sie den weißen Schieberegler in der Mitte des Bildes, um zu vergleichen.
