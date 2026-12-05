@@ -73,6 +73,8 @@ C'est tout. Le reste de ce manuel détaille chaque fonction.
 
 > Quand vous ouvrez un **lien partagé**, seule la comparaison s'affiche : la barre latérale, le panneau de création et le panneau d'ajustement sont masqués.
 
+[↑ Retour au sommaire](#sommaire)
+
 ---
 
 ## 3. Ajouter vos deux images
@@ -124,6 +126,8 @@ La comparaison est de nouveau dans le bon sens.
 
 <img src="https://github.com/user-attachments/assets/77e1c352-f08e-4132-abc9-41c5902e8224" alt="image" style="max-width: 100%; height: auto;">
 
+[↑ Retour au sommaire](#sommaire)
+
 ---
 
 ## 4. Donner un titre (traduit automatiquement)
@@ -135,6 +139,8 @@ Cinq champs de titre existent : français, anglais, allemand, italien, espagnol.
 - Attention : si vous modifiez un champ plus tard, les quatre autres sont **réécrits** par la nouvelle traduction, même si vous les aviez personnalisés.
 - Un mot isolé est parfois mal traduit : préférez une courte phrase.
 - Sans titre, un titre par défaut est affiché ("Comparaison d'image").
+
+[↑ Retour au sommaire](#sommaire)
 
 ---
 
@@ -149,6 +155,8 @@ Dans la zone de comparaison:
 - Vous pouvez l'attraper n'importe où sur sa barre verticale, à la souris comme au doigt.
 
 Bon à savoir : l'image AVANT est affichée **pixel par pixel** (utile pour juger la basse résolution), tandis que l'image APRÈS est **lissée** pour un rendu net, même à fort zoom.
+
+[↑ Retour au sommaire](#sommaire)
 
 ---
 
@@ -174,6 +182,10 @@ Le zoom s'applique aux **deux images à la fois**, pour comparer exactement la m
      alt="image"
      width="100%"
      height="auto">
+
+[↑ Retour au sommaire](#sommaire)
+
+---
 
 ## 7. Le panneau d'ajustement de l'image AVANT
 
@@ -253,6 +265,10 @@ Juste sous le titre du panneau se trouve un petit **verrou** (une glissière). P
 
 Méthode conseillée: dégrossissez avec l'ajustement direct, puis affinez avec les curseurs et les valeurs tapées.
 
+[↑ Retour au sommaire](#sommaire)
+
+---
+
 ## 8. Plein écran
 
 Le bouton carré en bas à droite de la zone de comparaison passe en **plein écran** (et en sort). Vous pouvez aussi sortir avec la touche **Échap**.
@@ -268,6 +284,8 @@ Le bouton carré en bas à droite de la zone de comparaison passe en **plein éc
        alt="image"
        width="50%"
        height="auto">
+
+[↑ Retour au sommaire](#sommaire)
 
 ---
 
@@ -285,6 +303,8 @@ Vos destinataires:
 - n'ont accès ni à votre historique ni à vos réglages de création.
 
 > Les images doivent rester en ligne à leur adresse : si l'hébergeur les supprime, le lien ne les affichera plus.
+
+[↑ Retour au sommaire](#sommaire)
 
 ---
 
@@ -354,6 +374,8 @@ En mode sélection, vous pouvez déplacer des éléments de l’historique, indi
      width="300"
      height="auto">
 
+[↑ Retour au sommaire](#sommaire)
+
 ---
 
 ## 11. Sauvegarder et restaurer votre historique
@@ -373,6 +395,8 @@ Votre historique est stocké **dans votre navigateur**. Il disparaît si vous vi
 
 Astuce : l'export/import sert aussi à transférer votre historique d'un PC vers un smartphone.
 
+[↑ Retour au sommaire](#sommaire)
+
 ---
 
 ## 12. Langue et thème
@@ -385,6 +409,8 @@ Astuce : l'export/import sert aussi à transférer votre historique d'un PC vers
 
   - Compteur de visites en bas de page, à droite des crédits (non visible si un bloqueur de publicités est activé).
   - Lien GitHub vers la documentation du comparateur d'images, à gauche des crédits.
+
+[↑ Retour au sommaire](#sommaire)
 
 ---
 
@@ -428,6 +454,8 @@ Une vidéo présente l'outil pas à pas : récupérer des **liens directs** chez
 
 <img src="https://img.youtube.com/vi/KWQblJgHV18/maxresdefault.jpg" alt="Tutoriel Comparateur d'images" width="100%">
 
+[↑ Retour au sommaire](#sommaire)
+
 ---
 
 ## 14. Aide-mémoire des gestes
@@ -444,5 +472,7 @@ Une vidéo présente l'outil pas à pas : récupérer des **liens directs** chez
 | Sélection multiple | Appui long sur une carte | Appui long sur une carte |
 
 ---
+
+[↑ Retour au sommaire](#sommaire)
 
 *EnhancelyCompare - Créé par Harald de Luca. Soutenir le projet : <https://paypal.me/HaraldDL>*
