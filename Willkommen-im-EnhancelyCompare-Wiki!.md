@@ -388,28 +388,28 @@ Tipp: Der Export/Import eignet sich auch, um Ihren Verlauf von einem PC auf ein 
 
 ## 13. 🛠️ Häufig gestellte Fragen und Fehlerbehebung
 
-**„Fehler: Ungültiger Link oder großes Bild“**
+- **„Fehler: Ungültiger Link oder großes Bild“**
 Der Link ist kein Direktlink, das Bild existiert nicht mehr oder der Hoster blockiert es. Öffnen Sie den Link in einem neuen Tab: Sie sollten nur das Bild sehen, ohne umgebende Webseite.
 
-**Das Hochladen einer Datei schlägt fehl**
+- **Das Hochladen einer Datei schlägt fehl**
 Überprüfen Sie das Format (JPEG, PNG, WebP, GIF, AVIF) und die Dateigröße (maximal 60 MB). Versuchen Sie es erneut oder laden Sie das Bild selbst auf einen Hoster hoch und nutzen Sie dann den URL-Modus.
 
-**„Zu viele Anfragen, versuchen Sie es in einigen Minuten erneut“**
+- **„Zu viele Anfragen, versuchen Sie es in einigen Minuten erneut“**
 Ein Limit schützt den Dienst (etwa 150 Anfragen alle 10 Minuten pro Verbindung). Warten Sie einige Minuten.
 
-**Mein Verlauf ist verschwunden**
+- **Mein Verlauf ist verschwunden**
 Der Verlauf hängt von Ihrem Browser ab (gelöschte Websitedaten, privates Surfen, anderer Browser). Importieren Sie Ihre letzte `.json`-Sicherung.
 
-**Die beiden Bilder decken sich nicht richtig**
+- **Die beiden Bilder decken sich nicht richtig**
 Nutzen Sie das Anpassungspanel (Abschnitt 7).
 
-**Der geteilte Link zeigt die Bilder nicht mehr an**
+- **Der geteilte Link zeigt die Bilder nicht mehr an**
 Der Hoster hat sie wahrscheinlich gelöscht. Laden Sie sie erneut hoch und erstellen Sie einen neuen Link.
 
-**Ein sehr großes Bild (über 100 Millionen Pixel) wirkt auf meinem Telefon weniger scharf**
+- **Ein sehr großes Bild (über 100 Millionen Pixel) wirkt auf meinem Telefon weniger scharf**
 Einige Geräte begrenzen den Grafikspeicher: Das Bild wird dort automatisch verkleinert. Auf PC und aktuellen Tablets bleibt die volle Auflösung erhalten.
 
-**Sind meine Bilder privat?**
+- **Sind meine Bilder privat?**
 Sie werden öffentlich beim Hoster (ImgBB) oder dem von Ihnen gewählten Hoster gespeichert: Jeder mit dem Link kann sie sehen. Laden Sie keine vertraulichen Bilder hoch. Die Anwendung verwendet keine Cookies.
 
 ---
