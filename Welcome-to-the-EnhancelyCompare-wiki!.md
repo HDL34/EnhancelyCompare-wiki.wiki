@@ -355,6 +355,9 @@ Opening a card puts you in **edit mode**: any change to a title, link, or settin
 <img src="https://github.com/user-attachments/assets/3d218c29-e8fa-46df-91cc-d71033e7217f" alt="image" style="max-width: 100%; height: auto;">
 
 - A small bar offers: **select all**, **delete selection**, **cancel**. The **Export** button then exports only the selection.
+
+<img src="https://github.com/user-attachments/assets/ff6967c0-674e-4fa6-9844-87f6e7194fad" alt="image" style="max-width: 100%; height: auto;">
+
 - In selection mode, **drag and drop** a card (or an entire selected group) to move it within the list. A dashed outline shows where it will land, and the list scrolls automatically near the edges.
 
 - **Select all** checks all entries in one click (handy for unchecking a few afterward).
