@@ -343,6 +343,14 @@ Ouvrir une carte vous place en **mode édition** : tout changement de titre, de 
 
 <img src="https://github.com/user-attachments/assets/00e91e82-a848-4457-b007-c8e19e98ef96" alt="image" style="max-width: 100%; height: auto;">
 
+### Réorganisation des entrées de l’historique
+
+En mode sélection, vous pouvez déplacer des éléments de l’historique, individuellement ou par groupe.
+
+<img src="https://github.com/user-attachments/assets/ef6f8ec8-6751-42a6-847a-75d50ddcab9a"
+     alt="image"
+     width="100"
+     height="auto">
 
 ---
 
