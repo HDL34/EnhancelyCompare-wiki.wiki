@@ -316,30 +316,34 @@ Thumbnail, title (in your language), photo capture date (if present in its EXIF 
 
 <br>
 
-If you import the history while you have entries identical to the json file, a pop-up window will appear asking if you want to "replace", "Add a copy" or simply "Cancel". Additionally, a toggle switch (disabled by default) allows you to switch to "Replace all"/"Cancel all" mode, enabling you to replace all identical entries at once. You can close the pop-up window at any time by clicking the small cross in the top-right corner.
+### Edit mode
 
-<img src="https://github.com/user-attachments/assets/dd1bc054-6950-4a29-9125-27cf346285f5" style="max-width: 100%; height: auto;">
-<img src="https://github.com/user-attachments/assets/cf33c8c4-484b-49dd-8402-6041486f213a" style="max-width: 100%; height: auto;">
+Opening a card puts you in **edit mode**: any change to a title, link, or setting is saved directly to that entry. The green **Exit edit mode** button returns you to what you had before, without modifying the entry.
 
-<br>
+<img src="https://github.com/user-attachments/assets/4850a981-c020-4606-b866-d34d136494d4" alt="image" style="max-width: 100%; height: auto;">
 
-If you want to export or delete part of the history in 1 or 2 clicks, you can press and hold (+/- 2 seconds) on one of the entries and they will all go into selection mode.
+### Multi-select and reordering
 
-<img src="https://github.com/user-attachments/assets/4a9dc877-b3b7-4f19-99ea-8742d22764d2" style="max-width: 100%; height: auto;">
+- **Long press** (about 2 seconds) on a card: activates multi-select. Checkboxes appear.
 
-You can then select one or more entries that you wish to export or delete. Example:
+<img src="https://github.com/user-attachments/assets/4a9dc877-b3b7-4f19-99ea-8742d22764d2" alt="image" style="max-width: 100%; height: auto;">
 
-<img src="https://github.com/user-attachments/assets/3d218c29-e8fa-46df-91cc-d71033e7217f" style="max-width: 100%; height: auto;">
+- Then select one or more entries to export or delete. Example:
 
-Of course, you have the "Select All" button to select all entries. This is ideal if you want to subtract a few entries (e.g., 2 or 3) from a large number of history entries.
+<img src="https://github.com/user-attachments/assets/3d218c29-e8fa-46df-91cc-d71033e7217f" alt="image" style="max-width: 100%; height: auto;">
 
-<img src="https://github.com/user-attachments/assets/36af6baf-846b-43d8-a53b-bcaf747aad09" style="max-width: 100%; height: auto;">
+- A small bar offers: **select all**, **delete selection**, **cancel**. The **Export** button then exports only the selection.
+- In selection mode, **drag and drop** a card (or an entire selected group) to move it within the list. A dashed outline shows where it will land, and the list scrolls automatically near the edges.
 
-And the 3rd button simply allows you to cancel by exiting selection mode.
+- **Select all** checks all entries in one click (handy for unchecking a few afterward).
+
+<img src="https://github.com/user-attachments/assets/36af6baf-846b-43d8-a53b-bcaf747aad09" alt="image" style="max-width: 100%; height: auto;">
+
+- The third button simply exits selection mode.
 
 <img src="https://github.com/user-attachments/assets/11623bfa-6467-4f94-bf22-0795c3434a48" style="max-width: 100%; height: auto;">
 
-### **Reorganizing history entries:**
+### Reorganizing history entries
 
 While in selection mode, you can move history entries—either individually or as a group.
 
@@ -348,80 +352,96 @@ While in selection mode, you can move history entries—either individually or a
      width="36%"
      height="auto">
 
-### **Edit mode:**
 
-When you open a comparison from the entries you have created, an "Exit edit mode" button appears. This means there is no need to refresh the page to leave the comparison you are currently viewing.
+---
 
-<img src="https://github.com/user-attachments/assets/f56d91ae-7d53-4fb1-a133-4fc101e31d02" alt="image" style="max-width: 100%; height: auto;">
+## 11. Backing up and restoring your history
 
-### **Extended Compatibility:** 
+Your history is stored **in your browser**. It disappears if you clear site data or switch devices. **Export it regularly.**
 
-Works with Google Drive links, as well as with any external image hosting service, provided they are direct links: otherwise the comparison cannot be generated. Works perfectly on touch devices such as smartphones and tablets.
+- **Export**: downloads a file `enhancely-history-YYYY-MM-DD.json` containing your entire history.
+- **Import**: select one or more exported `.json` files. New entries are added at the end.
+- If an entry already exists (same BEFORE/AFTER images), a dialog offers:
+  - **Replace**: the import overwrites the existing entry;
+  - **Add a copy**: keeps both, with the copy placed below the original;
+  - **Cancel** (or the close button): stops the entire import.
+- The **"Apply to entire batch"** toggle turns the buttons into **Replace all** / **Cancel all** so you are no longer prompted.
 
-### **Customizable Interface:**
+<img src="https://github.com/user-attachments/assets/dd1bc054-6950-4a29-9125-27cf346285f5" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/cf33c8c4-484b-49dd-8402-6041486f213a" alt="image" style="max-width: 100%; height: auto;">
 
-* Switch between dark and light mode according to your preferences.
-* Smart theme control based on the browser's default theme.
+Tip: exporting/importing is also useful for transferring your history from a PC to a smartphone.
 
-### **Multilingual:**
+---
 
-* Built-in support to change the interface language with one click. Five languages ​​available.
-    - French
-    - English
-    - German
-    - Italian
-    - Spanish
-* Smart control of the default language based on the browser's selected language. If the browser's default language is not available in my comparison tool, it will default to English.
+## 12. Language and theme
 
-</a>
-</p>
+- **Language**: flag menu in the header (French, English, German, Italian, Spanish). Your browser's language is selected initially. Scrolling the mouse wheel over the button cycles through the languages.
 
-### **Other graphic elements:**
+- **Theme**: **Light mode / Dark mode** button (sun or moon on small screens). Your choice is saved. On your first visit, the theme follows your browser or system, and the interface language follows your browser (English if unavailable).
 
-* Added a visit counter at the bottom of the page to the right of the credits (Note: If ad blockers are enabled, it will not be visible).
-* Added a GitHub link to the image comparison tool documentation to the left of the credits.
+### Other visual elements
 
-# 🚀 **How do I use it?**
+  - Visit counter at the bottom of the page, to the right of the credits (hidden if an ad blocker is enabled).
+  - GitHub link to the image comparator documentation, to the left of the credits.
 
-### **Retrieve your links if "Paste URL links" mode is enabled:**
+---
 
-Copy the URL of your images (Google Drive, Imgur, or other).
+## 13. 🛠️ Frequently asked questions and troubleshooting
 
-### **Configure the display:**
+**"Error: invalid link or large image"**
+The link is not direct, the image no longer exists, or the host blocks it. Open the link in a new tab: you should see the image alone, with no surrounding webpage.
 
-Paste the links into the corresponding fields and add a comparison title. It will be automatically translated into the other languages, in the relevant title fields.
+**Uploading a file fails**
+Check the format (JPEG, PNG, WebP, GIF, AVIF) and size (60 MB maximum). Try again, or upload the image yourself to an image host and then use URL mode.
 
-### **Use the "Browse" buttons if "Upload via ImgBB" mode is enabled:**
+**"Too many requests, try again in a few minutes"**
+A rate limit protects the service (around 150 requests every 10 minutes per connection). Wait a few minutes.
 
-Navigate to the folder containing the images you want to import.
-Or drag and drop your images directly.
+**My history disappeared**
+History depends on your browser (cleared site data, private browsing, different browser). Import your latest `.json` backup.
 
-### **Generate:**
+**The two images don't align well**
+Use the adjustment panel (section 7).
 
-Click the "Generate view" button to display the comparison if you're in "Paste URL links" mode, or click "Confirm upload" if you're in "Upload via ImgBB" mode.
+**The shared link no longer displays the images**
+The host has likely deleted them. Re-upload them and generate a new link.
 
-### **Analyze:**
+**A very large image (over 100 million pixels) looks less sharp on my phone**
+Some devices limit graphics memory: the image is scaled down automatically. On PCs and recent tablets, full resolution is preserved.
 
-Use your mouse on a PC or your fingers on a touchscreen to zoom in on specific areas if needed.
+**Are my images private?**
+They are publicly hosted on the image host (ImgBB) or whichever host you choose: anyone with the link can view them. Do not upload confidential images. The application does not use cookies.
 
-### **Copy Link:**
+---
 
-Click on "Copy share link" to generate a sharing link.
+## 📺 Video tutorial
 
-## 📺 Tutorial: How to use the comparison tool
-
-Learn how to integrate your images and generate a comparison view in just a few clicks. This video shows you how to retrieve **direct links** from various compatible image hosting services.
+A video walks through the tool step by step: getting **direct links** from supported hosts (Zupimages, Freeimage.host, ImgBB, Postimages, Imgur), editing titles in all five languages, using fullscreen, and generating a share link:
 
 ![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)
-<p align="center">
-  <a href="https://www.youtube.com/watch?v=KWQblJgHV18">
-   <img src="https://img.youtube.com/vi/KWQblJgHV18/maxresdefault.jpg" alt="Tutoriel Comparateur d'images" width="100%">
-  </a>
-</p>
 
-### 🛠️ Key points covered:
-* **Image Hosting:** Using Zupimages, Freeimage.host, ImgBB, PostImage, and Imgur.
-* **Direct Link Extraction:** How to retrieve the URL ending in `.jpg`, `.png`, or `.webp` (essential for display).
-* **Customization:** Editing titles (FR, EN, IT, ES, DE) and managing full-screen mode.
-* **Sharing:** Generating a unique link to share your comparison. The TinyURL API automatically shortens this sharing link; a new window opens with a clickable preview area to access the comparison directly.
-* **Resolution:** It easily supports high-resolution images. However, be aware that it takes a little longer to load before the images appear in the viewport.
+<p align="center">
+
+<a href="https://www.youtube.com/watch?v=KWQblJgHV18">
+
+<img src="https://img.youtube.com/vi/KWQblJgHV18/maxresdefault.jpg" alt="Image Comparator Tutorial" width="100%">
+
+---
+
+## 14. Gesture cheat sheet
+
+| I want to... | PC | Mobile |
+| --- | --- | --- |
+| Compare | Drag the white slider | Drag the white slider |
+| Zoom | Scroll wheel or **+** / **-** | Pinch or **+** / **-** |
+| Quickly zoom to a point | Double-click | Double-tap |
+| Pan (when zoomed) | Drag | Drag |
+| Realign the BEFORE image | Gear icon > unlock > drag / scroll wheel / right-click | Gear icon > unlock > drag / pinch |
+| Fullscreen | Square button or **Esc** to exit | Square button |
+| Share | **Copy share link** | same |
+| Multi-select | Long press on a card | Long press on a card |
+
+---
+
+*EnhancelyCompare - Created by Harald de Luca. Support the project: <https://paypal.me/HaraldDL>*
