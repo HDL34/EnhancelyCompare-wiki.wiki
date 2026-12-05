@@ -359,8 +359,6 @@ Beim Öffnen einer Karte befinden Sie sich im **Bearbeitungsmodus**: Jede Änder
 
 <img src="https://github.com/user-attachments/assets/ff6967c0-674e-4fa6-9844-87f6e7194fad" alt="image" style="max-width: 100%; height: auto;">
 
-- **Ziehen Sie per Drag-and-drop** im Auswahlamodus eine Karte (oder eine gesamte ausgewählte Gruppe), um sie in der Liste zu verschieben. Ein gestrichelter Rahmen zeigt, wo sie landet, und die Liste scrollt an den Rändern automatisch.
-
 - **Alle auswählen** aktiviert alle Einträge mit einem Klick (praktisch, um danach einzelne abzuwählen).
 
 <img src="https://github.com/user-attachments/assets/9ba11926-e6ac-427e-946c-87f7a264ebfd" alt="image" style="max-width: 100%; height: auto;">
@@ -371,7 +369,7 @@ Beim Öffnen einer Karte befinden Sie sich im **Bearbeitungsmodus**: Jede Änder
 
 ### Neuordnung der Historien-Einträge
 
-Im Auswahlmodus können Sie Historien-Einträge verschieben – entweder einzeln oder in Gruppen.
+**Ziehen Sie per Drag-and-drop** im Auswahlamodus eine Karte (oder eine gesamte ausgewählte Gruppe), um sie in der Liste zu verschieben. Ein gestrichelter Rahmen zeigt, wo sie landet, und die Liste scrollt an den Rändern automatisch.
 
 <img src="https://github.com/user-attachments/assets/ce412b44-5a7d-4ccf-a194-c63105ba8926"
      alt="image"
