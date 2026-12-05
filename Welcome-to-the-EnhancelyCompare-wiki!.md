@@ -8,20 +8,6 @@ Online application: <https://enhancelycompare.pages.dev>
 
 EnhancelyCompare is a lightweight, intuitive web tool for comparing two images side by side. It enables precise visual analysis through zooming, offers light and dark themes, and runs on PCs as well as smartphones and tablets. I developed it with the help of Google Gemini and then with Claude Sonnet.
 
-<img src="https://github.com/user-attachments/assets/28d19e27-8caa-4b19-acc7-bbbd2af1cd52" alt="image" style="max-width: 100%; height: auto;">
-
-<br>
-
-<img src="https://github.com/user-attachments/assets/e5e91664-99b7-47ae-8b6e-d5dba8e7f469" alt="image" style="max-width: 100%; height: auto;">
-
-<br>
-
-<img src="https://github.com/user-attachments/assets/3149e2d4-5548-431b-a8ba-ef0036e2f773" alt="image" style="max-width: 100%; height: auto;">
-
-<br>
-
-<img src="https://github.com/user-attachments/assets/261db926-86a6-4e27-a890-13d2b38216af" alt="image" style="max-width: 100%; height: auto;">
-
 ---
 
 ## Table of Contents
@@ -48,6 +34,21 @@ EnhancelyCompare is a lightweight, intuitive web tool for comparing two images s
 ## 1. Getting started in 1 minute
 
 1. Open the application in your browser (PC, smartphone, or tablet).
+
+<img src="https://github.com/user-attachments/assets/28d19e27-8caa-4b19-acc7-bbbd2af1cd52" alt="image" style="max-width: 100%; height: auto;">
+
+<br>
+
+<img src="https://github.com/user-attachments/assets/e5e91664-99b7-47ae-8b6e-d5dba8e7f469" alt="image" style="max-width: 100%; height: auto;">
+
+<br>
+
+<img src="https://github.com/user-attachments/assets/3149e2d4-5548-431b-a8ba-ef0036e2f773" alt="image" style="max-width: 100%; height: auto;">
+
+<br>
+
+<img src="https://github.com/user-attachments/assets/261db926-86a6-4e27-a890-13d2b38216af" alt="image" style="max-width: 100%; height: auto;">
+
 2. Click **Browse (BEFORE)** and choose your first image, then **Browse (AFTER)** for the second.
 3. Click **Confirm upload**.
 4. Drag the white slider in the middle of the image to compare.
