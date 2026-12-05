@@ -387,28 +387,28 @@ Suggerimento: l'esportazione/importazione serve anche per trasferire la cronolog
 
 ## 13. 🛠️ Domande frequenti e risoluzione dei problemi
 
-**«Errore: link non valido o immagine pesante»**
+- **«Errore: link non valido o immagine pesante»**
 Il link non è diretto, l'immagine non esiste più o l'host la blocca. Apri il link in una nuova scheda: devi vedere solo l'immagine, senza pagina intorno.
 
-**Il caricamento di un file non riesce**
+- **Il caricamento di un file non riesce**
 Controlla il formato (JPEG, PNG, WebP, GIF, AVIF) e il peso (massimo 60 MB). Riprova oppure carica tu stesso l'immagine su un host e poi usa la modalità URL.
 
-**«Troppe richieste, riprova tra qualche minuto»**
+- **«Troppe richieste, riprova tra qualche minuto»**
 Un limite protegge il servizio (circa 150 richieste ogni 10 minuti per connessione). Attendi qualche minuto.
 
-**La mia cronologia è scomparsa**
+- **La mia cronologia è scomparsa**
 La cronologia dipende dal tuo browser (dati del sito cancellati, navigazione privata, altro browser). Importa il tuo ultimo backup `.json`.
 
-**Le due immagini non si sovrappongono bene**
+- **Le due immagini non si sovrappongono bene**
 Usa il pannello di regolazione (sezione 7).
 
-**Il link condiviso non mostra più le immagini**
+- **Il link condiviso non mostra più le immagini**
 Probabilmente l'host le ha eliminate. Caricale di nuovo e genera un nuovo link.
 
-**Un'immagine molto pesante (oltre 100 milioni di pixel) appare meno nitida sul mio telefono**
+- **Un'immagine molto pesante (oltre 100 milioni di pixel) appare meno nitida sul mio telefono**
 Alcuni dispositivi limitano la memoria grafica: l'immagine viene ridotta automaticamente. Su PC e tablet recenti viene mantenuta la piena risoluzione.
 
-**Le mie immagini sono private?**
+- **Le mie immagini sono private?**
 Sono ospitate pubblicamente presso l'host (ImgBB) o quello che scegli tu: chiunque abbia il link può vederle. Non inviare immagini riservate. L'applicazione non utilizza cookie.
 
 ---
