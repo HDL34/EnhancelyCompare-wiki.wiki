@@ -57,6 +57,7 @@ Eso es todo. El resto de este manual detalla cada función.
 
 > Vídeo: un tutorial muestra cómo obtener enlaces directos desde alojamientos de imágenes: <https://www.youtube.com/watch?v=KWQblJgHV18>
 
+[↑ Volver al índice](#índice)
 
 ---
 
@@ -71,6 +72,7 @@ Eso es todo. El resto de este manual detalla cada función.
 | **Pie de página** | Enlace al wiki de GitHub, créditos, contador de visitas |
 
 > Cuando abra un **enlace compartido**, solo se muestra la comparación: la barra lateral, el panel de creación y el panel de ajuste permanecen ocultos.
+
 
 ---
 
