@@ -355,6 +355,9 @@ Beim Öffnen einer Karte befinden Sie sich im **Bearbeitungsmodus**: Jede Änder
 <img src="https://github.com/user-attachments/assets/dd696a8e-10a1-49e1-a9a5-897f0abc9a6f" alt="image" style="max-width: 100%; height: auto;">
 
 - Eine kleine Leiste bietet: **Alle auswählen**, **Auswahl löschen**, **Abbrechen**. Die Schaltfläche **Exportieren** exportiert dann nur die Auswahl.
+
+<img src="https://github.com/user-attachments/assets/ff6967c0-674e-4fa6-9844-87f6e7194fad" alt="image" style="max-width: 100%; height: auto;">
+
 - **Ziehen Sie per Drag-and-drop** im Auswahlamodus eine Karte (oder eine gesamte ausgewählte Gruppe), um sie in der Liste zu verschieben. Ein gestrichelter Rahmen zeigt, wo sie landet, und die Liste scrollt an den Rändern automatisch.
 
 - **Alle auswählen** aktiviert alle Einträge mit einem Klick (praktisch, um danach einzelne abzuwählen).
