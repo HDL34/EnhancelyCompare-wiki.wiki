@@ -4,9 +4,7 @@
 **Comparez deux images avec un curseur avant/après, zoomez au pixel près et partagez le résultat avec un simple lien.**
 
 Application en ligne : <https://enhancelycompare.pages.dev/> 
-- Tutoriel vidéo : <https://www.youtube.com/watch?v=KWQblJgHV18> 
 - Auteur: Harald de Luca
-
 
 EnhancelyCompare est un outil web léger et intuitif pour comparer deux images côte à côte. Il permet une analyse visuelle précise grâce au zoom, propose des thèmes clair et sombre, et fonctionne aussi bien sur PC que sur smartphone et tablette. Je l'ai développé avec l'aide de Google Gemini et ensuite avec Claude Sonnet.
 
