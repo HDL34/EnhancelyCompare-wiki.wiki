@@ -354,6 +354,9 @@ Aprire una scheda ti inserisce in **modalità modifica**: qualsiasi modifica a t
 <img src="https://github.com/user-attachments/assets/f6f1e94b-1021-439b-b361-ac1ab2fe63b8" alt="image" style="max-width: 100%; height: auto;">
 
 - Una piccola barra propone: **seleziona tutto**, **elimina selezione**, **annulla**. Il pulsante **Esporta** esporta quindi solo la selezione.
+
+<img src="https://github.com/user-attachments/assets/ff6967c0-674e-4fa6-9844-87f6e7194fad" alt="image" style="max-width: 100%; height: auto;">
+
 - In modalità selezione, **trascina e rilascia** una scheda (o un intero gruppo selezionato) per spostarla nell'elenco. Un bordo tratteggiato mostra dove atterrerà e l'elenco scorre automaticamente vicino ai bordi.
 
 - **Seleziona tutto** spunta tutte le voci con un clic (comodo per deselezionarne poi qualcuna).
