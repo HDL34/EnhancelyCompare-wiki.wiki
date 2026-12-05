@@ -57,6 +57,8 @@ Tutto qui. Il resto di questo manuale illustra ogni funzione nel dettaglio.
 
 > Video: un tutorial mostra come ottenere link diretti dagli host di immagini: <https://www.youtube.com/watch?v=KWQblJgHV18>
 
+[↑ Torna all'indice](#indice)
+
 ---
 
 ## 2. Esplorare la schermata
@@ -70,6 +72,8 @@ Tutto qui. Il resto di questo manuale illustra ogni funzione nel dettaglio.
 | **Piè di pagina** | Link al wiki GitHub, crediti, contatore visite |
 
 > Quando apri un **link condiviso**, viene visualizzato solo il confronto: la barra laterale, il pannello di creazione e il pannello di regolazione sono nascosti.
+
+[↑ Torna all'indice](#indice)
 
 ---
 
@@ -121,6 +125,8 @@ Il confronto è di nuovo nel verso giusto.
 
 <img src="https://github.com/user-attachments/assets/21007649-43cd-48bd-9b8a-ad8e2578772e" alt="image" style="max-width: 100%; height: auto;">
 
+[↑ Torna all'indice](#indice)
+
 ---
 
 ## 4. Assegnare un titolo (tradotto automaticamente)
@@ -132,6 +138,8 @@ Sono presenti cinque campi per il titolo: francese, inglese, tedesco, italiano, 
 - Attenzione: se modifichi un campo in seguito, gli altri quattro vengono **sovrascritti** dalla nuova traduzione, anche se li avevi personalizzati.
 - Una parola isolata viene talvolta tradotta male: preferisci una breve frase.
 - Senza titolo, viene mostrato un titolo predefinito («Confronto immagini»).
+
+[↑ Torna all'indice](#indice)
 
 ---
 
@@ -146,6 +154,8 @@ Nell'area di confronto:
 - Puoi afferrarlo in qualsiasi punto lungo la sua barra verticale, sia con il mouse sia con il tocco.
 
 Buono a sapersi: l'immagine PRIMA viene mostrata **pixel per pixel** (utile per valutare la bassa risoluzione), mentre l'immagine DOPO viene **levigata** per una resa nitida anche con forte zoom.
+
+[↑ Torna all'indice](#indice)
 
 ---
 
@@ -171,6 +181,10 @@ Lo zoom si applica a **entrambe le immagini contemporaneamente**, per confrontar
      alt="image"
      width="100%"
      height="auto">
+
+[↑ Torna all'indice](#indice)
+
+---
 
 ## 7. Pannello di regolazione dell'immagine PRIMA:
 
@@ -250,6 +264,10 @@ A destra del cursore, lo zoom e lo spostamento restano quelli dell'intero confro
 
 Metodo consigliato: esegui una regolazione grossolana con la regolazione diretta, poi rifinisci con i cursori e i valori digitati.
 
+[↑ Torna all'indice](#indice)
+
+---
+
 ## 8. Schermo intero
 
 Il pulsante quadrato in basso a destra dell'area di confronto attiva (e disattiva) la modalità **schermo intero**. Puoi uscire anche con il tasto **Esc**.
@@ -265,6 +283,8 @@ Il pulsante quadrato in basso a destra dell'area di confronto attiva (e disattiv
      alt="image"
      width="50%"
      height="auto">
+
+[↑ Torna all'indice](#indice)
 
 ---
 
@@ -282,6 +302,8 @@ I destinatari:
 - non hanno accesso né alla tua cronologia né alle tue impostazioni di creazione.
 
 > Le immagini devono restare online al loro indirizzo: se l'host le elimina, il link non le mostrerà più.
+
+[↑ Torna all'indice](#indice)
 
 ---
 
@@ -351,6 +373,8 @@ Sempre in modalità selezione, è possibile spostare le voci della cronologia, s
      width="36%"
      height="auto">
 
+[↑ Torna all'indice](#indice)
+
 ---
 
 ## 11. Salvare e ripristinare la cronologia
@@ -370,6 +394,8 @@ La tua cronologia viene salvata **nel tuo browser**. Scompare se svuoti i dati d
 
 Suggerimento: l'esportazione/importazione serve anche per trasferire la cronologia da un PC a uno smartphone.
 
+[↑ Torna all'indice](#indice)
+
 ---
 
 ## 12. Lingua e tema
@@ -382,6 +408,8 @@ Suggerimento: l'esportazione/importazione serve anche per trasferire la cronolog
 
   - Contatore visite in fondo alla pagina, a destra dei crediti (non visibile se è attivo un blocco annunci).
   - Link GitHub alla documentazione del comparatore di immagini, a sinistra dei crediti.
+
+[↑ Torna all'indice](#indice)
 
 ---
 
@@ -425,6 +453,8 @@ Un video mostra lo strumento passo dopo passo: recuperare **link diretti** dagli
 
 <img src="https://img.youtube.com/vi/KWQblJgHV18/maxresdefault.jpg" alt="Tutorial Comparatore di immagini" width="100%">
 
+[↑ Torna all'indice](#indice)
+
 ---
 
 ## 14. Promemoria dei gesti
@@ -439,6 +469,8 @@ Un video mostra lo strumento passo dopo passo: recuperare **link diretti** dagli
 | Schermo intero | Pulsante quadrato o **Esc** per uscire | Pulsante quadrato |
 | Condividere | **Copia link di condivisione** | idem |
 | Selezione multipla | Pressione prolungata su una scheda | Pressione prolungata su una scheda |
+
+[↑ Torna all'indice](#indice)
 
 ---
 
