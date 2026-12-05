@@ -388,29 +388,29 @@ Astuce : l'export/import sert aussi à transférer votre historique d'un PC vers
 
 ## 13. 🛠️ Questions fréquentes et dépannage
 
-**"Erreur : lien invalide ou image lourde"**
+- **"Erreur : lien invalide ou image lourde"**
 Le lien n'est pas direct, l'image n'existe plus, ou l'hébergeur la refuse. Ouvrez le lien dans un nouvel onglet : vous devez voir l'image seule, sans page autour.
 
-**L'envoi d'un fichier échoue**
+- **L'envoi d'un fichier échoue**
 Vérifiez le format (JPEG, PNG, WebP, GIF, AVIF) et le poids (60 Mo maximum). Réessayez, ou envoyez l'image vous-même sur un hébergeur puis utilisez le mode URL.
 
-**"Trop de requêtes, réessayez dans quelques minutes"**
+- **"Trop de requêtes, réessayez dans quelques minutes"**
 Une limite protège le service (environ 150 requêtes toutes les 10 minutes par connexion). Patientez quelques minutes.
 
-**Mon historique a disparu**
+- **Mon historique a disparu**
 L'historique dépend de votre navigateur (données du site effacées, navigation privée, autre navigateur). Importez votre dernière sauvegarde `.json`.
 
-**Les deux images ne se superposent pas bien**
+- **Les deux images ne se superposent pas bien**
 Utilisez le panneau d'ajustement (section 7).
 
-**Le lien partagé n'affiche plus les images**
+- **Le lien partagé n'affiche plus les images**
 L'hébergeur les a probablement supprimées. Renvoyez-les et générez un nouveau lien.
 
-**Une image très lourde (plus de 100 millions de pixels) paraît moins nette sur mon téléphone**
+- **Une image très lourde (plus de 100 millions de pixels) paraît moins nette sur mon téléphone**
 Certains appareils limitent la mémoire graphique : l'image y est réduite automatiquement. Sur PC et tablette récente, la pleine résolution est conservée.
 
-**Mes images sont-elles privées ?**
-Elles sont hébergées publiquement chez l'hébergeur (ImgBB) ou celui que vous choisissez : toute personne ayant le lien peut les voir. N'envoyez pas d'image confidentielle. L'application n'utilise pas de cookies.
+- **Mes images sont-elles privées?**
+Elles sont hébergées publiquement chez l'hébergeur (ImgBB) ou celui que vous choisissez: toute personne ayant le lien peut les voir. N'envoyez pas d'image confidentielle. L'application n'utilise pas de cookies.
 
 ---
 
