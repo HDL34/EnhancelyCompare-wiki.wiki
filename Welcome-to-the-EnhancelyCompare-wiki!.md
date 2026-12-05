@@ -26,20 +26,20 @@ EnhancelyCompare is a lightweight, intuitive web tool for comparing two images s
 
 ## Table of Contents
 
-1. Getting started in 1 minute
-2. Exploring the screen
-3. Adding your two images
-4. Giving a title (automatically translated)
-5. Displaying the comparison
-6. Zooming and panning
-7. The BEFORE image adjustment panel
-8. Fullscreen
-9. Sharing your comparison
-10. History (sidebar)
-11. Backing up and restoring your history
-12. Language and theme
-13. Frequently asked questions and troubleshooting
-14. Gesture cheat sheet
+1. [Getting started in 1 minute](#1-getting-started-in-1-minute)
+2. [Exploring the screen](#2-exploring-the-screen)
+3. [Adding your two images](#3-adding-your-two-images)
+4. [Giving a title (automatically translated)](#4-giving-a-title-automatically-translated)
+5. [Displaying the comparison](#5-displaying-the-comparison)
+6. [Zooming and panning](#6-zooming-and-panning)
+7. [The BEFORE image adjustment panel](#7-the-before-image-adjustment-panel)
+8. [Fullscreen](#8-fullscreen)
+9. [Sharing your comparison](#9-sharing-your-comparison)
+10. [History (sidebar)](#10-history-sidebar)
+11. [Backing up and restoring your history](#11-backing-up-and-restoring-your-history)
+12. [Language and theme](#12-language-and-theme)
+13. [Frequently asked questions and troubleshooting](#13-frequently-asked-questions-and-troubleshooting)
+14. [Gesture cheat sheet](#14-gesture-cheat-sheet)
 
 ---
 
