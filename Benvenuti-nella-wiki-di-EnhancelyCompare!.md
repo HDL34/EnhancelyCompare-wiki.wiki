@@ -315,30 +315,34 @@ Miniatura, titolo (nella tua lingua), data di scatto della foto (se presente nei
 
 <br>
 
-Se si importa la cronologia con voci identiche al file JSON, verrà visualizzata una finestra di dialogo che chiede se si desidera "sostituire", "aggiungere una copia" o semplicemente "annullare". Inoltre, un interruttore (disattivato per impostazione predefinita) consente di passare alla modalità "Sostituisci tutto"/"Annulla tutto", per sostituire in un'unica operazione tutte le voci identiche. È possibile chiudere la finestra popup in qualsiasi momento utilizzando la piccola croce in alto a destra.
+### Modalità modifica
 
-<img src="https://github.com/user-attachments/assets/58915040-a58a-49ec-872e-27e54dfec0c3" alt="image" style="max-width: 100%; height: auto;">
-<img src="https://github.com/user-attachments/assets/bc828d14-81f4-434e-9e5d-8c476cc9b227" alt="image" style="max-width: 100%; height: auto;">
+Aprire una scheda ti inserisce in **modalità modifica**: qualsiasi modifica a titolo, link o impostazione viene salvata direttamente in quella voce. Il pulsante verde **Esci dalla modalità modifica** ti riporta a ciò che avevi prima, senza modificare la voce.
 
-<br>
+<img src="https://github.com/user-attachments/assets/4850a981-c020-4606-b866-d34d136494d4" alt="image" style="max-width: 100%; height: auto;">
 
-Se desideri esportare o eliminare parte della cronologia in uno o due clic, puoi tenere premuto (circa 2 secondi) su una delle voci e queste verranno selezionate tutte.
+### Selezione multipla e riorganizzazione
+
+- **Pressione prolungata** (circa 2 secondi) su una scheda: attiva la selezione multipla. Compaiono delle caselle di spunta.
 
 <img src="https://github.com/user-attachments/assets/9d992110-7112-4ee5-b8e2-5d74a15e30f8" alt="image" style="max-width: 100%; height: auto;">
 
-Potrai quindi selezionare una o più voci che desideri esportare o eliminare. Esempio:
+- Seleziona poi una o più voci da esportare o eliminare. Esempio:
 
 <img src="https://github.com/user-attachments/assets/f6f1e94b-1021-439b-b361-ac1ab2fe63b8" alt="image" style="max-width: 100%; height: auto;">
 
-Naturalmente, è disponibile il pulsante "Seleziona tutto" per selezionare tutte le voci. Questa funzione è ideale se si desidera escludere alcune voci (ad esempio, 2 o 3) da un numero elevato di voci della cronologia.
+- Una piccola barra propone: **seleziona tutto**, **elimina selezione**, **annulla**. Il pulsante **Esporta** esporta quindi solo la selezione.
+- In modalità selezione, **trascina e rilascia** una scheda (o un intero gruppo selezionato) per spostarla nell'elenco. Un bordo tratteggiato mostra dove atterrerà e l'elenco scorre automaticamente vicino ai bordi.
+
+- **Seleziona tutto** spunta tutte le voci con un clic (comodo per deselezionarne poi qualcuna).
 
 <img src="https://github.com/user-attachments/assets/75c5c17c-1ed8-47fd-b2c5-d0f9768776e2" alt="image" style="max-width: 100%; height: auto;">
 
-Il terzo pulsante, invece, permette semplicemente di annullare l'operazione uscendo dalla modalità di selezione.
+- Il terzo pulsante esce semplicemente dalla modalità selezione.
 
 <img src="https://github.com/user-attachments/assets/62bdc8a4-ddbf-4f03-9522-3df9ec5da1ed" alt="image" style="max-width: 100%; height: auto;">
 
-### **Riorganizzazione delle voci della cronologia:**
+### Riorganizzazione delle voci della cronologia
 
 Sempre in modalità selezione, è possibile spostare le voci della cronologia, sia singolarmente che a gruppi.
 
@@ -347,69 +351,95 @@ Sempre in modalità selezione, è possibile spostare le voci della cronologia, s
      width="36%"
      height="auto">
 
-### **Modalità modifica:**
+---
 
-Quando apri un confronto a partire dagli elementi creati, appare il pulsante "Esci dalla modalità modifica". In questo modo, non è necessario aggiornare la pagina per uscire dal confronto che si sta visualizzando.
+## 11. Salvare e ripristinare la cronologia
 
-<img src="https://github.com/user-attachments/assets/a3a83797-9168-4f93-bf61-6ca9c5fc7265" alt="immagine" style="max-width: 100%; height: auto;">
+La tua cronologia viene salvata **nel tuo browser**. Scompare se svuoti i dati del sito o cambi dispositivo. **Esportala regolarmente.**
 
-### **Compatibilità estesa:**
-Funziona con i link di Google Drive e con qualsiasi servizio di hosting di immagini esterno, a condizione che siano link diretti: altrimenti il confronto non può essere generato. Funziona perfettamente su dispositivi touch come smartphone e tablet.
+- **Esporta**: scarica un file `enhancely-history-AAAA-MM-GG.json` contenente tutta la cronologia.
+- **Importa**: seleziona uno o più file `.json` esportati. Le nuove voci vengono aggiunte in coda.
+- Se una voce esiste già (stesse immagini PRIMA/DOPO), una finestra propone:
+  - **Sostituisci**: l'importazione sovrascrive la voce esistente;
+  - **Aggiungi una copia**: mantiene entrambe, la copia viene inserita sotto l'originale;
+  - **Annulla** (o la crocetta): interrompe l'intera importazione.
+- L'interruttore **«Applica a tutto il lotto»** trasforma i pulsanti in **Sostituisci tutto** / **Annulla tutto** per non ricevere più richieste.
 
-### **Interfaccia personalizable:**
-* Passa dalla modalità scura a quella chiara in base alle tue preferenze.
-* Controllo intelligente del tema in base alle impostazioni predefinite del browser.
+<img src="https://github.com/user-attachments/assets/58915040-a58a-49ec-872e-27e54dfec0c3" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/bc828d14-81f4-434e-9e5d-8c476cc9b227" alt="image" alt="image" style="max-width: 100%; height: auto;">
 
-### **Multilingue:**
-* Supporto integrato per cambiare la lingua in un clic. Cinque lingue disponibili:
-    - Francese
-    - Inglese
-    - Tedesco
-    - Italiano
-    - Spagnolo
-* Controllo intelligente della lingua predefinita in base alla lingua del browser. Se la lingua non è disponibile, il sistema utilizzerà l'inglese.
+Suggerimento: l'esportazione/importazione serve anche per trasferire la cronologia da un PC a uno smartphone.
 
-### **Altri elementi grafici:**
-* Contatore di visite in basso a destra (potrebbe non essere visibile con AdBlock attivo).
-* Link GitHub alla documentazione a sinistra dei crediti.
+---
 
-# 🚀 **Come usarlo?**
+## 12. Lingua e tema
 
-### **Recuperare i link (se la modalità "Incolla link URL" è attiva):**
-Copia l'URL delle immagini (Google Drive, Imgur o altro).
+- **Lingua**: menu a bandiere nell'intestazione (francese, inglese, tedesco, italiano, spagnolo). All'inizio viene scelta la lingua del tuo browser. Scorrere la rotellina del mouse sul pulsante fa scorrere le lingue.
 
-### **Configurare la visualizzazione:**
-Incolla i link nei campi corrispondenti e aggiungi un titolo di confronto. Verrà tradotto automaticamente nelle altre lingue, nei campi titolo corrispondenti.
+- **Tema**: pulsante **Modalità chiara / Modalità scura** (sole o luna su schermi piccoli). La tua scelta viene memorizzata. Alla prima visita, il tema segue quello del tuo browser o del sistema e la lingua dell'interfaccia segue quella del tuo browser (inglese se non disponibile).
 
-### **Usare i pulsanti "Sfoglia" (se la modalità "Carica via ImgBB" è attiva):**
-Seleziona il file dalla tua cartella locale per importarlo.
-Oppure trascina le tue immagini direttamente (drag and drop).
+### Altri elementi grafici
 
-### **Generare:**
-Clicca sul pulsante "Genera visualizzazione" per visualizzare il confronto se sei nella modalità "Incolla link URL", oppure su "Convalida caricamento" se sei nella modalità "Carica via ImgBB".
+  - Contatore visite in fondo alla pagina, a destra dei crediti (non visibile se è attivo un blocco annunci).
+  - Link GitHub alla documentazione del comparatore di immagini, a sinistra dei crediti.
 
-### **Analizzare:**
-Utilizza il mouse su PC o le dita su uno schermo touch per ingrandire aree specifiche, se necessario.
+---
 
-### **Copia del link:**
-Clicca su "Copia link di condivisione" per generare un link.
+## 13. 🛠️ Domande frequenti e risoluzione dei problemi
 
+**«Errore: link non valido o immagine pesante»**
+Il link non è diretto, l'immagine non esiste più o l'host la blocca. Apri il link in una nuova scheda: devi vedere solo l'immagine, senza pagina intorno.
 
-## 📺 Tutorial: Come usare lo strumento di confronto
+**Il caricamento di un file non riesce**
+Controlla il formato (JPEG, PNG, WebP, GIF, AVIF) e il peso (massimo 60 MB). Riprova oppure carica tu stesso l'immagine su un host e poi usa la modalità URL.
 
-Impara a integrare le tue immagini e a generare una visualizzazione comparativa in pochi clic. Questo video ti mostra come recuperare **link diretti** da diversi servizi di hosting di immagini compatibili.
+**«Troppe richieste, riprova tra qualche minuto»**
+Un limite protegge il servizio (circa 150 richieste ogni 10 minuti per connessione). Attendi qualche minuto.
+
+**La mia cronologia è scomparsa**
+La cronologia dipende dal tuo browser (dati del sito cancellati, navigazione privata, altro browser). Importa il tuo ultimo backup `.json`.
+
+**Le due immagini non si sovrappongono bene**
+Usa il pannello di regolazione (sezione 7).
+
+**Il link condiviso non mostra più le immagini**
+Probabilmente l'host le ha eliminate. Caricale di nuovo e genera un nuovo link.
+
+**Un'immagine molto pesante (oltre 100 milioni di pixel) appare meno nitida sul mio telefono**
+Alcuni dispositivi limitano la memoria grafica: l'immagine viene ridotta automaticamente. Su PC e tablet recenti viene mantenuta la piena risoluzione.
+
+**Le mie immagini sono private?**
+Sono ospitate pubblicamente presso l'host (ImgBB) o quello che scegli tu: chiunque abbia il link può vederle. Non inviare immagini riservate. L'applicazione non utilizza cookie.
+
+---
+
+## 📺 Tutorial video
+
+Un video mostra lo strumento passo dopo passo: recuperare **link diretti** dagli host compatibili (Zupimages, Freeimage.host, ImgBB, Postimages, Imgur), modificare i titoli nelle cinque lingue, usare lo schermo intero e generare un link di condivisione:
 
 ![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)
 
 <p align="center">
-<a href="https://www.youtube.com/watch?v=KWQblJgHV18">
-<img src="https://img.youtube.com/vi/KWQblJgHV18/maxresdefault.jpg" alt="Tutorial Comparatore di immagini" width="100%">
-</a>
-</p>
 
-### 🛠️ Punti chiave affrontati:
-* **Hosting di immagini:** Utilizzo di Zupimages, Freeimage.host, ImgBB, PostImage e Imgur.
-* **Estrazione di link diretti:** Come recuperare l'URL che termina in `.jpg`, `.png` o `.webp` (indispensabile per la visualizzazione).
-* **Personalizzazione:** Modifica dei titoli (FR, EN, IT, ES, DE) e gestione della modalità a schermo intero.
-* **Condivisione:** Generazione di un link unico per condividere il tuo confronto. Ho aggiunto l'API di TinyURL per abbreviare il link di condivisione. Quindi si aprirà una nuova finestra, ma puoi cliccare sull'area di anteprima per accedere direttamente al confronto delle immagini.
-* **Risoluzione:** Supporto per immagini ad alta risoluzione. Si prega di notare che il caricamento delle immagini potrebbe richiedere un po' più di tempo prima che vengano visualizzate.
+<a href="https://www.youtube.com/watch?v=KWQblJgHV18">
+
+<img src="https://img.youtube.com/vi/KWQblJgHV18/maxresdefault.jpg" alt="Tutorial Comparatore di immagini" width="100%">
+
+---
+
+## 14. Promemoria dei gesti
+
+| Voglio... | PC | Mobile |
+| --- | --- | --- |
+| Confrontare | Trascinare il cursore bianco | Trascinare il cursore bianco |
+| Ingrandire / ridurre | Rotellina o **+** / **-** | Pizzicare o **+** / **-** |
+| Zoomare velocemente su un punto | Doppio clic | Doppio tocco |
+| Spostarmi (con zoom) | Trascinare | Trascinare |
+| Riallineare l'immagine PRIMA | Ingranaggio > sblocca > trascina / rotellina / clic destro | Ingranaggio > sblocca > trascina / pizzica |
+| Schermo intero | Pulsante quadrato o **Esc** per uscire | Pulsante quadrato |
+| Condividere | **Copia link di condivisione** | idem |
+| Selezione multipla | Pressione prolungata su una scheda | Pressione prolungata su una scheda |
+
+---
+
+*EnhancelyCompare - Creato da Harald de Luca. Sostieni il progetto: <https://paypal.me/HaraldDL>*
