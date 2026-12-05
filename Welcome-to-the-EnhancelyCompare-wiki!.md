@@ -57,6 +57,8 @@ That's it. The rest of this manual details each feature.
 
 > Video: a tutorial shows how to get direct links from image hosts: <https://www.youtube.com/watch?v=KWQblJgHV18>
 
+[↑ Back to Table of Contents](#table-of-contents)
+
 ---
 
 ## 2. Exploring the screen
@@ -70,6 +72,8 @@ That's it. The rest of this manual details each feature.
 | **Footer** | Link to the GitHub wiki, credits, visit counter |
 
 > When you open a **shared link**, only the comparison is displayed: the sidebar, creation panel, and adjustment panel are hidden.
+
+[↑ Back to Table of Contents](#table-of-contents)
 
 ---
 
@@ -122,6 +126,8 @@ The comparison is back in the right order.
 
 <img src="https://github.com/user-attachments/assets/95cc1236-1028-4df8-afa5-8e683843982a" alt="image" style="max-width: 100%; height: auto;">
 
+[↑ Back to Table of Contents](#table-of-contents)
+
 ---
 
 ## 4. Giving a title (automatically translated)
@@ -133,6 +139,8 @@ There are five title fields: French, English, German, Italian, Spanish.
 - Warning: if you edit a field later, the other four are **overwritten** by the new translation, even if you had customized them.
 - A single word is sometimes translated poorly: prefer a short phrase.
 - Without a title, a default title is displayed ("Image comparison").
+
+[↑ Back to Table of Contents](#table-of-contents)
 
 ---
 
@@ -147,6 +155,8 @@ In the comparison area:
 - You can grab it anywhere along its vertical bar, using either a mouse or touch.
 
 Good to know: the BEFORE image is rendered **pixel by pixel** (useful for judging low resolution), while the AFTER image is **smoothed** for a crisp look, even at high zoom.
+
+[↑ Back to Table of Contents](#table-of-contents)
 
 ---
 
@@ -172,6 +182,10 @@ Zooming applies to **both images at once**, to compare the exact same area. It r
      alt="image"
      width="100%"
      height="auto">
+
+[↑ Back to Table of Contents](#table-of-contents)
+
+---
 
 ## 7. BEFORE image adjustment panel:
 
@@ -251,6 +265,10 @@ To the right of the slider, zooming and panning remain those of the entire compa
 
 Recommended workflow: do a rough alignment with direct adjustment, then refine with the sliders and typed values.
 
+[↑ Back to Table of Contents](#table-of-contents)
+
+---
+
 ## 8. Fullscreen
 
 The square button in the bottom-right corner of the comparison area enters (and exits) **fullscreen**. You can also exit with the **Esc** key.
@@ -266,6 +284,8 @@ The square button in the bottom-right corner of the comparison area enters (and 
      alt="image"
      width="50%"
      height="auto">
+
+[↑ Back to Table of Contents](#table-of-contents)
 
 ---
 
@@ -283,6 +303,8 @@ Your recipients:
 - have access neither to your history nor to your creation settings.
 
 > Images must remain online at their URL: if the host deletes them, the link will no longer display them.
+
+[↑ Back to Table of Contents](#table-of-contents)
 
 ---
 
@@ -352,6 +374,7 @@ While in selection mode, you can move history entries—either individually or a
      width="36%"
      height="auto">
 
+[↑ Back to Table of Contents](#table-of-contents)
 
 ---
 
@@ -372,6 +395,8 @@ Your history is stored **in your browser**. It disappears if you clear site data
 
 Tip: exporting/importing is also useful for transferring your history from a PC to a smartphone.
 
+[↑ Back to Table of Contents](#table-of-contents)
+
 ---
 
 ## 12. Language and theme
@@ -384,6 +409,8 @@ Tip: exporting/importing is also useful for transferring your history from a PC 
 
   - Visit counter at the bottom of the page, to the right of the credits (hidden if an ad blocker is enabled).
   - GitHub link to the image comparator documentation, to the left of the credits.
+
+[↑ Back to Table of Contents](#table-of-contents)
 
 ---
 
@@ -427,6 +454,8 @@ A video walks through the tool step by step: getting **direct links** from suppo
 
 <img src="https://img.youtube.com/vi/KWQblJgHV18/maxresdefault.jpg" alt="Image Comparator Tutorial" width="100%">
 
+[↑ Back to Table of Contents](#table-of-contents)
+
 ---
 
 ## 14. Gesture cheat sheet
@@ -441,6 +470,8 @@ A video walks through the tool step by step: getting **direct links** from suppo
 | Fullscreen | Square button or **Esc** to exit | Square button |
 | Share | **Copy share link** | same |
 | Multi-select | Long press on a card | Long press on a card |
+
+[↑ Back to Table of Contents](#table-of-contents)
 
 ---
 
