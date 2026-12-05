@@ -4,7 +4,6 @@
 
 Applicazione online: <https://enhancelycompare.pages.dev>
 
-- Video tutorial: <https://www.youtube.com/watch?v=KWQblJgHV18>
 - Autore: Harald de Luca
 
 EnhancelyCompare è uno strumento web leggero e intuitivo per confrontare due immagini affiancate. Consente un'analisi visiva precisa grazie allo zoom, offre temi chiaro e scuro e funziona sia su PC sia su smartphone e tablet. L'ho sviluppato con l'aiuto di Google Gemini e poi con Claude Sonnet.
