@@ -358,8 +358,6 @@ Aprire una scheda ti inserisce in **modalità modifica**: qualsiasi modifica a t
 
 <img src="https://github.com/user-attachments/assets/ff6967c0-674e-4fa6-9844-87f6e7194fad" alt="image" style="max-width: 100%; height: auto;">
 
-- In modalità selezione, **trascina e rilascia** una scheda (o un intero gruppo selezionato) per spostarla nell'elenco. Un bordo tratteggiato mostra dove atterrerà e l'elenco scorre automaticamente vicino ai bordi.
-
 - **Seleziona tutto** spunta tutte le voci con un clic (comodo per deselezionarne poi qualcuna).
 
 <img src="https://github.com/user-attachments/assets/75c5c17c-1ed8-47fd-b2c5-d0f9768776e2" alt="image" style="max-width: 100%; height: auto;">
@@ -370,7 +368,7 @@ Aprire una scheda ti inserisce in **modalità modifica**: qualsiasi modifica a t
 
 ### Riorganizzazione delle voci della cronologia
 
-Sempre in modalità selezione, è possibile spostare le voci della cronologia, sia singolarmente che a gruppi.
+In modalità selezione, **trascina e rilascia** una scheda (o un intero gruppo selezionato) per spostarla nell'elenco. Un bordo tratteggiato mostra dove atterrerà e l'elenco scorre automaticamente vicino ai bordi.
 
 <img src="https://github.com/user-attachments/assets/1938e531-eb74-477c-9d45-1a11c85b5b2d"
      alt="image"
