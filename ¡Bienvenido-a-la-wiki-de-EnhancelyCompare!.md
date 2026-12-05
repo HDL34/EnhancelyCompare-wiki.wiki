@@ -316,30 +316,34 @@ Miniatura, título (en su idioma), fecha de captura de la foto (si figura en sus
 
 <br>
 
-Si importa el historial cuando tiene entradas idénticas al archivo json, aparecerá una ventana emergente preguntándole si desea "reemplazar", "agregar una copia" o simplemente "cancelar". Asimismo, un interruptor (desactivado por defecto) permite cambiar al modo «Reemplazar todo» / «Cancelar todo» para reemplazar de una sola vez todas las entradas idénticas. En cualquier momento, puede cerrar la ventana emergente mediante la pequeña cruz situada en la parte superior derecha.
+### Modo edición
 
-<img src="https://github.com/user-attachments/assets/df99ccc2-c7ec-4c37-96b4-1ab00e8c47bc" alt="image" style="max-width: 100%; height: auto;">
-<img src="https://github.com/user-attachments/assets/82e546b0-b98c-46a5-a660-5a6100de2932" alt="image" style="max-width: 100%; height: auto;">
+Abrir una tarjeta le coloca en **modo edición**: cualquier cambio de título, enlace o ajuste se guarda directamente en esa entrada. El botón verde **Salir del modo edición** le devuelve a lo que tenía antes, sin modificar la entrada.
 
-<br>
+<img src="https://github.com/user-attachments/assets/4850a981-c020-4606-b866-d34d136494d4" alt="image" style="max-width: 100%; height: auto;">
 
-Si desea exportar o eliminar parte del historial en 1 o 2 clics, puede mantener pulsada (aproximadamente 2 segundos) una de las entradas y todas entrarán en modo de selección.
+### Selección múltiple y reorganización
+
+- **Pulsación larga** (unos 2 segundos) en una tarjeta: activa la selección múltiple. Aparecen casillas de verificación.
 
 <img src="https://github.com/user-attachments/assets/0f3f5e7d-1e5d-4b40-bf1e-ebbe8b5a48cd" alt="image" style="max-width: 100%; height: auto;">
 
-A continuación, puede seleccionar una o más entradas que desee exportar o eliminar. Ejemplo:
+- Seleccione después una o más entradas para exportar o eliminar. Ejemplo:
 
 <img src="https://github.com/user-attachments/assets/dade1c77-89ec-4eac-834a-655c96e1d372" alt="image" style="max-width: 100%; height: auto;">
 
-Por supuesto, tiene el botón "Seleccionar todo" para seleccionar todas las entradas. Esto es ideal si desea restar algunas entradas (por ejemplo, 2 o 3) de un gran número de entradas del historial.
+- Una pequeña barra ofrece: **seleccionar todo**, **eliminar selección**, **cancelar**. El botón **Exportar** exporta entonces solo la selección.
+- En el modo de selección, **arrastre y suelte** una tarjeta (o todo un grupo seleccionado) para moverla en la lista. Un marco discontinuo muestra dónde caerá, y la lista se desplaza sola cerca de los bordes.
+
+- **Seleccionar todo** marca todas las entradas de un clic (práctico para desmarcar luego algunas).
 
 <img src="https://github.com/user-attachments/assets/f62fdfb7-c8d7-4930-8ce1-665f94c2d448" alt="image" style="max-width: 100%; height: auto;">
 
-Y el tercer botón simplemente permite cancelar saliendo del modo de selección.
+- El tercer botón simplemente sale del modo de selección.
 
 <img src="https://github.com/user-attachments/assets/db88bf78-06e3-4bc4-94ed-0734cf577646" alt="image" style="max-width: 100%; height: auto;">
 
-### **Reorganización de las entradas del historial:**
+### Reorganización de las entradas del historial
 
 Siempre dentro del modo de selección, puede mover las entradas del historial, ya sea de forma individual o por grupos.
 
@@ -348,69 +352,95 @@ Siempre dentro del modo de selección, puede mover las entradas del historial, y
      width="36%"
      height="auto">
 
-### **Modo edición:**
+---
 
-Al abrir una comparación desde las entradas creadas, aparece un botón «Salir del modo edición». De este modo, no es necesario actualizar la página para salir de la comparación que se está visualizando.
+## 11. Guardar y restaurar su historial
 
-<img src="https://github.com/user-attachments/assets/6950024f-2604-44fb-9304-e995b47e2049" alt="image" style="max-width: 100%; height: auto;">
+Su historial se almacena **en su navegador**. Desaparece si borra los datos del sitio o cambia de dispositivo. **Expórtelo con regularidad.**
 
-### **Compatibilidad extendida:**
-Funciona con enlaces de Google Drive y con cualquier servicio externo de alojamiento de imágenes, siempre que sean enlaces directos: de lo contrario, la comparación no podrá generarse. Funciona perfectamente en dispositivos táctiles como smartphones y tablets.
+- **Exportar**: descarga un archivo `enhancely-history-AAAA-MM-DD.json` que contiene todo el historial.
+- **Importar**: seleccione uno o varios archivos `.json` exportados. Las nuevas entradas se añaden a continuación.
+- Si ya existe una entrada (mismas imágenes ANTES/DESPUÉS), una ventana ofrece:
+  - **Reemplazar**: la importación sobrescribe la entrada existente;
+  - **Añadir una copia**: conserva ambas, y la copia se coloca debajo del original;
+  - **Cancelar** (o la cruz): detiene toda la importación.
+- El interruptor **«Aplicar a todo el lote»** convierte los botones en **Reemplazar todo** / **Cancelar todo** para no volver a preguntar.
 
-### **Interfaz personalizable:**
-* Cambie entre modo oscuro y claro según sus preferencias.
-* Control inteligente del tema basado en la configuración predeterminada del navegador.
+<img src="https://github.com/user-attachments/assets/df99ccc2-c7ec-4c37-96b4-1ab00e8c47bc" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/82e546b0-b98c-46a5-a660-5a6100de2932" alt="image" alt="image" style="max-width: 100%; height: auto;">
 
-### **Multilingüe:**
-* Soporte integrado para cambiar el idioma en un clic. Cinco idiomas disponibles:
-    - Francés
-    - Inglés
-    - Alemán
-    - Italiano
-    - Español
-* Selección inteligente del idioma basada en el navegador. Si el idioma no está disponible, se usará el inglés por defecto.
+Consejo: exportar/importar también sirve para transferir su historial de un PC a un smartphone.
 
-### **Otros elementos gráficos:**
-* Contador de visitas añadido en la parte inferior derecha (puede ser invisible con bloqueadores de anuncios).
-* Enlace de GitHub a la documentación añadido a la izquierda de los créditos.
+---
 
-# 🚀 **¿Cómo utilizarlo?**
+## 12. Idioma y tema
 
-### **Obtener los enlaces (si el modo "Pegar enlaces URL" está activo):**
-Copie la URL de sus imágenes (Google Drive, Imgur u otro).
+- **Idioma**: menú de banderas en el encabezado (francés, inglés, alemán, italiano, español). Al principio se elige el idioma de su navegador. Desplazar la rueda del ratón sobre el botón recorre los idiomas.
 
-### **Configurar la visualización:**
-Pegue los enlaces en los campos correspondientes y asigne un título de comparación. Este se traducirá automáticamente a los demás idiomas, en los campos de título correspondientes.
+- **Tema**: botón **Modo claro / Modo oscuro** (sol o luna en pantallas pequeñas). Su elección queda guardada. En la primera visita, el tema sigue al de su navegador o sistema, y el idioma de la interfaz sigue al de su navegador (inglés si no está disponible).
 
-### **Usar botones "Explorar" (si el modo "Subir vía ImgBB" está activo):**
-Navegue hasta la carpeta de sus imágenes para importarlas.
-O arrastre y suelte sus imágenes directamente.
+### Otros elementos gráficos
 
-### **Generar:**
-Haga clic en el botón "Generar visualización" para mostrar la comparación si está en el modo "Pegar enlaces URL", o en "Confirmar la carga" si está en el modo "Subir vía ImgBB".
+  - Contador de visitas en la parte inferior de la página, a la derecha de los créditos (no visible si hay un bloqueador de anuncios activado).
+  - Enlace de GitHub a la documentación del comparador de imágenes, a la izquierda de los créditos.
 
-### **Analizar:**
-Utiliza el ratón en PC o los dedos en una pantalla táctil para ampliar zonas específicas si es necesario.
+---
 
-### **Copiar enlace:**
-Haga clic en "Copiar enlace de compartir" para generar un enlace.
+## 13. 🛠️ Preguntas frecuentes y solución de problemas
 
+**«Error: enlace no válido o imagen pesada»**
+El enlace no es directo, la imagen ya no existe o el alojamiento la bloquea. Abra el enlace en una pestaña nueva: debe ver solo la imagen, sin página alrededor.
 
-## 📺 Tutorial: Cómo utilizar la herramienta de comparación
+**La subida de un archivo falla**
+Compruebe el formato (JPEG, PNG, WebP, GIF, AVIF) y el tamaño (60 MB como máximo). Inténtelo de nuevo o suba usted mismo la imagen a un alojamiento y luego utilice el modo URL.
 
-Aprenda a integrar sus imágenes y a generar una visualización comparativa en unos pocos clics. Este vídeo le muestra cómo recuperar **enlaces directos** de diferentes servicios de alojamiento de imágenes compatibles.
+**«Demasiadas solicitudes, inténtelo de nuevo en unos minutos»**
+Un límite protege el servicio (unas 150 solicitudes cada 10 minutos por conexión). Espere unos minutos.
+
+**Mi historial ha desaparecido**
+El historial depende de su navegador (datos del sitio borrados, navegación privada, otro navegador). Importe su última copia de seguridad `.json`.
+
+**Las dos imágenes no se superponen bien**
+Utilice el panel de ajuste (sección 7).
+
+**El enlace compartido ya no muestra las imágenes**
+Probablemente el alojamiento las haya eliminado. Vuelva a subirlas y genere un nuevo enlace.
+
+**Una imagen muy pesada (más de 100 millones de píxeles) se ve menos nítida en mi teléfono**
+Algunos dispositivos limitan la memoria gráfica: la imagen se reduce automáticamente. En PC y tabletas recientes se conserva la resolución completa.
+
+**¿Son privadas mis imágenes?**
+Están alojadas públicamente en el alojamiento (ImgBB) o en el que usted elija: cualquier persona con el enlace puede verlas. No envíe imágenes confidenciales. La aplicación no utiliza cookies.
+
+---
+
+## 📺 Videotutorial
+
+Un vídeo muestra la herramienta paso a paso: obtener **enlaces directos** en alojamientos compatibles (Zupimages, Freeimage.host, ImgBB, Postimages, Imgur), editar los títulos en los cinco idiomas, usar la pantalla completa y generar un enlace para compartir:
 
 ![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)
 
 <p align="center">
-<a href="https://www.youtube.com/watch?v=KWQblJgHV18">
-<img src="https://img.youtube.com/vi/KWQblJgHV18/maxresdefault.jpg" alt="Tutorial Comparador de imágenes" width="100%">
-</a>
-</p>
 
-### 🛠️ Puntos clave abordados:
-* **Alojamiento de imágenes:** Uso de Zupimages, Freeimage.host, ImgBB, PostImage e Imgur.
-* **Extracción de enlaces directos:** Cómo recuperar la URL que termina en `.jpg`, `.png` o `.webp` (indispensable para la visualización).
-* **Personalización:** Modificación de los títulos (FR, EN, IT, ES, DE) y gestión del modo pantalla completa.
-* **Compartir:** Generación de un enlace único para compartir su comparación. He añadido la API de TinyURL para acortar el enlace para compartir. Por lo tanto, se abrirá una nueva ventana, pero puede hacer clic en el área de vista previa para acceder directamente a la comparación de imágenes.
-* **Resolución:** Soporte para imágenes de alta resolución. Tenga en cuenta que la carga de las imágenes puede tardar un poco más antes de mostrarse.
+<a href="https://www.youtube.com/watch?v=KWQblJgHV18">
+
+<img src="https://img.youtube.com/vi/KWQblJgHV18/maxresdefault.jpg" alt="Tutorial Comparador de imágenes" width="100%">
+
+---
+
+## 14. Guía rápida de gestos
+
+| Quiero... | PC | Móvil |
+| --- | --- | --- |
+| Comparar | Arrastrar el control deslizante blanco | Arrastrar el control deslizante blanco |
+| Acercar / alejar | Rueda o **+** / **-** | Pellizcar o **+** / **-** |
+| Acercar rápido a un punto | Doble clic | Doble toque |
+| Desplazarme (con zoom) | Arrastrar | Arrastrar |
+| Realinear la imagen ANTES | Rueda dentada > desbloquear > arrastrar / rueda / clic derecho | Rueda dentada > desbloquear > arrastrar / pellizcar |
+| Pantalla completa | Botón cuadrado o **Esc** para salir | Botón cuadrado |
+| Compartir | **Copiar enlace para compartir** | ídem |
+| Selección múltiple | Pulsación larga en una tarjeta | Pulsación larga en una tarjeta |
+
+---
+
+*EnhancelyCompare - Creado por Harald de Luca. Apoyar el proyecto: <https://paypal.me/HaraldDL>*
