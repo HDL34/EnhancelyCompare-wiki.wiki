@@ -355,6 +355,9 @@ Ouvrir une carte vous place en **mode édition** : tout changement de titre, de 
 <img src="https://github.com/user-attachments/assets/df129131-535c-406c-b6bf-51ff5cb3b575" alt="image" style="max-width: 100%; height: auto;">
 
 - Une petite barre propose : **tout sélectionner**, **supprimer la sélection**, **annuler**. Le bouton **Exporter** n'exporte alors que la sélection.
+
+<img src="https://github.com/user-attachments/assets/ff6967c0-674e-4fa6-9844-87f6e7194fad" alt="image" style="max-width: 100%; height: auto;">
+
 - En mode sélection, **glissez-déposez** une carte (ou tout un groupe sélectionné) pour la déplacer dans la liste. Un cadre pointillé montre où elle atterrira, et la liste défile toute seule près des bords.
 
 - **Tout sélectionner** coche toutes les entrées d'un clic (pratique pour en décocher ensuite quelques-unes).
