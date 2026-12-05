@@ -359,7 +359,14 @@ Ouvrir une carte vous place en **mode édition** : tout changement de titre, de 
 
 <img src="https://github.com/user-attachments/assets/ff6967c0-674e-4fa6-9844-87f6e7194fad" alt="image" style="max-width: 100%; height: auto;">
 
+### Réorganisation des entrées de l’historique
+
 - En mode sélection, **glissez-déposez** une carte (ou tout un groupe sélectionné) pour la déplacer dans la liste. Un cadre pointillé montre où elle atterrira, et la liste défile toute seule près des bords.
+
+<img src="https://github.com/user-attachments/assets/ef6f8ec8-6751-42a6-847a-75d50ddcab9a"
+     alt="image"
+     width="300"
+     height="auto">
 
 - **Tout sélectionner** coche toutes les entrées d'un clic (pratique pour en décocher ensuite quelques-unes).
 
@@ -368,15 +375,6 @@ Ouvrir une carte vous place en **mode édition** : tout changement de titre, de 
 - Le troisième bouton quitte simplement le mode sélection.
 
 <img src="https://github.com/user-attachments/assets/00e91e82-a848-4457-b007-c8e19e98ef96" alt="image" style="max-width: 100%; height: auto;">
-
-### Réorganisation des entrées de l’historique
-
-En mode sélection, vous pouvez déplacer des éléments de l’historique, individuellement ou par groupe.
-
-<img src="https://github.com/user-attachments/assets/ef6f8ec8-6751-42a6-847a-75d50ddcab9a"
-     alt="image"
-     width="300"
-     height="auto">
 
 [↑ Retour au sommaire](#sommaire)
 
