@@ -365,10 +365,6 @@ Votre historique est stocké **dans votre navigateur**. Il disparaît si vous vi
 
 Astuce : l'export/import sert aussi à transférer votre historique d'un PC vers un smartphone.
 
-### Mode édition
-
-Lorsque vous ouvrez une comparaison depuis les entrées créées, un bouton "Quitter le mode édition" apparaît. Ainsi pas besoin de devoir actualiser la page pour sortir de la comparaison en cours de visionnage.
-
 ---
 
 ## 12. Langue et thème
