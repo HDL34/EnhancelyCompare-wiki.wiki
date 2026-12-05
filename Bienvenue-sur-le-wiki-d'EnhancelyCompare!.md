@@ -349,7 +349,7 @@ En mode sélection, vous pouvez déplacer des éléments de l’historique, indi
 
 <img src="https://github.com/user-attachments/assets/ef6f8ec8-6751-42a6-847a-75d50ddcab9a"
      alt="image"
-     width="100"
+     width="300"
      height="auto">
 
 ---
