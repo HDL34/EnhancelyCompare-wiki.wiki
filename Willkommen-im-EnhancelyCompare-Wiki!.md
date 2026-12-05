@@ -26,20 +26,20 @@ EnhancelyCompare ist ein leichtgewichtiges und intuitives Web-Tool zum Gegenübe
 
 ## Inhaltsverzeichnis
 
-1. Erste Schritte in 1 Minute
-2. Den Bildschirm entdecken
-3. Ihre beiden Bilder hinzufügen
-4. Einen Titel vergeben (automatisch übersetzt)
-5. Den Vergleich anzeigen
-6. Zoomen und verschieben
-7. Das Anpassungspanel für das VORHER-Bild
-8. Vollbild
-9. Ihren Vergleich teilen
-10. Der Verlauf (Seitenleiste)
-11. Ihren Verlauf sichern und wiederherstellen
-12. Sprache und Design
-13. Häufig gestellte Fragen und Fehlerbehebung
-14. Spickzettel für Gesten
+1. [Erste Schritte in 1 Minute](#1-erste-schritte-in-1-minute)
+2. [Den Bildschirm entdecken](#2-den-bildschirm-entdecken)
+3. [Ihre beiden Bilder hinzufügen](#3-ihre-beiden-bilder-hinzufügen)
+4. [Einen Titel vergeben (automatisch übersetzt)](#4-einen-titel-vergeben-automatisch-übersetzt)
+5. [Den Vergleich anzeigen](#5-den-vergleich-anzeigen)
+6. [Zoomen und verschieben](#6-zoomen-und-verschieben)
+7. [Das Anpassungspanel für das VORHER-Bild](#7-das-anpassungspanel-für-das-vorher-bild)
+8. [Vollbild](#8-vollbild)
+9. [Ihren Vergleich teilen](#9-ihren-vergleich-teilen)
+10. [Der Verlauf (Seitenleiste)](#10-der-verlauf-seitenleiste)
+11. [Ihren Verlauf sichern und wiederherstellen](#11-ihren-verlauf-sichern-und-wiederherstellen)
+12. [Sprache und Design](#12-sprache-und-design)
+13. [Häufig gestellte Fragen und Fehlerbehebung](#13-häufig-gestellte-fragen-und-fehlerbehebung)
+14. [Spickzettel für Gesten](#14-spickzettel-für-gesten)
 
 ---
 
