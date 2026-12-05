@@ -355,6 +355,9 @@ Abrir una tarjeta le coloca en **modo edición**: cualquier cambio de título, e
 <img src="https://github.com/user-attachments/assets/dade1c77-89ec-4eac-834a-655c96e1d372" alt="image" style="max-width: 100%; height: auto;">
 
 - Una pequeña barra ofrece: **seleccionar todo**, **eliminar selección**, **cancelar**. El botón **Exportar** exporta entonces solo la selección.
+
+<img src="https://github.com/user-attachments/assets/ff6967c0-674e-4fa6-9844-87f6e7194fad" alt="image" style="max-width: 100%; height: auto;">
+
 - En el modo de selección, **arrastre y suelte** una tarjeta (o todo un grupo seleccionado) para moverla en la lista. Un marco discontinuo muestra dónde caerá, y la lista se desplaza sola cerca de los bordes.
 
 - **Seleccionar todo** marca todas las entradas de un clic (práctico para desmarcar luego algunas).
