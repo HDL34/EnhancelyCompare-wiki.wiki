@@ -8,20 +8,6 @@ Application en ligne : <https://enhancelycompare.pages.dev/>
 
 EnhancelyCompare est un outil web léger et intuitif pour comparer deux images côte à côte. Il permet une analyse visuelle précise grâce au zoom, propose des thèmes clair et sombre, et fonctionne aussi bien sur PC que sur smartphone et tablette. Je l'ai développé avec l'aide de Google Gemini et ensuite avec Claude Sonnet.
 
-<img src="https://github.com/user-attachments/assets/f7600fcc-1491-48d8-aacc-dc612cf19785" alt="image" style="max-width: 100%; height: auto;">
-
-<br>
-
-<img src="https://github.com/user-attachments/assets/a5ed8e1b-5535-43e6-9e7b-993ae31dec5f" alt="image" style="max-width: 100%; height: auto;">
-
-<br>
-
-<img src="https://github.com/user-attachments/assets/5facfc5d-73fb-41bf-b134-9931bfc70aee" alt="image" style="max-width: 100%; height: auto;">
-
-<br>
-
-<img src="https://github.com/user-attachments/assets/0cca1969-9788-40f9-9a56-a1c8b41409ff" alt="image" style="max-width: 100%; height: auto;">
-
 ---
 
 ## Sommaire
@@ -48,6 +34,21 @@ EnhancelyCompare est un outil web léger et intuitif pour comparer deux images c
 ## 1. Premiers pas en 1 minute
 
 1. Ouvrez l'application dans votre navigateur (PC, smartphone ou tablette).
+
+<img src="https://github.com/user-attachments/assets/f7600fcc-1491-48d8-aacc-dc612cf19785" alt="image" style="max-width: 100%; height: auto;">
+
+<br>
+
+<img src="https://github.com/user-attachments/assets/a5ed8e1b-5535-43e6-9e7b-993ae31dec5f" alt="image" style="max-width: 100%; height: auto;">
+
+<br>
+
+<img src="https://github.com/user-attachments/assets/5facfc5d-73fb-41bf-b134-9931bfc70aee" alt="image" style="max-width: 100%; height: auto;">
+
+<br>
+
+<img src="https://github.com/user-attachments/assets/0cca1969-9788-40f9-9a56-a1c8b41409ff" alt="image" style="max-width: 100%; height: auto;">
+
 2. Cliquez sur **Parcourir (AVANT)** et choisissez votre première image, puis **Parcourir (APRÈS)** pour la seconde.
 3. Cliquez sur **Valider le transfert**.
 4. Faites glisser le curseur blanc au milieu de l'image pour comparer.
