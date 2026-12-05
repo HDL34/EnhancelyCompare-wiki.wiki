@@ -359,8 +359,6 @@ Opening a card puts you in **edit mode**: any change to a title, link, or settin
 
 <img src="https://github.com/user-attachments/assets/ff6967c0-674e-4fa6-9844-87f6e7194fad" alt="image" style="max-width: 100%; height: auto;">
 
-- In selection mode, **drag and drop** a card (or an entire selected group) to move it within the list. A dashed outline shows where it will land, and the list scrolls automatically near the edges.
-
 - **Select all** checks all entries in one click (handy for unchecking a few afterward).
 
 <img src="https://github.com/user-attachments/assets/36af6baf-846b-43d8-a53b-bcaf747aad09" alt="image" style="max-width: 100%; height: auto;">
@@ -371,7 +369,7 @@ Opening a card puts you in **edit mode**: any change to a title, link, or settin
 
 ### Reorganizing history entries
 
-While in selection mode, you can move history entries—either individually or as a group.
+In selection mode, **drag and drop** a card (or an entire selected group) to move it within the list. A dashed outline shows where it will land, and the list scrolls automatically near the edges.
 
 <img src="https://github.com/user-attachments/assets/679bab5c-382e-4c65-b954-22c45f3a0059"
      alt="image"
