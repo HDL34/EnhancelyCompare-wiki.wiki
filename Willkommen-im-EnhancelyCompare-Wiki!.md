@@ -305,6 +305,7 @@ Ihre Empfänger:
 > Die Bilder müssen unter ihrer Adresse online bleiben: Löscht der Host sie, zeigt der Link sie nicht mehr an.
 
 [↑ Zurück zum Inhaltsverzeichnis](#inhaltsverzeichnis)
+
 ---
 
 ## 10. Der Verlauf (Seitenleiste)
@@ -373,6 +374,8 @@ Im Auswahlmodus können Sie Historien-Einträge verschieben – entweder einzeln
      width="36%"
      height="auto">
 
+[↑ Zurück zum Inhaltsverzeichnis](#inhaltsverzeichnis)
+
 ---
 
 ## 11. Ihren Verlauf sichern und wiederherstellen
@@ -392,6 +395,8 @@ Ihr Verlauf wird **in Ihrem Browser** gespeichert. Er verschwindet, wenn Sie Web
 
 Tipp: Der Export/Import eignet sich auch, um Ihren Verlauf von einem PC auf ein Smartphone zu übertragen.
 
+[↑ Zurück zum Inhaltsverzeichnis](#inhaltsverzeichnis)
+
 ---
 
 ## 12. Sprache und Design
@@ -404,6 +409,8 @@ Tipp: Der Export/Import eignet sich auch, um Ihren Verlauf von einem PC auf ein 
 
   - Besucherzähler unten auf der Seite, rechts neben den Credits (nicht sichtbar, wenn ein Werbeblocker aktiv ist).
   - GitHub-Link zur Dokumentation des Bildvergleichers, links neben den Credits.
+
+[↑ Zurück zum Inhaltsverzeichnis](#inhaltsverzeichnis)
 
 ---
 
@@ -447,6 +454,8 @@ Ein Video führt Schritt für Schritt durch das Tool: **Direktlinks** bei unters
 
 <img src="https://img.youtube.com/vi/KWQblJgHV18/maxresdefault.jpg" alt="Bildvergleich-Tutorial" width="100%">
 
+[↑ Zurück zum Inhaltsverzeichnis](#inhaltsverzeichnis)
+
 ---
 
 ## 14. Spickzettel für Gesten
@@ -461,6 +470,8 @@ Ein Video führt Schritt für Schritt durch das Tool: **Direktlinks** bei unters
 | Vollbild | Quadratschaltfläche oder **Esc** zum Beenden | Quadratschaltfläche |
 | Teilen | **Freigabelink kopieren** | ebenso |
 | Mehrfachauswahl | Langes Drücken auf eine Karte | Langes Drücken auf eine Karte |
+
+[↑ Zurück zum Inhaltsverzeichnis](#inhaltsverzeichnis)
 
 ---
 
