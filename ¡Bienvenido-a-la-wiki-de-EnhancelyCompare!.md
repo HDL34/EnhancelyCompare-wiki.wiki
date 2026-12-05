@@ -73,6 +73,7 @@ Eso es todo. El resto de este manual detalla cada función.
 
 > Cuando abra un **enlace compartido**, solo se muestra la comparación: la barra lateral, el panel de creación y el panel de ajuste permanecen ocultos.
 
+[↑ Volver al índice](#índice)
 
 ---
 
@@ -125,6 +126,8 @@ La comparación vuelve a estar en el sentido correcto.
 
 <img src="https://github.com/user-attachments/assets/d59dfeca-e221-4a1f-8e17-5a6c3419738d" alt="image" style="max-width: 100%; height: auto;">
 
+[↑ Volver al índice](#índice)
+
 ---
 
 ## 4. Asignar un título (traducido automáticamente)
@@ -136,6 +139,8 @@ Existen cinco campos de título: francés, inglés, alemán, italiano y español
 - Atención: si edita un campo más adelante, los otros cuatro se **sobrescriben** con la nueva traducción, incluso si los había personalizado.
 - Una palabra suelta a veces se traduce mal: prefiera una frase corta.
 - Sin título, se muestra un título predeterminado («Comparación de imágenes»).
+
+[↑ Volver al índice](#índice)
 
 ---
 
@@ -150,6 +155,8 @@ En el área de comparación:
 - Puede sujetarlo en cualquier punto de su barra vertical, tanto con el ratón como de forma táctil.
 
 Conviene saber: la imagen ANTES se muestra **píxel por píxel** (útil para evaluar la baja resolución), mientras que la imagen DESPUÉS se **suaviza** para ofrecer un aspecto nítido incluso con mucho zoom.
+
+[↑ Volver al índice](#índice)
 
 ---
 
@@ -175,6 +182,10 @@ El zoom se aplica a **ambas imágenes a la vez**, para comparar exactamente la m
      alt="image"
      width="100%"
      height="auto">
+
+[↑ Volver al índice](#índice)
+
+---
 
 ## 7. Panel de ajuste de la imagen ANTES:
 
@@ -254,6 +265,10 @@ A la derecha del control deslizante, el zoom y el desplazamiento siguen siendo l
 
 Método recomendado: haga un ajuste aproximado con el ajuste directo y luego afine con los controles deslizantes y los valores introducidos.
 
+[↑ Volver al índice](#índice)
+
+---
+
 ## 8. Pantalla completa
 
 <img src="https://github.com/user-attachments/assets/c2f70539-6400-4a7e-864a-57ac4ac5a578" alt="image" style="max-width: 100%; height: auto;">
@@ -269,6 +284,8 @@ El botón cuadrado en la esquina inferior derecha del área de comparación acti
      alt="image"
      width="50%"
      height="auto">
+
+[↑ Volver al índice](#índice)
 
 ---
 
@@ -286,6 +303,8 @@ Sus destinatarios:
 - no tienen acceso ni a su historial ni a sus ajustes de creación.
 
 > Las imágenes deben permanecer en línea en su dirección: si el proveedor de alojamiento las elimina, el enlace ya no las mostrará.
+
+[↑ Volver al índice](#índice)
 
 ---
 
@@ -355,6 +374,8 @@ Siempre dentro del modo de selección, puede mover las entradas del historial, y
      width="36%"
      height="auto">
 
+[↑ Volver al índice](#índice)
+
 ---
 
 ## 11. Guardar y restaurar su historial
@@ -374,6 +395,8 @@ Su historial se almacena **en su navegador**. Desaparece si borra los datos del 
 
 Consejo: exportar/importar también sirve para transferir su historial de un PC a un smartphone.
 
+[↑ Volver al índice](#índice)
+
 ---
 
 ## 12. Idioma y tema
@@ -386,6 +409,8 @@ Consejo: exportar/importar también sirve para transferir su historial de un PC 
 
   - Contador de visitas en la parte inferior de la página, a la derecha de los créditos (no visible si hay un bloqueador de anuncios activado).
   - Enlace de GitHub a la documentación del comparador de imágenes, a la izquierda de los créditos.
+
+[↑ Volver al índice](#índice)
 
 ---
 
@@ -429,6 +454,8 @@ Un vídeo muestra la herramienta paso a paso: obtener **enlaces directos** en al
 
 <img src="https://img.youtube.com/vi/KWQblJgHV18/maxresdefault.jpg" alt="Tutorial Comparador de imágenes" width="100%">
 
+[↑ Volver al índice](#índice)
+
 ---
 
 ## 14. Guía rápida de gestos
@@ -443,6 +470,8 @@ Un vídeo muestra la herramienta paso a paso: obtener **enlaces directos** en al
 | Pantalla completa | Botón cuadrado o **Esc** para salir | Botón cuadrado |
 | Compartir | **Copiar enlace para compartir** | ídem |
 | Selección múltiple | Pulsación larga en una tarjeta | Pulsación larga en una tarjeta |
+
+[↑ Volver al índice](#índice)
 
 ---
 
