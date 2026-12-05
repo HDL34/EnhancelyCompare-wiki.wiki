@@ -57,6 +57,8 @@ Das ist alles. Der Rest dieses Handbuchs erläutert jede Funktion im Detail.
 
 > Video: Ein Tutorial zeigt, wie Sie Direktlinks von Bildhostern erhalten: <https://www.youtube.com/watch?v=KWQblJgHV18>
 
+[↑ Zurück zum Inhaltsverzeichnis](#inhaltsverzeichnis)
+
 ---
 
 ## 2. Den Bildschirm entdecken
@@ -70,6 +72,8 @@ Das ist alles. Der Rest dieses Handbuchs erläutert jede Funktion im Detail.
 | **Fußzeile** | Link zum GitHub-Wiki, Credits, Besucherzähler |
 
 > Wenn Sie einen **geteilten Link** öffnen, wird nur der Vergleich angezeigt: Seitenleiste, Erstellungspanel und Anpassungspanel sind ausgeblendet.
+
+[↑ Zurück zum Inhaltsverzeichnis](#inhaltsverzeichnis)
 
 ---
 
@@ -122,6 +126,8 @@ Der Vergleich hat wieder die richtige Reihenfolge.
 
 <img src="https://github.com/user-attachments/assets/4f3ba6d7-66f0-438f-8556-408a572e9fbd" alt="image" style="max-width: 100%; height: auto;">
 
+[↑ Zurück zum Inhaltsverzeichnis](#inhaltsverzeichnis)
+
 ---
 
 ## 4. Einen Titel vergeben (automatisch übersetzt)
@@ -133,6 +139,8 @@ Es gibt fünf Titelfelder: Französisch, Englisch, Deutsch, Italienisch, Spanisc
 - Achtung: Wenn Sie ein Feld später bearbeiten, werden die anderen vier durch die neue Übersetzung **überschrieben**, selbst wenn Sie sie individuell angepasst hatten.
 - Ein einzelnes Wort wird manchmal schlecht übersetzt: Bevorzugen Sie einen kurzen Satz.
 - Ohne Titel wird ein Standardtitel angezeigt („Bildvergleich“).
+
+[↑ Zurück zum Inhaltsverzeichnis](#inhaltsverzeichnis)
 
 ---
 
@@ -147,6 +155,8 @@ Im Vergleichsbereich:
 - Sie können ihn an jeder beliebigen Stelle entlang seiner vertikalen Linie greifen, sowohl mit der Maus als auch per Touch.
 
 Gut zu wissen: Das VORHER-Bild wird **Pixel für Pixel** dargestellt (nützlich zur Beurteilung niedriger Auflösungen), während das NACHHER-Bild für eine klare Darstellung auch bei starkem Zoom **geglättet** wird.
+
+[↑ Zurück zum Inhaltsverzeichnis](#inhaltsverzeichnis)
 
 ---
 
@@ -172,6 +182,10 @@ Der Zoom gilt für **beide Bilder gleichzeitig**, um exakt denselben Bereich zu 
      alt="image"
      width="100%"
      height="auto">
+
+[↑ Zurück zum Inhaltsverzeichnis](#inhaltsverzeichnis)
+
+---
 
 ## 7. Anpassungspanel für das VORHER-Bild:
 
@@ -251,6 +265,10 @@ Rechts vom Schieberegler bleiben Zoom und Verschiebung die des gesamten Vergleic
 
 Empfohlene Methode: Grobausrichtung mit der direkten Anpassung vornehmen, danach mit den Schiebereglern und eingegebenen Werten verfeinern.
 
+[↑ Zurück zum Inhaltsverzeichnis](#inhaltsverzeichnis)
+
+---
+
 ## 8. Vollbild
 
 Die quadratische Schaltfläche unten rechts im Vergleichsbereich wechselt in den **Vollbildmodus** (und beendet ihn wieder). Sie können den Modus auch mit der **Esc**-Taste beenden.
@@ -266,6 +284,8 @@ Die quadratische Schaltfläche unten rechts im Vergleichsbereich wechselt in den
      alt="image"
      width="50%"
      height="auto">
+
+[↑ Zurück zum Inhaltsverzeichnis](#inhaltsverzeichnis)
 
 ---
 
@@ -284,6 +304,7 @@ Ihre Empfänger:
 
 > Die Bilder müssen unter ihrer Adresse online bleiben: Löscht der Host sie, zeigt der Link sie nicht mehr an.
 
+[↑ Zurück zum Inhaltsverzeichnis](#inhaltsverzeichnis)
 ---
 
 ## 10. Der Verlauf (Seitenleiste)
