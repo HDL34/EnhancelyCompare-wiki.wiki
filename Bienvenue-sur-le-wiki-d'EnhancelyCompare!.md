@@ -26,20 +26,20 @@ EnhancelyCompare est un outil web léger et intuitif pour comparer deux images c
 
 ## Sommaire
 
-1. Premiers pas en 1 minute
-2. Découvrir l'écran
-3. Ajouter vos deux images
-4. Donner un titre (traduit automatiquement)
-5. Afficher la comparaison
-6. Zoomer et se déplacer
-7. Le panneau d'ajustement de l'image AVANT
-8. Plein écran
-9. Partager votre comparaison
-10. L'historique (barre latérale)
-11. Sauvegarder et restaurer votre historique
-12. Langue et thème
-13. Questions fréquentes et dépannage
-14. Aide-mémoire des gestes
+1. [Premiers pas en 1 minute](#1-premiers-pas-en-1-minute)
+2. [Découvrir l'écran](#2-découvrir-lécran)
+3. [Ajouter vos deux images](#3-ajouter-vos-deux-images)
+4. [Donner un titre (traduit automatiquement)](#4-donner-un-titre-traduit-automatiquement)
+5. [Afficher la comparaison](#5-afficher-la-comparaison)
+6. [Zoomer et se déplacer](#6-zoomer-et-se-déplacer)
+7. [Le panneau d'ajustement de l'image AVANT](#7-le-panneau-dajustement-de-limage-avant)
+8. [Plein écran](#8-plein-écran)
+9. [Partager votre comparaison](#9-partager-votre-comparaison)
+10. [L'historique (barre latérale)](#10-lhistorique-barre-latérale)
+11. [Sauvegarder et restaurer votre historique](#11-sauvegarder-et-restaurer-votre-historique)
+12. [Langue et thème](#12-langue-et-thème)
+13. [Questions fréquentes et dépannage](#13-questions-fréquentes-et-dépannage)
+14. [Aide-mémoire des gestes](#14-aide-mémoire-des-gestes)
 
 ---
 
