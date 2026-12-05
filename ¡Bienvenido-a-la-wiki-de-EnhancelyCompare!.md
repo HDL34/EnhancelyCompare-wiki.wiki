@@ -57,6 +57,7 @@ Eso es todo. El resto de este manual detalla cada función.
 
 > Vídeo: un tutorial muestra cómo obtener enlaces directos desde alojamientos de imágenes: <https://www.youtube.com/watch?v=KWQblJgHV18>
 
+
 ---
 
 ## 2. Descubrir la pantalla
