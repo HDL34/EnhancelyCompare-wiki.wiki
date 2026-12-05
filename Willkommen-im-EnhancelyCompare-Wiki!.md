@@ -316,30 +316,34 @@ Miniaturansicht, Titel (in Ihrer Sprache), Aufnahmedatum des Fotos (falls in den
 
 <br>
 
-Wenn Sie den Verlauf importieren, während Einträge vorhanden sind, die mit der JSON-Datei identisch sind, erscheint ein Popup-Fenster mit der Frage, ob Sie "ersetzen", "eine Kopie hinzufügen" oder einfach "abbrechen" möchten. Zudem gibt es einen Umschalter (standardmäßig deaktiviert), mit dem Sie in den Modus „Alles ersetzen“ / „Alles verwerfen“ wechseln können, um alle identischen Einträge auf einmal zu ersetzen. Sie können das Popup-Fenster jederzeit über das kleine Kreuz oben rechts schließen.
+### Bearbeitungsmodus
 
-<img src="https://github.com/user-attachments/assets/030bed3f-e963-4008-a47b-3eb5a3bb7a9a" alt="image" style="max-width: 100%; height: auto;">
-<img src="https://github.com/user-attachments/assets/67bf074b-0722-42c9-9dae-08b8e1ada38c" alt="image" style="max-width: 100%; height: auto;">
+Beim Öffnen einer Karte befinden Sie sich im **Bearbeitungsmodus**: Jede Änderung an einem Titel, Link oder einer Einstellung wird direkt in diesem Eintrag gespeichert. Die grüne Schaltfläche **Bearbeitungsmodus beenden** bringt Sie zurück zu dem, was Sie vorher hatten, ohne den Eintrag zu verändern.
 
-<br>
+<img src="https://github.com/user-attachments/assets/7ffccbcd-42d7-4edf-a0bb-ea277ae09f40" alt="image" style="max-width: 100%; height: auto;">
 
-Wenn Sie einen Teil des Verlaufs mit ein oder zwei Klicks exportieren oder löschen möchten, können Sie einen der Einträge (+/- 2 Sekunden) gedrückt halten, wodurch alle Einträge in den Auswahlmodus versetzt werden.
+### Mehrfachauswahl und Neuordnung
+
+- **Langes Drücken** (ca. 2 Sekunden) auf eine Karte: aktiviert die Mehrfachauswahl. Kontrollkästchen erscheinen.
 
 <img src="https://github.com/user-attachments/assets/34aa3d76-862a-475c-8e0b-185a904d1b56" alt="image" style="max-width: 100%; height: auto;">
 
-Anschließend können Sie einen oder mehrere Einträge auswählen, die Sie exportieren oder löschen möchten. Beispiel:
+- Wählen Sie anschließend einen oder mehrere Einträge zum Exportieren oder Löschen aus. Beispiel:
 
-<img src="https://github.com/user-attachments/assets/dd696a8e-10a1-49e1-a9a5-897f0abc9a6f" alt="image" style="max-width: 150%; height: auto;">
+<img src="https://github.com/user-attachments/assets/dd696a8e-10a1-49e1-a9a5-897f0abc9a6f" alt="image" style="max-width: 100%; height: auto;">
 
-Selbstverständlich steht Ihnen die Schaltfläche „Alle auswählen“ zur Verfügung, um alle Einträge auszuwählen. Dies ist ideal, wenn Sie einige wenige Einträge (z. B. 2 oder 3) aus einer großen Anzahl von Verlaufseinträgen entfernen möchten.
+- Eine kleine Leiste bietet: **Alle auswählen**, **Auswahl löschen**, **Abbrechen**. Die Schaltfläche **Exportieren** exportiert dann nur die Auswahl.
+- **Ziehen Sie per Drag-and-drop** im Auswahlamodus eine Karte (oder eine gesamte ausgewählte Gruppe), um sie in der Liste zu verschieben. Ein gestrichelter Rahmen zeigt, wo sie landet, und die Liste scrollt an den Rändern automatisch.
+
+- **Alle auswählen** aktiviert alle Einträge mit einem Klick (praktisch, um danach einzelne abzuwählen).
 
 <img src="https://github.com/user-attachments/assets/9ba11926-e6ac-427e-946c-87f7a264ebfd" alt="image" style="max-width: 100%; height: auto;">
 
-Mit der dritten Taste können Sie den Auswahlmodus einfach verlassen und den Vorgang abbrechen.
+- Die dritte Schaltfläche beendet einfach den Auswahlmodus.
 
 <img src="https://github.com/user-attachments/assets/60551fc3-5281-4cc1-9ade-bbbe9d81354f" alt="image" style="max-width: 100%; height: auto;">
 
-### **Neuordnung der Historien-Einträge:**
+### Neuordnung der Historien-Einträge
 
 Im Auswahlmodus können Sie Historien-Einträge verschieben – entweder einzeln oder in Gruppen.
 
@@ -348,69 +352,95 @@ Im Auswahlmodus können Sie Historien-Einträge verschieben – entweder einzeln
      width="36%"
      height="auto">
 
-### **Bearbeitungsmodus:**
+---
 
-Wenn Sie einen Vergleich über die erstellten Einträge öffnen, erscheint die Schaltfläche „Bearbeitungsmodus beenden“. Sie müssen die Seite also nicht neu laden, um den aktuell angezeigten Vergleich zu verlassen.
+## 11. Ihren Verlauf sichern und wiederherstellen
 
-<img src="https://github.com/user-attachments/assets/7ffccbcd-42d7-4edf-a0bb-ea277ae09f40" alt="image" style="max-width: 100%; height: auto;">
+Ihr Verlauf wird **in Ihrem Browser** gespeichert. Er verschwindet, wenn Sie Websitedaten löschen oder das Gerät wechseln. **Exportieren Sie ihn regelmäßig.**
 
-### **Erweiterte Kompatibilität:**
-Funktioniert mit Google Drive-Links sowie mit jedem externen Image-Hosting-Dienst, sofern es sich um Direktlinks handelt: Andernfalls kann der Vergleich nicht generiert werden. Läuft perfekt auf Touch-Geräten wie Smartphones und Tablets.
+- **Exportieren**: Lädt eine Datei `enhancely-history-JJJJ-MM-TT.json` herunter, die den gesamten Verlauf enthält.
+- **Importieren**: Wählen Sie eine oder mehrere exportierte `.json`-Dateien aus. Neue Einträge werden hinten angefügt.
+- Falls ein Eintrag bereits existiert (gleiche VORHER-/NACHHER-Bilder), bietet ein Fenster folgende Optionen:
+  - **Ersetzen**: Der Import überschreibt den vorhandenen Eintrag;
+  - **Kopie hinzufügen**: Behält beide Einträge, die Kopie wird unter dem Original platziert;
+  - **Abbrechen** (oder das Schließen-Symbol): Bricht den gesamten Import ab.
+- Der Schalter **„Auf gesamten Stapel anwenden“** verwandelt die Schaltflächen in **Alle ersetzen** / **Alle abbrechen**, damit Sie nicht erneut gefragt werden.
 
-### **Anpassbare Benutzeroberfläche:**
-* Wechseln Sie je nach Vorliebe zwischen Dunkel- und Hellmodus.
-* Intelligente Theme-Steuerung basierend auf den Standardeinstellungen Ihres Browsers.
+<img src="https://github.com/user-attachments/assets/030bed3f-e963-4008-a47b-3eb5a3bb7a9a" alt="image" style="max-width: 100%; height: auto;">
+<img src="https://github.com/user-attachments/assets/67bf074b-0722-42c9-9dae-08b8e1ada38c" alt="image" style="max-width: 100%; height: auto;">
 
-### **Mehrsprachig:**
-* Integrierte Unterstützung für den Sprachwechsel mit einem Klick. Fünf Sprachen verfügbar:
-    - Französisch
-    - Englisch
-    - Deutsch
-    - Italienisch
-    - Spanisch
-* Intelligente Standard-Sprachsteuerung basierend auf der Browsersprache. Falls die Browsersprache nicht verfügbar ist, wird standardmäßig Englisch gewählt.
+Tipp: Der Export/Import eignet sich auch, um Ihren Verlauf von einem PC auf ein Smartphone zu übertragen.
 
-### **Weitere grafische Elemente:**
-* Besucherzähler unten rechts neben den Credits hinzugefügt (Achtung: bei aktiviertem Werbeblocker nicht sichtbar).
-* GitHub-Link zur Dokumentation links neben den Credits hinzugefügt.
+---
 
-# 🚀 **Bedienungsanleitung**
+## 12. Sprache und Design
 
-### **Links abrufen (wenn Modus „URL-Links einfügen“ aktiv ist):**
-Kopieren Sie die URL Ihrer Bilder (Google Drive, Imgur oder andere).
+- **Sprache**: Flaggenmenü in der Kopfzeile (Französisch, Englisch, Deutsch, Italienisch, Spanisch). Zu Beginn wird Ihre Browsersprache gewählt. Das Scrollen mit dem Mausrad über der Schaltfläche wechselt durch die Sprachen.
 
-### **Anzeige konfigurieren:**
-Fügen Sie die Links in die entsprechenden Felder ein und geben Sie einen Vergleichstitel an. Dieser wird automatisch in die anderen Sprachen übersetzt, in die jeweiligen Titelfelder.
+- **Design**: Schaltfläche **Helles Design / Dunkles Design** (Sonne oder Mond auf kleinen Bildschirmen). Ihre Auswahl wird gespeichert. Beim ersten Besuch richtet sich das Design nach Ihrem Browser oder System und die Sprache der Benutzeroberfläche nach Ihrem Browser (Englisch, falls nicht verfügbar).
 
-### **„Durchsuchen“ nutzen (wenn Modus „Upload via ImgBB“ aktiv ist):**
-Navigieren Sie zum Ordner Ihrer Bilder, um diese zu importieren.
-Oder ziehen Sie Ihre Bilder direkt per Drag-and-drop hinein.
+### Weitere grafische Elemente
 
-### **Generieren:**
-Klicken Sie im Modus „URL-Links einfügen“ auf die Schaltfläche „Anzeige generieren“, um den Vergleich anzuzeigen, oder im Modus „Upload via ImgBB“ auf „Hochladen bestätigen“.
+  - Besucherzähler unten auf der Seite, rechts neben den Credits (nicht sichtbar, wenn ein Werbeblocker aktiv ist).
+  - GitHub-Link zur Dokumentation des Bildvergleichers, links neben den Credits.
 
-### **Analysieren:**
-Verwenden Sie am PC die Maus oder auf einem Touchscreen Ihre Finger, um bei Bedarf in bestimmte Bereiche hineinzuzoomen.
+---
 
-### **Link kopieren:**
-Klicken Sie auf „Freigabelink kopieren“, um einen Freigabelink zu erstellen.
+## 13. 🛠️ Häufig gestellte Fragen und Fehlerbehebung
 
+**„Fehler: Ungültiger Link oder großes Bild“**
+Der Link ist kein Direktlink, das Bild existiert nicht mehr oder der Hoster blockiert es. Öffnen Sie den Link in einem neuen Tab: Sie sollten nur das Bild sehen, ohne umgebende Webseite.
 
-## 📺 Tutorial: Wie man das Vergleichstool nutzt
+**Das Hochladen einer Datei schlägt fehl**
+Überprüfen Sie das Format (JPEG, PNG, WebP, GIF, AVIF) und die Dateigröße (maximal 60 MB). Versuchen Sie es erneut oder laden Sie das Bild selbst auf einen Hoster hoch und nutzen Sie dann den URL-Modus.
 
-Lernen Sie, wie Sie Ihre Bilder integrieren und mit wenigen Klicks eine Vergleichsansicht erstellen. Dieses Video zeigt Ihnen, wie Sie **Direktlinks** von verschiedenen unterstützten Bildhosting-Diensten abrufen können.
+**„Zu viele Anfragen, versuchen Sie es in einigen Minuten erneut“**
+Ein Limit schützt den Dienst (etwa 150 Anfragen alle 10 Minuten pro Verbindung). Warten Sie einige Minuten.
+
+**Mein Verlauf ist verschwunden**
+Der Verlauf hängt von Ihrem Browser ab (gelöschte Websitedaten, privates Surfen, anderer Browser). Importieren Sie Ihre letzte `.json`-Sicherung.
+
+**Die beiden Bilder decken sich nicht richtig**
+Nutzen Sie das Anpassungspanel (Abschnitt 7).
+
+**Der geteilte Link zeigt die Bilder nicht mehr an**
+Der Hoster hat sie wahrscheinlich gelöscht. Laden Sie sie erneut hoch und erstellen Sie einen neuen Link.
+
+**Ein sehr großes Bild (über 100 Millionen Pixel) wirkt auf meinem Telefon weniger scharf**
+Einige Geräte begrenzen den Grafikspeicher: Das Bild wird dort automatisch verkleinert. Auf PC und aktuellen Tablets bleibt die volle Auflösung erhalten.
+
+**Sind meine Bilder privat?**
+Sie werden öffentlich beim Hoster (ImgBB) oder dem von Ihnen gewählten Hoster gespeichert: Jeder mit dem Link kann sie sehen. Laden Sie keine vertraulichen Bilder hoch. Die Anwendung verwendet keine Cookies.
+
+---
+
+## 📺 Video-Tutorial
+
+Ein Video führt Schritt für Schritt durch das Tool: **Direktlinks** bei unterstützten Hostern abrufen (Zupimages, Freeimage.host, ImgBB, Postimages, Imgur), Titel in allen fünf Sprachen bearbeiten, den Vollbildmodus nutzen und einen Freigabelink erstellen:
 
 ![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)
 
 <p align="center">
-<a href="https://www.youtube.com/watch?v=KWQblJgHV18">
-<img src="https://img.youtube.com/vi/KWQblJgHV18/maxresdefault.jpg" alt="Tutorial Bildvergleich" width="100%">
-</a>
-</p>
 
-### 🛠️ Behandelte Kernpunkte:
-* **Bildhosting:** Verwendung von Zupimages, Freeimage.host, ImgBB, PostImage und Imgur.
-* **Extrahieren von Direktlinks:** Wie man die URL abruft, die auf `.jpg`, `.png` oder `.webp` endet (unerlässlich für die Anzeige).
-* **Anpassung:** Ändern der Titel (FR, EN, IT, ES, DE) und Verwaltung des Vollbildmodus.
-* **Teilen:** Generierung eines eindeutigen Links, um Ihren Vergleich zu teilen. Ich habe die TinyURL-API hinzugefügt, um den Freigabelink zu kürzen. Es öffnet sich also ein neues Fenster, aber Sie können auf den Vorschaubereich klicken, um direkt zum Bildvergleich zu gelangen.
-* **Auflösung:** Unterstützung von hochauflösenden Bildern. Bitte beachten Sie, dass das Laden der Bilder etwas länger dauern kann, bevor sie angezeigt werden.
+<a href="https://www.youtube.com/watch?v=KWQblJgHV18">
+
+<img src="https://img.youtube.com/vi/KWQblJgHV18/maxresdefault.jpg" alt="Bildvergleich-Tutorial" width="100%">
+
+---
+
+## 14. Spickzettel für Gesten
+
+| Ich möchte ... | PC | Mobilgerät |
+| --- | --- | --- |
+| Vergleichen | Weißen Schieberegler ziehen | Weißen Schieberegler ziehen |
+| Zoomen | Mausrad oder **+** / **-** | Pinchen oder **+** / **-** |
+| Schnell auf einen Punkt zoomen | Doppelklick | Doppeltipp |
+| Verschieben (gezoomt) | Ziehen | Ziehen |
+| VORHER-Bild neu ausrichten | Zahnrad > entsperren > ziehen / Mausrad / Rechtsklick | Zahnrad > entsperren > ziehen / pinchen |
+| Vollbild | Quadratschaltfläche oder **Esc** zum Beenden | Quadratschaltfläche |
+| Teilen | **Freigabelink kopieren** | ebenso |
+| Mehrfachauswahl | Langes Drücken auf eine Karte | Langes Drücken auf eine Karte |
+
+---
+
+*EnhancelyCompare – Erstellt von Harald de Luca. Projekt unterstützen: <https://paypal.me/HaraldDL>*
