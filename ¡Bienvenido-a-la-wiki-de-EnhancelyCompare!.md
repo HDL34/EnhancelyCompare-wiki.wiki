@@ -26,20 +26,20 @@ EnhancelyCompare es una herramienta web ligera e intuitiva para comparar dos im�
 
 ## Índice
 
-1. Primeros pasos en 1 minuto
-2. Descubrir la pantalla
-3. Añadir sus dos imágenes
-4. Asignar un título (traducido automáticamente)
-5. Mostrar la comparación
-6. Acercar y desplazarse
-7. El panel de ajuste de la imagen ANTES
-8. Pantalla completa
-9. Compartir su comparación
-10. El historial (barra lateral)
-11. Guardar y restaurar su historial
-12. Idioma y tema
-13. Preguntas frecuentes y solución de problemas
-14. Guía rápida de gestos
+1. [Primeros pasos en 1 minuto](#1-primeros-pasos-en-1-minuto)
+2. [Descubrir la pantalla](#2-descubrir-la-pantalla)
+3. [Añadir sus dos imágenes](#3-añadir-sus-dos-imágenes)
+4. [Asignar un título (traducido automáticamente)](#4-asignar-un-título-traducido-automáticamente)
+5. [Mostrar la comparación](#5-mostrar-la-comparación)
+6. [Acercar y desplazarse](#6-acercar-y-desplazarse)
+7. [El panel de ajuste de la imagen ANTES](#7-el-panel-de-ajuste-de-la-imagen-antes)
+8. [Pantalla completa](#8-pantalla-completa)
+9. [Compartir su comparación](#9-compartir-su-comparación)
+10. [El historial (barra lateral)](#10-el-historial-barra-lateral)
+11. [Guardar y restaurar su historial](#11-guardar-y-restaurar-su-historial)
+12. [Idioma y tema](#12-idioma-y-tema)
+13. [Preguntas frecuentes y solución de problemas](#13-preguntas-frecuentes-y-solución-de-problemas)
+14. [Guía rápida de gestos](#14-guía-rápida-de-gestos)
 
 ---
 
