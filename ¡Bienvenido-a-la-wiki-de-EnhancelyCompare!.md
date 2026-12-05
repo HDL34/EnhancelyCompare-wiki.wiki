@@ -8,20 +8,6 @@ Aplicación en línea: <https://enhancelycompare.pages.dev>
 
 EnhancelyCompare es una herramienta web ligera e intuitiva para comparar dos imágenes lado a lado. Permite un análisis visual preciso mediante zoom, ofrece temas claro y oscuro y funciona tanto en PC como en smartphone y tableta. La desarrollé con la ayuda de Google Gemini y luego con Claude Sonnet.
 
-<img src="https://github.com/user-attachments/assets/109175e7-8503-4242-91d7-51d139714634" alt="image" style="max-width: 100%; height: auto;">
-
-<br>
-
-<img src="https://github.com/user-attachments/assets/17ae11c4-3b28-49d7-b0c0-09644841b858" alt="image" style="max-width: 100%; height: auto;">
-
-<br>
-
-<img src="https://github.com/user-attachments/assets/b45d3502-36ee-4561-acbe-ca4ff2684837" alt="image" style="max-width: 100%; height: auto;">
-
-<br>
-
-<img src="https://github.com/user-attachments/assets/2bf45a76-9dec-4fe8-aa4e-3359c3a51886" alt="image" style="max-width: 100%; height: auto;">
-
 ---
 
 ## Índice
@@ -48,6 +34,21 @@ EnhancelyCompare es una herramienta web ligera e intuitiva para comparar dos im�
 ## 1. Primeros pasos en 1 minuto
 
 1. Abra la aplicación en su navegador (PC, smartphone o tableta).
+
+<img src="https://github.com/user-attachments/assets/109175e7-8503-4242-91d7-51d139714634" alt="image" style="max-width: 100%; height: auto;">
+
+<br>
+
+<img src="https://github.com/user-attachments/assets/17ae11c4-3b28-49d7-b0c0-09644841b858" alt="image" style="max-width: 100%; height: auto;">
+
+<br>
+
+<img src="https://github.com/user-attachments/assets/b45d3502-36ee-4561-acbe-ca4ff2684837" alt="image" style="max-width: 100%; height: auto;">
+
+<br>
+
+<img src="https://github.com/user-attachments/assets/2bf45a76-9dec-4fe8-aa4e-3359c3a51886" alt="image" style="max-width: 100%; height: auto;">
+
 2. Haga clic en **Examinar (ANTES)** y elija su primera imagen, luego en **Examinar (DESPUÉS)** para la segunda.
 3. Haga clic en **Confirmar subida**.
 4. Arrastre el control deslizante blanco en el centro de la imagen para comparar.
