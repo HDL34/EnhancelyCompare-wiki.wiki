@@ -318,98 +318,103 @@ Miniature, titre (dans votre langue), date de prise de vue de la photo (si elle 
 
 <br>
 
-Si vous importez un historique contenant des entrées identiques à celles déjà présentes, une fenêtre contextuelle vous demande si vous voulez « remplacer », « ajouter une copie » ou « annuler ». Également, un bouton commutateur (désactiver par défaut) permet de basculer en mode "Remplacer tout"/"Annuler tout" afin de remplacer en une fois toutes les entrées identiques. À tout moment, vous pouvez fermer la fenêtre popup via la petite croix en haut à droite.
+### Mode édition
+
+Ouvrir une carte vous place en **mode édition** : tout changement de titre, de lien ou de réglage est enregistré directement dans cette entrée. Le bouton vert **Quitter le mode édition** vous ramène à ce que vous aviez avant, sans modifier l'entrée.
+
+<img src="https://github.com/user-attachments/assets/4850a981-c020-4606-b866-d34d136494d4" alt="image" style="max-width: 100%; height: auto;">
+
+### Sélection multiple et réorganisation
+
+- **Appui long** (environ 2 seconde) sur une carte : active la sélection multiple. Des cases à cocher apparaissent.
+
+<img src="https://github.com/user-attachments/assets/a1f19b9e-5b79-43a4-9b28-daf34075f3fc" alt="image" style="max-width: 100%; height: auto;">
+
+- Sélectionnez ensuite une ou plusieurs entrées à exporter ou supprimer. Exemple:
+
+<img src="https://github.com/user-attachments/assets/df129131-535c-406c-b6bf-51ff5cb3b575" alt="image" style="max-width: 100%; height: auto;">
+
+- Une petite barre propose : **tout sélectionner**, **supprimer la sélection**, **annuler**. Le bouton **Exporter** n'exporte alors que la sélection.
+- En mode sélection, **glissez-déposez** une carte (ou tout un groupe sélectionné) pour la déplacer dans la liste. Un cadre pointillé montre où elle atterrira, et la liste défile toute seule près des bords.
+
+- **Tout sélectionner** coche toutes les entrées d'un clic (pratique pour en décocher ensuite quelques-unes).
+
+<img src="https://github.com/user-attachments/assets/8caf3b2f-1dba-4eef-aeb8-7a7d5c46aeec" alt="image" style="max-width: 100%; height: auto;">
+
+- Le troisième bouton quitte simplement le mode sélection.
+
+<img src="https://github.com/user-attachments/assets/00e91e82-a848-4457-b007-c8e19e98ef96" alt="image" style="max-width: 100%; height: auto;">
+
+
+---
+
+## 11. Sauvegarder et restaurer votre historique
+
+Votre historique est stocké **dans votre navigateur**. Il disparaît si vous videz les données du site ou changez d'appareil. **Exportez-le régulièrement.**
+
+- **Exporter** : télécharge un fichier `enhancely-history-AAAA-MM-JJ.json` contenant tout l'historique.
+- **Importer** : sélectionnez un ou plusieurs fichiers `.json` exportés. Les nouvelles entrées s'ajoutent à la suite.
+- Si une entrée existe déjà (mêmes images AVANT/APRÈS), une fenêtre propose :
+  - **Remplacer** : l'import écrase l'entrée existante ;
+  - **Ajouter une copie** : garde les deux, la copie est placée sous l'original ;
+  - **Annuler** (ou la croix) : arrête tout l'import.
+- L'interrupteur **"Appliquer à tout le lot"** transforme les boutons en **Remplacer tout** / **Annuler tout** pour ne plus être interrogé.
 
 <img src="https://github.com/user-attachments/assets/fc3bb4ef-5f0e-4cba-a950-07f2af3ac0ae" alt="image" style="max-width: 100%; height: auto;">
 <img src="https://github.com/user-attachments/assets/7d9c447d-f607-4479-8992-2b95bd974569" alt="image" style="max-width: 100%; height: auto;">
 
-<br>
+Astuce : l'export/import sert aussi à transférer votre historique d'un PC vers un smartphone.
 
-Pour exporter ou supprimer une partie de l'historique en un ou deux clics, faites un appui long (environ 2 secondes) sur une des entrées : toutes basculent alors en mode sélection.
-
-<img src="https://github.com/user-attachments/assets/a1f19b9e-5b79-43a4-9b28-daf34075f3fc" alt="image" style="max-width: 100%; height: auto;">
-
-Sélectionnez ensuite une ou plusieurs entrées à exporter ou supprimer. Exemple:
-
-<img src="https://github.com/user-attachments/assets/df129131-535c-406c-b6bf-51ff5cb3b575" alt="image" style="max-width: 100%; height: auto;">
-
-Le bouton « Tout sélectionner » sélectionne l'ensemble des entrées en un clic : pratique pour ne désélectionner ensuite que quelques entrées parmi un grand nombre.
-
-<img src="https://github.com/user-attachments/assets/8caf3b2f-1dba-4eef-aeb8-7a7d5c46aeec" alt="image" style="max-width: 100%; height: auto;">
-
-Le troisième bouton permet simplement de quitter le mode sélection.
-
-<img src="https://github.com/user-attachments/assets/00e91e82-a848-4457-b007-c8e19e98ef96" alt="image" style="max-width: 100%; height: auto;">
-
-### **Réorganisation des entrées d'historiques:**
-
-Toujours dans le mode sélection, vous pouvez déplacer entrées d'historiques. Soit individuellement, soit par groupe.
-
-<img src="https://github.com/user-attachments/assets/b2d2bc9b-d45a-48b1-9837-4362d2255c1f"
-     alt="image"
-     width="50%"
-     height="auto">
-
-### **Mode édition:**
+### Mode édition
 
 Lorsque vous ouvrez une comparaison depuis les entrées créées, un bouton "Quitter le mode édition" apparaît. Ainsi pas besoin de devoir actualiser la page pour sortir de la comparaison en cours de visionnage.
 
-<img src="https://github.com/user-attachments/assets/4850a981-c020-4606-b866-d34d136494d4" alt="image" style="max-width: 100%; height: auto;">
+---
 
-### **Compatibilité étendue:**
+## 12. Langue et thème
 
-Fonctionne avec les liens Google Drive ainsi qu'avec tout service d'hébergement d'images externe, à condition qu'il s'agisse de liens directs : sans cela, la comparaison ne peut pas se générer. Parfaitement adapté aux appareils tactiles tels que smartphones et tablettes.
+- **Langue** : menu à drapeaux dans l'en-tête (français, anglais, allemand, italien, espagnol). La langue de votre navigateur est choisie au départ. La molette de la souris sur le bouton fait défiler les langues.
 
-### **Interface personnalisable:**
+- **Thème** : bouton **Mode clair / Mode sombre** (soleil ou lune sur petit écran). Votre choix est mémorisé. À la première visite, le thème suit celui de votre navigateur ou de votre système, et la langue de l'interface suit celle de votre navigateur (anglais si elle n'est pas disponible).
 
-* Basculez entre mode sombre et mode clair selon vos préférences.
-* Le thème s'adapte automatiquement au thème par défaut du navigateur.
+### Autres éléments graphiques
 
-### **Multilingue:**
+  - Compteur de visites en bas de page, à droite des crédits (non visible si un bloqueur de publicités est activé).
+  - Lien GitHub vers la documentation du comparateur d'images, à gauche des crédits.
 
-* Prise en charge intégrée pour changer la langue de l'interface en un clic, parmi cinq langues disponibles :
-    - Français
-    - Anglais
-    - Allemand
-    - Italien
-    - Espagnol
-* La langue par défaut s'adapte à celle du navigateur. Si celle-ci n'est pas disponible dans le comparateur, l'interface bascule par défaut sur l'anglais.
+---
 
-### **Autres éléments graphiques :**
+## 13. 🛠️ Questions fréquentes et dépannage
 
-* Compteur de visites en bas de page, à droite des crédits (non visible si un bloqueur de publicités est activé).
-* Lien GitHub vers la documentation du comparateur d'images, à gauche des crédits.
+**"Erreur : lien invalide ou image lourde"**
+Le lien n'est pas direct, l'image n'existe plus, ou l'hébergeur la refuse. Ouvrez le lien dans un nouvel onglet : vous devez voir l'image seule, sans page autour.
 
-# 🚀 **Comment l'utiliser ?**
+**L'envoi d'un fichier échoue**
+Vérifiez le format (JPEG, PNG, WebP, GIF, AVIF) et le poids (60 Mo maximum). Réessayez, ou envoyez l'image vous-même sur un hébergeur puis utilisez le mode URL.
 
-### **Récupérer vos liens (mode « Coller des liens URL ») :**
+**"Trop de requêtes, réessayez dans quelques minutes"**
+Une limite protège le service (environ 150 requêtes toutes les 10 minutes par connexion). Patientez quelques minutes.
 
-Copiez l'URL de vos images (Google Drive, Imgur ou autre).
+**Mon historique a disparu**
+L'historique dépend de votre navigateur (données du site effacées, navigation privée, autre navigateur). Importez votre dernière sauvegarde `.json`.
 
-### **Configurer l'affichage :**
+**Les deux images ne se superposent pas bien**
+Utilisez le panneau d'ajustement (section 7).
 
-Collez les liens dans les champs correspondants et ajoutez un titre de comparaison. Ce dernier sera auto-traduit dans les autres langues, dans les champs titres concernés.
+**Le lien partagé n'affiche plus les images**
+L'hébergeur les a probablement supprimées. Renvoyez-les et générez un nouveau lien.
 
-### **Utiliser les boutons « Parcourir » (mode « Uploader via ImgBB ») :**
+**Une image très lourde (plus de 100 millions de pixels) paraît moins nette sur mon téléphone**
+Certains appareils limitent la mémoire graphique : l'image y est réduite automatiquement. Sur PC et tablette récente, la pleine résolution est conservée.
 
-Naviguez vers le dossier contenant les images à importer.
-Ou faites glisser vos images via drag and drop.
+**Mes images sont-elles privées ?**
+Elles sont hébergées publiquement chez l'hébergeur (ImgBB) ou celui que vous choisissez : toute personne ayant le lien peut les voir. N'envoyez pas d'image confidentielle. L'application n'utilise pas de cookies.
 
-### **Générer :**
+---
 
-Cliquez sur le bouton « Générer la vue » pour afficher la comparaison si vous êtes en mode « Coller des liens URL », ou sur « Valider le transfert » si vous êtes en mode « Uploader via ImgBB ».
+## 📺 Tutoriel vidéo
 
-### **Analyser:**
-
-Utilisez la souris sur PC ou vos doigts sur écran tactile pour zoomer sur des zones spécifiques si nécessaire.
-
-### **Copier le lien :**
-
-Cliquez ensuite sur « Copier le lien de partage » pour générer un lien de partage.
-
-## 📺 Tutoriel : comment utiliser l'outil de comparaison
-
-Apprenez à intégrer vos images et à générer un affichage comparatif en quelques clics. Cette vidéo montre comment récupérer des **liens directs** depuis les différents services d'hébergement d'images compatibles.
+Une vidéo présente l'outil pas à pas : récupérer des **liens directs** chez les hébergeurs compatibles (Zupimages, Freeimage.host, ImgBB, Postimages, Imgur), modifier les titres dans les cinq langues, utiliser le plein écran et générer un lien de partage : 
 
 ![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)
 
@@ -419,12 +424,21 @@ Apprenez à intégrer vos images et à générer un affichage comparatif en quel
 
 <img src="https://img.youtube.com/vi/KWQblJgHV18/maxresdefault.jpg" alt="Tutoriel Comparateur d'images" width="100%">
 
-</a>
-</p>
+---
 
-### 🛠️ Points clés abordés :
-* **Hébergement d'images :** utilisation de Zupimages, Freeimage.host, ImgBB, PostImage et Imgur.
-* **Extraction de liens directs :** comment récupérer l'URL se terminant par `.jpg`, `.png` ou `.webp` (indispensable pour l'affichage).
-* **Personnalisation :** modification des titres (FR, EN, IT, ES, DE) et gestion du mode plein écran.
-* **Partage :** génération d'un lien unique pour partager votre comparaison. L'API TinyURL réduit automatiquement ce lien de partage ; une nouvelle fenêtre s'affiche, avec une zone de prévisualisation cliquable pour accéder directement à la comparaison.
-* **Résolution :** prise en charge des images haute résolution. Le chargement peut prendre un peu plus de temps avant l'affichage.
+## 14. Aide-mémoire des gestes
+
+| Je veux... | PC | Mobile |
+| --- | --- | --- |
+| Comparer | Glisser le curseur blanc | Glisser le curseur blanc |
+| Zoomer | Molette ou **+** / **-** | Pincer ou **+** / **-** |
+| Zoomer vite sur un point | Double-clic | Double-tap |
+| Me déplacer (zoomé) | Glisser | Glisser |
+| Recaler l'image AVANT | Roue crantée > déverrouiller > glisser / molette / clic droit | Roue crantée > déverrouiller > glisser / pincer |
+| Plein écran | Bouton carré ou **Échap** pour sortir | Bouton carré |
+| Partager | **Copier le lien de partage** | idem |
+| Sélection multiple | Appui long sur une carte | Appui long sur une carte |
+
+---
+
+*EnhancelyCompare - Créé par Harald de Luca. Soutenir le projet : <https://paypal.me/HaraldDL>*
