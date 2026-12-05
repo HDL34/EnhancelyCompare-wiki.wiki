@@ -389,28 +389,28 @@ Tip: exporting/importing is also useful for transferring your history from a PC 
 
 ## 13. 🛠️ Frequently asked questions and troubleshooting
 
-**"Error: invalid link or large image"**
+- **"Error: invalid link or large image"**
 The link is not direct, the image no longer exists, or the host blocks it. Open the link in a new tab: you should see the image alone, with no surrounding webpage.
 
-**Uploading a file fails**
+- **Uploading a file fails**
 Check the format (JPEG, PNG, WebP, GIF, AVIF) and size (60 MB maximum). Try again, or upload the image yourself to an image host and then use URL mode.
 
-**"Too many requests, try again in a few minutes"**
+- **"Too many requests, try again in a few minutes"**
 A rate limit protects the service (around 150 requests every 10 minutes per connection). Wait a few minutes.
 
-**My history disappeared**
+- **My history disappeared**
 History depends on your browser (cleared site data, private browsing, different browser). Import your latest `.json` backup.
 
-**The two images don't align well**
+- **The two images don't align well**
 Use the adjustment panel (section 7).
 
-**The shared link no longer displays the images**
+- **The shared link no longer displays the images**
 The host has likely deleted them. Re-upload them and generate a new link.
 
-**A very large image (over 100 million pixels) looks less sharp on my phone**
+- **A very large image (over 100 million pixels) looks less sharp on my phone**
 Some devices limit graphics memory: the image is scaled down automatically. On PCs and recent tablets, full resolution is preserved.
 
-**Are my images private?**
+- **Are my images private?**
 They are publicly hosted on the image host (ImgBB) or whichever host you choose: anyone with the link can view them. Do not upload confidential images. The application does not use cookies.
 
 ---
