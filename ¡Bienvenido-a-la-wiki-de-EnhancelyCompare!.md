@@ -359,8 +359,6 @@ Abrir una tarjeta le coloca en **modo edición**: cualquier cambio de título, e
 
 <img src="https://github.com/user-attachments/assets/ff6967c0-674e-4fa6-9844-87f6e7194fad" alt="image" style="max-width: 100%; height: auto;">
 
-- En el modo de selección, **arrastre y suelte** una tarjeta (o todo un grupo seleccionado) para moverla en la lista. Un marco discontinuo muestra dónde caerá, y la lista se desplaza sola cerca de los bordes.
-
 - **Seleccionar todo** marca todas las entradas de un clic (práctico para desmarcar luego algunas).
 
 <img src="https://github.com/user-attachments/assets/f62fdfb7-c8d7-4930-8ce1-665f94c2d448" alt="image" style="max-width: 100%; height: auto;">
@@ -371,7 +369,7 @@ Abrir una tarjeta le coloca en **modo edición**: cualquier cambio de título, e
 
 ### Reorganización de las entradas del historial
 
-Siempre dentro del modo de selección, puede mover las entradas del historial, ya sea de forma individual o por grupos.
+En el modo de selección, **arrastre y suelte** una tarjeta (o todo un grupo seleccionado) para moverla en la lista. Un marco discontinuo muestra dónde caerá, y la lista se desplaza sola cerca de los bordes.
 
 <img src="https://github.com/user-attachments/assets/37475502-839d-4a54-ba74-9b46888ea14d"
      alt="image"
