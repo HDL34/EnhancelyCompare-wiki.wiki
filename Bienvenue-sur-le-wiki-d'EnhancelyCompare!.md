@@ -57,6 +57,8 @@ C'est tout. Le reste de ce manuel détaille chaque fonction.
 
 > Vidéo : un tutoriel montre comment récupérer des liens directs depuis les hébergeurs d'images : <https://www.youtube.com/watch?v=KWQblJgHV18>
 
+[↑ Retour au sommaire](#sommaire)
+
 ---
 
 ## 2. Découvrir l'écran
