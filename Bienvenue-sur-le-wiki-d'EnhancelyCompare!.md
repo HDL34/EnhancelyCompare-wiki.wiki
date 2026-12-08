@@ -353,6 +353,8 @@ Ouvrir une carte vous place en **mode édition** : tout changement de titre, de 
 
 <img src="https://github.com/user-attachments/assets/4850a981-c020-4606-b866-d34d136494d4" alt="image" style="max-width: 100%; height: auto;">
 
+* Dans ce mode, vous pouvez éditer les titres, inverser les 2 images et éditer les liens. Soit depuis le Mode 1 ou depuis le Mode 2.
+
 ### Sélection multiple et réorganisation
 
 - **Appui long** (environ 2 seconde) sur une carte : active la sélection multiple. Des cases à cocher apparaissent.
