@@ -113,6 +113,10 @@ If your images are already online, set the menu to **Paste URL links**, then pas
 - Recommended hosts are shown as logos (Zupimages, Freeimage, Goopics, Imgur, Postimages, ImgBB). Click a logo to open the site, upload your image there, and then copy the direct link.
 - **Google Drive** links (public sharing) and **Imgur** pages are also recognized and converted automatically. Without a direct link, the comparison cannot be generated.
 
+Good to know:
+
+You can combine Mode 1 and Mode 2. For example, if you already have an image in WebP format (re-uploading it in WebP can slightly degrade quality because it is already compressed, and recompressing it degrades the image like any lossy format), generate a link from your image host and paste it into the Mode 2 link field, then switch back to Mode 1 and upload your 2nd image. Then confirm the transfer. The reverse also works, because every upload made from Mode 1 populates the image link in Mode 2.
+
 ### Swap BEFORE and AFTER
 
 The double-arrow button between the two fields swaps the two images in one click.
@@ -348,6 +352,8 @@ When you click the copy button, the copied card will display the "(copy)" label 
 Opening a card puts you in **edit mode**: any change to a title, link, or setting is saved directly to that entry. The green **Exit edit mode** button returns you to what you had before, without modifying the entry.
 
 <img src="https://github.com/user-attachments/assets/4850a981-c020-4606-b866-d34d136494d4" alt="image" style="max-width: 100%; height: auto;">
+
+* In this mode, you can edit titles, swap the 2 images, and edit links. Either from Mode 1 or from Mode 2.
 
 ### Multi-select and reordering
 
