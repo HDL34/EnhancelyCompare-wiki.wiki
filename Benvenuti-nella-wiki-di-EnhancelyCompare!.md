@@ -112,6 +112,11 @@ Se le tue immagini sono già online, imposta il menu su **Incolla link URL**, po
 - Usa **link diretti**, cioè che terminano con l'estensione dell'immagine (`.png`, `.jpg`, `.jpeg`, `.webp`...).
 - Gli host consigliati sono proposti sotto forma di loghi (Zupimages, Freeimage, Goopics, Imgur, Postimages, ImgBB). Fai clic su un logo per aprire il sito, carica lì la tua immagine, poi copia il link diretto.
 - I link **Google Drive** (condivisione pubblica) e le pagine **Imgur** vengono riconosciuti e convertiti automaticamente. Senza un link diretto, il confronto non può essere generato.
+
+Da sapere:
+
+Puoi combinare la Modalità 1 e la Modalità 2. Ad esempio, se hai già un'immagine in formato WebP (rinviarla in WebP può ridurne leggermente la qualità perché è già compressa e ricomprimerla degrada l'immagine come qualsiasi formato con perdita), crea un link dal tuo host e incollalo nel campo link della Modalità 2, poi torna alla Modalità 1 e carica la tua 2ª immagine. Conferma quindi il trasferimento. Vale anche l'inverso, perché ogni caricamento effettuato dalla Modalità 1 genera il link dell'immagine nella Modalità 2.
+
 ### Inverti PRIMA e DOPO
 
 Il pulsante con la doppia freccia tra i due campi scambia le due immagini con un clic.
@@ -347,6 +352,8 @@ Quando fai clic sul pulsante di copia, la scheda copiata avrà la dicitura «(co
 Aprire una scheda ti inserisce in **modalità modifica**: qualsiasi modifica a titolo, link o impostazione viene salvata direttamente in quella voce. Il pulsante verde **Esci dalla modalità modifica** ti riporta a ciò che avevi prima, senza modificare la voce.
 
 <img src="https://github.com/user-attachments/assets/4850a981-c020-4606-b866-d34d136494d4" alt="image" style="max-width: 100%; height: auto;">
+
+* In questa modalità puoi modificare i titoli, invertire le 2 immagini e modificare i link. Sia dalla Modalità 1 che dalla Modalità 2.
 
 ### Selezione multipla e riorganizzazione
 
