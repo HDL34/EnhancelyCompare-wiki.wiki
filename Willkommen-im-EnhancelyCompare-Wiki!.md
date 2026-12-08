@@ -339,6 +339,10 @@ Miniaturansicht, Titel (in Ihrer Sprache), Aufnahmedatum des Fotos (falls in den
 
 <br>
 
+Wenn Sie auf die Kopieren-Schaltfläche klicken, erhält die kopierte Karte den Hinweis „(Kopie)“, um sie vom Original zu unterscheiden.
+
+<img src="https://github.com/user-attachments/assets/38593077-4bf6-4610-9a6e-6f96648d25ec" alt="image" style="max-width: 100%; height: auto;">
+
 ### Bearbeitungsmodus
 
 Beim Öffnen einer Karte befinden Sie sich im **Bearbeitungsmodus**: Jede Änderung an einem Titel, Link oder einer Einstellung wird direkt in diesem Eintrag gespeichert. Die grüne Schaltfläche **Bearbeitungsmodus beenden** bringt Sie zurück zu dem, was Sie vorher hatten, ohne den Eintrag zu verändern.
