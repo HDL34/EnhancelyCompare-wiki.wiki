@@ -113,6 +113,10 @@ Wenn Ihre Bilder bereits online sind, stellen Sie das Menü auf **URL-Links einf
 - Empfohlene Hoster werden als Logos angeboten (Zupimages, Freeimage, Goopics, Imgur, Postimages, ImgBB). Klicken Sie auf ein Logo, um die Website zu öffnen, laden Sie dort Ihr Bild hoch und kopieren Sie dann den Direktlink.
 - **Google-Drive**-Links (öffentliche Freigabe) und **Imgur**-Seiten werden ebenfalls automatisch erkannt und umgewandelt. Ohne Direktlink kann der Vergleich nicht generiert werden.
 
+Gut zu wissen:
+
+Sie können Modus 1 und Modus 2 kombinieren. Wenn Sie beispielsweise bereits ein Bild im WebP-Format haben (ein erneutes Hochladen als WebP kann die Qualität leicht beeinträchtigen, da es bereits komprimiert ist, und eine erneute Komprimierung schadet wie bei jedem verlustbehafteten Format), erstellen Sie einen Link bei Ihrem Hoster und fügen Sie ihn in das Linkfeld von Modus 2 ein. Wechseln Sie anschließend zurück zu Modus 1, laden Sie Ihr 2. Bild hoch und bestätigen Sie die Übertragung. Umgekehrt funktioniert es ebenfalls, da jeder Upload über Modus 1 den Bildlink in Modus 2 erzeugt.
+
 ### VORHER und NACHHER tauschen
 
 Die Schaltfläche mit dem Doppelpfeil zwischen den beiden Feldern tauscht die beiden Bilder mit einem Klick aus.
@@ -348,6 +352,8 @@ Wenn Sie auf die Kopieren-Schaltfläche klicken, erhält die kopierte Karte den 
 Beim Öffnen einer Karte befinden Sie sich im **Bearbeitungsmodus**: Jede Änderung an einem Titel, Link oder einer Einstellung wird direkt in diesem Eintrag gespeichert. Die grüne Schaltfläche **Bearbeitungsmodus beenden** bringt Sie zurück zu dem, was Sie vorher hatten, ohne den Eintrag zu verändern.
 
 <img src="https://github.com/user-attachments/assets/7ffccbcd-42d7-4edf-a0bb-ea277ae09f40" alt="image" style="max-width: 100%; height: auto;">
+
+* In diesem Modus können Sie Titel bearbeiten, die 2 Bilder vertauschen und Links bearbeiten. Entweder über Modus 1 oder über Modus 2.
 
 ### Mehrfachauswahl und Neuordnung
 
