@@ -113,6 +113,10 @@ Si sus imágenes ya están en línea, cambie el menú a **Pegar enlaces URL** y 
 - Los alojamientos recomendados se muestran en forma de logotipos (Zupimages, Freeimage, Goopics, Imgur, Postimages, ImgBB). Haga clic en un logotipo para abrir el sitio, suba allí su imagen y luego copie el enlace directo.
 - Los enlaces de **Google Drive** (uso compartido público) y las páginas de **Imgur** también se reconocen y convierten automáticamente. Sin un enlace directo, la comparación no puede generarse.
 
+Conviene saber:
+
+Puede combinar el Modo 1 y el Modo 2. Por ejemplo, si ya tiene una imagen en formato WebP (volver a enviarla en WebP puede degradar un poco la calidad porque ya está comprimida, y recomprimirla daña la imagen como cualquier formato con pérdida), cree un enlace desde su alojamiento y péguelo en el campo de enlace del Modo 2; luego vuelva al Modo 1 y suba su 2.ª imagen. Después confirme la transferencia. A la inversa también funciona, ya que cada subida realizada desde el Modo 1 genera el enlace de la imagen en el Modo 2.
+
 ### Invertir ANTES y DESPUÉS
 
 El botón de doble flecha entre los dos campos intercambia ambas imágenes con un clic.
@@ -348,6 +352,8 @@ Cuando haga clic en el botón de copia, la tarjeta copiada tendrá la mención �
 Abrir una tarjeta le coloca en **modo edición**: cualquier cambio de título, enlace o ajuste se guarda directamente en esa entrada. El botón verde **Salir del modo edición** le devuelve a lo que tenía antes, sin modificar la entrada.
 
 <img src="https://github.com/user-attachments/assets/4850a981-c020-4606-b866-d34d136494d4" alt="image" style="max-width: 100%; height: auto;">
+
+* En este modo, puede editar los títulos, intercambiar las 2 imágenes y editar los enlaces. Ya sea desde el Modo 1 o desde el Modo 2.
 
 ### Selección múltiple y reorganización
 
