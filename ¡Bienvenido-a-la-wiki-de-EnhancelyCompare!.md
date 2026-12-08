@@ -339,6 +339,10 @@ Miniatura, título (en su idioma), fecha de captura de la foto (si figura en sus
 
 <br>
 
+Cuando haga clic en el botón de copia, la tarjeta copiada tendrá la mención «(copia)» para diferenciarla de la original.
+
+<img src="https://github.com/user-attachments/assets/30a75b5e-03ad-41aa-ad41-e5bf9edee1aa" alt="image" style="max-width: 100%; height: auto;">
+
 ### Modo edición
 
 Abrir una tarjeta le coloca en **modo edición**: cualquier cambio de título, enlace o ajuste se guarda directamente en esa entrada. El botón verde **Salir del modo edición** le devuelve a lo que tenía antes, sin modificar la entrada.
