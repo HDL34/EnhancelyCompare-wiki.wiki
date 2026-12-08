@@ -103,7 +103,7 @@ Le menu **Mode** du panneau de création propose deux façons d'ajouter vos imag
 - Formats acceptés : JPEG, PNG, WebP, GIF, AVIF.
 - Taille maximale par fichier : **60 Mo**. L'image est compressée avant l'envoi, un gros PNG devient bien plus léger.
 - Les deux fichiers ne sont pas obligatoires en même temps : vous pouvez n'envoyer que l'un des deux et garder le lien existant de l'autre.
-- Si l'aperçu de comparaison ne s'affiche pas, pas la peine de renvoyer les fichiers. Les liens sont déjà créés. Il suffit alors de passer dans le mode 2 -Coller des liens (URL). Vous verrez les liens directe. Il suffit alors que cliquer sur Générer la vue pour faire apparaître la comparaison.
+- Si l'aperçu de comparaison ne s'affiche pas, pas la peine de renvoyer les fichiers. Les liens sont déjà créés. Il suffit alors de passer dans le mode 2 - Coller des liens (URL). Vous verrez les liens directe. Il suffit alors que cliquer sur Générer la vue pour faire apparaître la comparaison.
 
 ### Mode 2 - Coller des liens (URL)
 
@@ -112,6 +112,10 @@ Si vos images sont déjà en ligne, passez le menu sur **Coller des liens URL**,
 - Utilisez des **liens directs**, c'est-à-dire qui finissent par l'extension de l'image (`.png`, `.jpg`, `.jpeg`, `.webp`...).
 - Les hébergeurs conseillés sont proposés sous forme de logos (Zupimages, Freeimage, Goopics, Imgur, Postimages, ImgBB). Cliquez sur un logo pour ouvrir le site, envoyez-y votre image, puis copiez le lien direct.
 - Les liens **Google Drive** (partage public) et les pages **Imgur** sont aussi reconnus et convertis automatiquement. Sans lien direct, la comparaison ne peut pas se générer.
+
+À savoir:
+
+Vous pouvez combiner le Mode 1 et le Mode 2. Par exemple, si vous avez déjà une image au format webp, (le renvoyer en webp peut dégrader un peu la qualité car c'est un format déjà compressé. Et le recompressé abime comme n'importe quel format de compression avec perte.) créé un lien depuis votre hébergeur et collé dans le champ lien du Mode 2 et revenais ensuite dans le Mode 1 et uploadais votre 2ème image. Et valider le transfert. L'inverse fonctionne également. car chaque upload fait depuis le Mode 1 génère le lien de l'image dans le Mode 2.
 
 ### Inverser AVANT et APRÈS
 
