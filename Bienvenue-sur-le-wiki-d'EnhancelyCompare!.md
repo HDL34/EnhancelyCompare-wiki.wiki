@@ -339,6 +339,10 @@ Miniature, titre (dans votre langue), date de prise de vue de la photo (si elle 
 
 <br>
 
+Lorsque vous cliquais sur le bouton de copie, la carte copiée aura la mention (copie) afin de la différencier de l'originale.
+
+<img src="https://github.com/user-attachments/assets/73e5fe36-7a94-43f9-a756-ff50565ce139" alt="image" style="max-width: 100%; height: auto;">
+
 ### Mode édition
 
 Ouvrir une carte vous place en **mode édition** : tout changement de titre, de lien ou de réglage est enregistré directement dans cette entrée. Le bouton vert **Quitter le mode édition** vous ramène à ce que vous aviez avant, sans modifier l'entrée.
