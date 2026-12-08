@@ -338,6 +338,10 @@ Miniatura, titolo (nella tua lingua), data di scatto della foto (se presente nei
 
 <br>
 
+Quando fai clic sul pulsante di copia, la scheda copiata avrà la dicitura «(copia)» per distinguerla dall'originale.
+
+<img src="https://github.com/user-attachments/assets/fece3525-53b4-4355-bbaa-9587deb41c62" alt="image" style="max-width: 100%; height: auto;">
+
 ### Modalità modifica
 
 Aprire una scheda ti inserisce in **modalità modifica**: qualsiasi modifica a titolo, link o impostazione viene salvata direttamente in quella voce. Il pulsante verde **Esci dalla modalità modifica** ti riporta a ciò che avevi prima, senza modificare la voce.
