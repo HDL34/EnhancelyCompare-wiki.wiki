@@ -339,6 +339,10 @@ Thumbnail, title (in your language), photo capture date (if present in its EXIF 
 
 <br>
 
+When you click the copy button, the copied card will display the "(copy)" label to distinguish it from the original.
+
+<img src="https://github.com/user-attachments/assets/583165a2-4f8c-41a3-8271-c7fa44a3dce3" style="max-width: 100%; height: auto;">
+
 ### Edit mode
 
 Opening a card puts you in **edit mode**: any change to a title, link, or setting is saved directly to that entry. The green **Exit edit mode** button returns you to what you had before, without modifying the entry.
